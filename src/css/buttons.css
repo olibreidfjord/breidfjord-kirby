@@ -27,4 +27,44 @@
     background-color: var(--color-text);
     outline: none;
   }
+
+  /* Pill button, December 2026 (pill-link.twig). 45 px tall at 1440 px. */
+  .pill {
+    display: inline-flex;
+    flex-direction: row;
+    align-items: center;
+    gap: 8px;
+    height: 45px;
+    padding: 0 24px;
+    border: 1px solid var(--color-accent);
+    border-radius: 9999px;
+    font-family: 'Bellefair', serif;
+    font-size: 16px;
+    line-height: 24px;
+    letter-spacing: 1.6px;
+    text-transform: uppercase;
+    color: #ffffff;
+    white-space: nowrap;
+    transition: border-color 0.2s ease;
+  }
+  .pill-arrow {
+    flex: none;
+    color: var(--color-accent);
+    transition: transform 0.2s ease, color 0.2s ease;
+  }
+  .pill:hover,
+  .pill:focus-visible {
+    border-color: #ffffff;
+  }
+  .pill:hover .pill-arrow,
+  .pill:focus-visible .pill-arrow {
+    color: #ffffff;
+    transform: translateX(3px);
+  }
+  @media (prefers-reduced-motion: reduce) {
+    .pill:hover .pill-arrow,
+    .pill:focus-visible .pill-arrow {
+      transform: none;
+    }
+  }
 }

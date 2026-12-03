@@ -16,10 +16,7 @@
     <div class="featured-head">
       <h2 class="text-4xl uppercase tracking-[0.7px]">{{ heading }}</h2>
       {%~ if works %}
-      <a class="group inline-flex flex-row items-center gap-4 min-h-11 text-2xl uppercase tracking-[0.5px]" href="{{ works.url }}">
-        <span class="group-hover:underline">All {{ works.title | lower }}</span>
-        <svg class="text-accent" aria-hidden="true" width="24" height="24" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.5"><path d="M5 12h14M13 6l6 6-6 6"/></svg>
-      </a>
+      {%~ include '@snippets/pill-link.twig' with { url: works.url, text: 'All works' } only ~%}
       {%~ endif %}
     </div>
     <div class="featured-viewport" data-featured-viewport>

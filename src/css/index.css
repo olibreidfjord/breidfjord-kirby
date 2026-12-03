@@ -337,11 +337,11 @@ html {
 }
 
 /* Links in running copy take the accent text colour. */
-.copy a:not(.button) {
+.copy a:not(.button, .pill) {
   color: var(--color-accent-text);
 }
-.copy a:not(.button):hover,
-.copy a:not(.button):focus-visible {
+.copy a:not(.button, .pill):hover,
+.copy a:not(.button, .pill):focus-visible {
   color: #ffffff;
 }
 
@@ -374,7 +374,7 @@ html {
   display: flex;
   flex-wrap: wrap;
   justify-content: space-between;
-  align-items: baseline;
+  align-items: center;
   gap: 1rem 2rem;
   margin-bottom: 2.5rem;
 }

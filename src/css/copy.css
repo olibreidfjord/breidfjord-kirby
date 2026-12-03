@@ -44,7 +44,7 @@
     @apply text-3xl tracking-tight text-balance;
   }
 
-  .copy a:not(.button) {
+  .copy a:not(.button, .pill) {
     text-decoration-line: underline;
   }
 

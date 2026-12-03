@@ -1,0 +1,14 @@
+{#
+  Pill button (December 2026): 1 px accent outline, fully rounded,
+  Bellefair caps 16/24 with 1.6 px tracking, arrow on the right.
+  Every button on the site uses it: "All works", the About block link,
+  button blocks (actions.twig) and the "more posts" link.
+  Pass: url, text; optionally class, blank (bool), rel (space-separated).
+#}
+<a class="{{ clsx('pill', class) }}" href="{{ url }}"
+  {%- if blank %} target="_blank"{% endif -%}
+  {%- if rel %} rel="{{ rel }}"{% endif -%}
+>
+  <span>{{ text }}</span>
+  <svg class="pill-arrow" aria-hidden="true" width="24" height="24" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.5"><path d="M5 12h14M13 6l6 6-6 6"/></svg>
+</a>

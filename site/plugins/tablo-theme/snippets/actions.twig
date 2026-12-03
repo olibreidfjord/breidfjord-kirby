@@ -1,16 +1,13 @@
+{#
+  Buttons from a structure field (button blocks, mobile menu). All render
+  as the pill; the old primary/smaller/bigger variants are no longer used.
+#}
 {%~ for item in actions %}
-<a
-  class="{{ clsx('button', {
-    'button--primary': item.primary.toBool,
-    'button--smaller': smaller,
-    'button--bigger': bigger,
-  }) }}"
-  href="{{ item.link.toUrl }}"
-  {%~ if item.blank.toBool %}
-  target="_blank"
-  {%~ endif %}
-  {%~ if item.rel.isNotEmpty %}
-  rel="{{ item.rel.split | join(' ') }}"
-  {%~ endif %}
->{{ item.title.isNotEmpty ? item.title.value : item.link.toTitle }}</a>
+{%~ include '@snippets/pill-link.twig' with {
+  url:   item.link.toUrl,
+  text:  item.title.isNotEmpty ? item.title.value : item.link.toTitle,
+  blank: item.blank.toBool,
+  rel:   item.rel.isNotEmpty ? item.rel.split | join(' ') : null,
+  class: center ? 'justify-center' : null,
+} only ~%}
 {%~ endfor %}
