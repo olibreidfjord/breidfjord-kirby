@@ -24,8 +24,29 @@
       </div>
     {% endset %}
 
+    {% set photo = page.photo.toFile %}
+    {% set aside %}
+      {%~ if photo %}
+      {%~ set thumb = photo.thumb({ width: 1182, format: 'webp' }) %}
+      <img
+        class="w-full h-auto"
+        src="{{ thumb.url }}"
+        srcset="{{ photo.srcset({
+          '591w':  { width: 591,  format: 'webp' },
+          '1182w': { width: 1182, format: 'webp' },
+          '1773w': { width: 1773, format: 'webp' },
+        }) }}"
+        sizes="(min-width: 1024px) 591px, 100vw"
+        width="{{ thumb.width }}"
+        height="{{ thumb.height }}"
+        alt="{{ photo.alt }}"
+        decoding="async"
+      >
+      {%~ endif %}
+    {% endset %}
+
     <div class="page-intro">
-      {% include '@snippets/section-intro.twig' with { heading, body } %}
+      {% include '@snippets/section-intro.twig' with { heading, body, aside } %}
     </div>
 
   </section>

@@ -14,6 +14,14 @@ tabs:
                 type: text
                 help: Short line shown beside the page title at the top of the page.
 
+              photo:
+                label: Photo
+                type: files
+                multiple: false
+                query: page.images
+                layout: cards
+                help: Left column, under the title; stays in view while the text scrolls on wide screens. Upload it to this page first. Leave empty for no photo.
+
               text:
                 label: Text
                 type: textarea

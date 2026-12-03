@@ -297,6 +297,35 @@
   transform: translateY(-50%);
 }
 
+/* About page photo (section-intro aside): starts one screen height below
+   the title, max 591 px (Figma About frame); sticky below the 80 px header
+   on wide screens. Fades in once when it scrolls into view (index.js adds
+   .is-visible). */
+.section-intro-aside {
+  max-width: 591px;
+  margin-top: 100vh;
+  opacity: 0;
+  transform: translateY(1rem);
+  transition: opacity 0.8s cubic-bezier(0.4, 0, 0.2, 1), transform 0.8s cubic-bezier(0.4, 0, 0.2, 1);
+}
+.section-intro-aside.is-visible {
+  opacity: 1;
+  transform: translateY(0);
+}
+@media (prefers-reduced-motion: reduce) {
+  .section-intro-aside {
+    opacity: 1;
+    transform: none;
+    transition: none;
+  }
+}
+@variant lg {
+  .section-intro-aside {
+    position: sticky;
+    top: calc(var(--header-height) + 32px);
+  }
+}
+
 /* Nothing may push the page wider than the screen. `clip`, unlike
    `hidden`, does not create a scroll container, so sticky and fixed
    elements keep working. On html only: body is capped at a max width

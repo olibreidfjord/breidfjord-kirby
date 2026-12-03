@@ -105,6 +105,7 @@ function initFadeObserver(selector, { threshold = 0.15, once = false } = {}) {
 
 function initFades() {
   initFadeObserver('.section-intro', { threshold: 0, once: true })
+  initFadeObserver('.section-intro-aside', { threshold: 0.15, once: true })
   initFadeObserver('.masonry-item')
 }
 

@@ -8,10 +8,19 @@
     {% set heading %}...{% endset %}
     {% set body %}...{% endset %}
     {% include '@snippets/section-intro.twig' with { heading, body } %}
+  Optional `aside` (pre-rendered markup) goes under the headline in the
+  left column and stays in view (sticky) on wide screens — the About
+  page photo.
 #}
+{%- set asideHtml = (aside ?? '')|trim -%}
 <div class="section-intro grid grid-cols-1 lg:grid-cols-12 gap-8 lg:gap-x-6 items-start">
-  <div class="section-intro-heading lg:col-span-6">
+  <div class="section-intro-heading lg:col-span-6{{ asideHtml ? ' lg:self-stretch' : '' }}">
     {{ heading }}
+    {%~ if asideHtml %}
+    <div class="section-intro-aside">
+      {{ aside }}
+    </div>
+    {%~ endif %}
   </div>
   <div class="section-intro-body lg:col-start-7 lg:col-span-6 lg:max-w-[624px]">
     {{ body }}
