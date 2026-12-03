@@ -428,8 +428,10 @@ html {
   width: min(clamp(18rem, 33.6vw, 40rem), calc(100svh - 19rem));
 }
 
-/* Tile caption (Figma Home tiles): title Bellefair 20/30, label Lato
-   14/20, circle arrow top-right. 26 px from image to title. */
+/* Tile captions (Figma, December 2026). .tile-title / .tile-label are
+   shared by the Home tiles and the Works overview tiles: title Bellefair
+   20/30, label Lato 14/20. Home adds the circle arrow, 26 px below the
+   image (.featured-caption). */
 .featured-caption {
   display: flex;
   justify-content: space-between;
@@ -437,7 +439,7 @@ html {
   gap: 1rem;
   margin-top: 26px;
 }
-.featured-title {
+.tile-title {
   font-family: 'Bellefair', serif;
   font-size: 20px;
   line-height: 30px;
@@ -445,7 +447,7 @@ html {
   text-transform: uppercase;
   color: #ffffff;
 }
-.featured-label {
+.tile-label {
   margin-top: 4px;
   font-family: 'Lato', sans-serif;
   font-weight: 400;

@@ -38,9 +38,9 @@
       {%~ for project in grp.members %}
       <a class="flex flex-col" href="{{ project.url }}">
         {%~ include '@snippets/grid-item.twig' with { image: project.getCoverImage } only ~%}
-        <h3 class="mt-4 text-2xl leading-[30px] uppercase tracking-[0.5px] text-white">{{ project.title }}</h3>
+        <h3 class="tile-title mt-4">{{ project.title }}</h3>
         {%~ if project.description.isNotEmpty and project.description.value|lower != (grp.label ?? '')|lower %}
-        <p class="mt-1 font-copy text-sm uppercase tracking-[1.7px] text-[#aeaeae]">{{ project.description }}</p>
+        <p class="tile-label">{{ project.description }}</p>
         {%~ endif %}
       </a>
       {%~ endfor %}
