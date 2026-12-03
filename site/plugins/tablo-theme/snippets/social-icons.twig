@@ -5,9 +5,11 @@
   {%~ for link in links %}
   {%~ with { icon: link.icon.toFile } ~%}
   <li><a
-    class="p-2 flex flex-row"
+    class="p-2 flex flex-row{{ labels ? ' items-center gap-4' : '' }}"
     href="{{ link.link.toUrl }}"
+    {%~ if not labels %}
     aria-label="{{ link.title }}"
+    {%~ endif %}
     {%~ if link.blank.toBool %}
     target="_blank"
     {%~ endif %}
@@ -26,6 +28,7 @@
         alt=""
       >
       {%- endif -%}
+      {%- if labels %}<span>{{ link.title }}</span>{% endif -%}
     </a
   ></li>
   {%~ endwith %}

@@ -257,6 +257,46 @@
   height: 20px;
 }
 
+/* Site footer, December 2026: accent rule, wordmark + copyright on the
+   left, FACEBOOK | INSTAGRAM on the right. Wordmark reuses .site-title. */
+.footer-rule {
+  border: 0;
+  border-top: 1px solid var(--color-accent);
+}
+
+.footer-meta,
+.footer-social a {
+  font-family: 'Bellefair', serif;
+  text-transform: uppercase;
+  font-size: 16px;
+  line-height: 24px;
+  letter-spacing: 1.6px;
+}
+
+.footer-social .social-icons svg,
+.footer-social .social-icons img {
+  width: 20px;
+  height: 20px;
+}
+
+/* 31 px accent divider, 28 px clear either side (20 px here + the
+   link's own 8 px padding). */
+.footer-social li + li {
+  position: relative;
+  margin-left: 20px;
+  padding-left: 20px;
+}
+.footer-social li + li::before {
+  content: '';
+  position: absolute;
+  left: 0;
+  top: 50%;
+  width: 1px;
+  height: 31px;
+  background: var(--color-accent);
+  transform: translateY(-50%);
+}
+
 /* Nothing may push the page wider than the screen. `clip`, unlike
    `hidden`, does not create a scroll container, so sticky and fixed
    elements keep working. On html only: body is capped at a max width

@@ -64,80 +64,21 @@
   {% endblock main %}
   </main>
 
-  {%~ if site.footerCTA.isNotEmpty
-      or site.footerMenu.isNotEmpty
-      or site.footerCopyright.isNotEmpty
-      or site.footerClaim.isNotEmpty
-  %}
-  <footer class="mt-8">
-    <hr class="mx-4 md:mx-8 my-8 text-current/10">
+  <footer class="site-footer mt-8 pt-5">
+    <hr class="footer-rule mx-4 md:mx-8">
 
-    {%~ if site.footerCTA.isNotEmpty ~%}
-    <section class="px-4 py-8 md:p-8">
-      <div class="grid grid-cols-1 xl:grid-cols-3 gap-8">
-        <div class="xl:col-start-2 xl:col-span-2 text-balance">
-
-          {% include '@snippets/blocks.twig' with { blocks: site.footerCTA.toBlocks } %}
-
-        </div>
+    <div class="pt-5 pb-[51px] md:px-4 flex flex-col items-start gap-4 lg:flex-row lg:items-center lg:justify-between">
+      <div class="p-4 flex flex-col gap-2 md:flex-row md:items-center md:gap-16">
+        <a class="site-title" href="{{ site.url }}">{{ site.title }}</a>
+        <p class="footer-meta">All rights reserved &copy; {{ 'now' | date('Y') }}</p>
       </div>
-    </section>
-
-    <hr class="mx-4 md:mx-8 my-8 text-current/10">
-    {%~ endif ~%}
-
-    {%~ if site.footerMenu.isNotEmpty %}
-    <nav class="py-4 md:p-4 text-metadata">
-      <ul class="p-2 md:flex md:flex-row md:flex-wrap gap-x-6">
-        {%~ for item in site.footerMenu.toStructure %}
-        <li>{%
-          include '@snippets/link.twig'
-          with {
-            class:     'p-2',
-            link:      item.link,
-            title:     item.title,
-            blank:     item.blank,
-            rel:       item.rel,
-            underline: true,
-          }
-        %}</li>
-        {%~ endfor %}
-      </ul>
-    </nav>
-    {%~ endif %}
-
-    {%~ if site.footerCopyright.isNotEmpty
-        or site.footerClaim.isNotEmpty
-        or site.socialLinks.isNotEmpty
-    %}
-    <div class="lg:flex lg:flex-row justify-between">
-      {%~ if site.footerCopyright.isNotEmpty or site.footerClaim.isNotEmpty %}
-      <div class="px-4 py-8 md:p-8">
-        <div class="copy text-xl">
-          <p>
-            {%- if site.footerCopyright.isNotEmpty %}
-            {{- site.footerCopyright | kirbytextinline -}}
-            {%- endif -%}
-            {%- if site.footerCopyright.isNotEmpty and site.footerClaim.isNotEmpty %}
-            <span class="inline-block mx-2 text-current/20">|</span>
-            {% endif -%}
-            {% if site.footerClaim.isNotEmpty %}
-            {{- site.footerClaim | kirbytextinline -}}
-            {% endif -%}
-          </p>
-        </div>
-      </div>
-      {%~ endif %}
 
       {%~ if site.socialLinks.isNotEmpty ~%}
-      <nav class="py-4 md:p-4">
-        {%~ include '@snippets/social-icons.twig' with { links: site.socialLinks.toStructure, class: 'p-2' } only ~%}
+      <nav class="footer-social" aria-label="Social media">
+        {%~ include '@snippets/social-icons.twig' with { links: site.socialLinks.toStructure, labels: true } only ~%}
       </nav>
       {%~ endif ~%}
     </div>
-    {%~ endif %}
-
   </footer>
-  {%~ endif %}
 
 {% endblock %}
