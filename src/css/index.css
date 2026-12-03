@@ -240,6 +240,22 @@
   background: #121d12;
 }
 
+/* Hides on scroll down, returns on scroll up (sticky-header.js). */
+.site-header {
+  transition: transform 0.35s cubic-bezier(0.4, 0, 0.2, 1);
+}
+.site-header.is-hidden {
+  transform: translateY(-100%);
+}
+.site-header:focus-within {
+  transform: none;
+}
+@media (prefers-reduced-motion: reduce) {
+  .site-header {
+    transition: none;
+  }
+}
+
 .site-header a,
 .site-header h1,
 .site-header button {
