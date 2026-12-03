@@ -159,7 +159,8 @@
   position: relative;
   width: 100vw;
   margin-left: calc(50% - 50vw);
-  height: 100svh;
+  margin-top: var(--header-height);
+  height: calc(100svh - var(--header-height));
   min-height: 0;
 }
 
@@ -221,83 +222,39 @@
   opacity: 0.85;
 }
 
-/* Nav — no hero */
-.site-nav-wrap {
-  position: sticky;
-  top: 0;
-  z-index: 9999;
+/* Site header, December 2026: a solid 80 px bar in the page background
+   on every page, wordmark always visible. Fixed, so it stays put under
+   Lenis; inner pages already pad their own tops (pt-[max(9rem,…)]) and
+   the home hero starts below it (see .hero-section). */
+:root {
+  --header-height: 80px;
 }
 
-/* Midnight header — nav stays visible; only the site title hides over the hero */
-.midnight-header {
+.site-header {
   position: fixed;
   top: 0;
   left: 0;
   right: 0;
   z-index: 9999;
+  height: var(--header-height);
+  background: #121d12;
 }
 
-/* Scrim behind the fixed nav — every page except the home hero. .is-light
-   only ever applies when page.isHomePage is false (see default.twig), so
-   this never renders over the homepage hero, which has its own entrance/
-   scroll treatment. Static CSS only — no scroll listeners, no interaction
-   with Lenis or the existing scroll-fade toggling.
-   The <header> below needs its own explicit position + z-index: a
-   positioned element (this ::before) always paints above a non-positioned
-   in-flow sibling regardless of DOM order, so without that the scrim would
-   sit on top of the nav content instead of behind it. */
-.midnight-header.is-light::before {
-  content: '';
-  position: absolute;
-  top: 0;
-  left: 0;
-  right: 0;
-  height: 8rem;
-  background: linear-gradient(to bottom, #121d12 0%, transparent 100%);
-  pointer-events: none;
-}
-
-.midnight-header.is-light header {
-  position: relative;
-  z-index: 1;
-}
-
-@variant lg {
-  /* While the hero is in view, align the nav's right edge with the hero border */
-  .midnight-header header {
-    padding-right: 5vw;
-    transition: padding-right 0.4s cubic-bezier(0.4, 0, 0.2, 1);
-  }
-
-  /* Past the hero, the nav settles back to its normal edge padding */
-  .midnight-header.is-light header {
-    padding-right: 1.5rem;
-  }
-}
-
-.midnight-header a,
-.midnight-header h1,
-.midnight-header button {
+.site-header a,
+.site-header h1,
+.site-header button {
   color: white;
 }
 
-.midnight-header svg {
+#mobile-menu-toggle svg {
   stroke: white;
 }
 
-.midnight-header figure {
-  opacity: 0;
-  visibility: hidden;
-  transform: translateY(-8px);
-  transition: opacity 0.4s cubic-bezier(0.4, 0, 0.2, 1), transform 0.4s cubic-bezier(0.4, 0, 0.2, 1), visibility 0s linear 0.4s;
-}
-
-/* Site title revealed once scrolled past the hero */
-.midnight-header.is-light figure {
-  opacity: 1;
-  visibility: visible;
-  transform: translateY(0);
-  transition: opacity 0.4s cubic-bezier(0.4, 0, 0.2, 1), transform 0.4s cubic-bezier(0.4, 0, 0.2, 1);
+/* Social icons beside the nav: 20 px (the footer default is 24 px). */
+.site-header .social-icons svg,
+.site-header .social-icons img {
+  width: 20px;
+  height: 20px;
 }
 
 /* Nothing may push the page wider than the screen. `clip`, unlike
@@ -361,14 +318,11 @@ html {
 }
 
 /* Current page in the desktop nav: the underline was removed on purpose,
-   so the other links dim slightly instead. Not over the home hero photo,
-   where dimmed links would be hard to read on bright glass. */
-.midnight-header.is-light nav:has([aria-current="page"]) a,
-.site-nav-wrap nav:has([aria-current="page"]) a {
+   so the other links dim slightly instead. */
+.site-header nav:has([aria-current="page"]) a {
   transition: opacity 0.2s ease;
 }
-.midnight-header.is-light nav:has([aria-current="page"]) a:not([aria-current="page"]):not(:hover):not(:focus-visible),
-.site-nav-wrap nav:has([aria-current="page"]) a:not([aria-current="page"]):not(:hover):not(:focus-visible) {
+.site-header nav:has([aria-current="page"]) a:not([aria-current="page"]):not(:hover):not(:focus-visible) {
   opacity: 0.6;
 }
 
@@ -469,11 +423,10 @@ body {
 }
 
 /* Homepage hero entrance — plays once on load/arrival (home only:
-   .hero-entrance is only ever added to .midnight-header server-side when
-   page.isHomePage; .hero-img/.hero-title/.hero-subtitle only ever exist in
-   the DOM on the homepage to begin with). Pure CSS keyframes, no JS —
+   .hero-img/.hero-title/.hero-subtitle only ever exist in the DOM on the
+   homepage). The header bar itself does not animate. Pure CSS keyframes, no JS —
    nothing here reads or reacts to scroll state, so it can't conflict with
-   Lenis or the header's scroll-linked .is-light toggling.
+   Lenis.
    .hero-image-wrap (not .hero-img) carries the zoom, and .hero-img's own
    animation only ever touches opacity — .hero-img's transform stays
    permanently owned by hero-parallax.js (translateY + its constant safety
@@ -505,11 +458,6 @@ body {
   backface-visibility: hidden;
 }
 
-.midnight-header.hero-entrance {
-  opacity: 0;
-  animation: hero-entrance-rise 1s cubic-bezier(0.4, 0, 0.2, 1) 0.5s forwards;
-}
-
 .hero-title {
   opacity: 0;
   animation: hero-entrance-rise 1s cubic-bezier(0.4, 0, 0.2, 1) 0.7s forwards;
@@ -523,7 +471,6 @@ body {
 @media (prefers-reduced-motion: reduce) {
   .hero-img,
   .hero-image-wrap,
-  .midnight-header.hero-entrance,
   .hero-title,
   .hero-subtitle {
     opacity: 1;
@@ -532,27 +479,29 @@ body {
   }
 }
 
-/* Nav uppercase */
-.midnight-header nav a,
-.site-nav-wrap nav a {
+/* Nav: Bellefair caps 16/24, 1.6 px tracking */
+.site-header nav a {
   text-transform: uppercase;
-  letter-spacing: 0.1em;
+  letter-spacing: 1.6px;
   font-family: 'Bellefair', serif;
-  font-size: clamp(0.5rem, 8vw, 1rem);
+  font-size: 16px;
+  line-height: 24px;
 }
 
 /* Nav — no underline */
-.midnight-header nav a span,
-.site-nav-wrap nav a span {
+.site-header nav a span {
   text-decoration: none !important;
 }
 
-/* Site title */
-.midnight-header h1,
-.site-nav-wrap h1 {
+/* Wordmark: Bellefair caps 20/36, 1.6 px tracking */
+.site-title {
   font-family: 'Bellefair', serif;
+  font-weight: 400;
   text-transform: uppercase;
-  letter-spacing: 0.05em;
+  font-size: 20px;
+  line-height: 36px;
+  letter-spacing: 1.6px;
+  white-space: nowrap;
 }
 
 /* Body copy — paragraph text under headings, site-wide. Headings/nav stay Bellefair. */
@@ -575,9 +524,8 @@ body {
 
 /* Project gallery lightbox — built/toggled in src/js/lightbox.js.
    Shown/hidden via opacity + a visibility transition-delay on hide, same
-   technique already used above for .midnight-header figure's scroll
-   reveal, rather than display:none (which can't be transitioned) or a
-   second show/hide mechanism. z-index sits above .midnight-header's 9999
+   visibility-delay technique, rather than display:none (which can't be transitioned) or a
+   second show/hide mechanism. z-index sits above .site-header's 9999
    so the viewer covers the nav too. */
 .lightbox {
   position: fixed;

@@ -72,34 +72,6 @@ document.addEventListener('DOMContentLoaded', function () {
   initFeaturedScroll()
 })
 
-// Midnight header
-function initMidnightHeader() {
-  const header = document.querySelector('[data-js="midnightHeader"]')
-  if (!header) return
-
-  const hero = document.querySelector('.hero-section')
-  if (!hero) return
-
-  const check = () => {
-    const heroBottom = hero.getBoundingClientRect().bottom
-    if (heroBottom <= (window.innerHeight * 0.1)) {
-      header.classList.add('is-light')
-    } else {
-      header.classList.remove('is-light')
-    }
-  }
-
-  window.addEventListener('scroll', check, { passive: true })
-  window.addEventListener('resize', check)
-  check()
-}
-
-document.addEventListener('turbo:load', initMidnightHeader)
-document.addEventListener('DOMContentLoaded', function () {
-  if (typeof Turbo !== 'undefined') return
-  initMidnightHeader()
-})
-
 // Fade-in-on-scroll — shared by .section-intro and .masonry-item (each
 // selector's own CSS drives what actually fades/staggers; this just
 // toggles the trigger class via IntersectionObserver).

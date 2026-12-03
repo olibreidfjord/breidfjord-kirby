@@ -14,5 +14,10 @@
     "build:js": "esbuild src/js/index.js --bundle --outfile=site/plugins/tablo-theme/assets/main.js --minify --target=es2020,chrome90,firefox90,safari14",
     "build": "npm run build:css && npm run build:js",
     "test": "php tests/artwork-caption.php && node --test tests/*.test.mjs"
+  },
+  "allowScripts": {
+    "esbuild@0.25.9": true,
+    "@tailwindcss/oxide@4.1.12": true,
+    "@parcel/watcher@2.5.1": true
   }
 }

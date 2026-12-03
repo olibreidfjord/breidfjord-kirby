@@ -9,7 +9,7 @@ export function getLenisInstance() {
 // Native (non-wrapper) mode only — Lenis drives the real window.scrollY via
 // window.scrollTo() each frame rather than a transformed virtual-scroll
 // container, so position:fixed/sticky and existing scroll-position reads
-// (midnight header, sticky header, gallery fade) all keep working unchanged.
+// (featured row, sticky header, gallery fade) all keep working unchanged.
 export function initSmoothScroll() {
   if (window.matchMedia("(prefers-reduced-motion: reduce)").matches) return;
 
