@@ -16,7 +16,7 @@
     {% set body %}
       <div class="copy">
         {%~ if page.standfirst.isNotEmpty %}
-        <p>{{ page.standfirst }}</p>
+        <p class="lead">{{ page.standfirst }}</p>
         {%~ endif %}
         {%~ if page.text.isNotEmpty %}
         {{ page.text.kirbytext | raw }}
@@ -45,7 +45,7 @@
       {%~ endif %}
     {% endset %}
 
-    <div class="page-intro">
+    <div class="page-intro page-intro--{{ page.slug }}">
       {% include '@snippets/section-intro.twig' with { heading, body, aside } %}
     </div>
 

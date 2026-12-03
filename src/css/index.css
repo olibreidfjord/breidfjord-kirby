@@ -358,6 +358,13 @@ html {
 .page-intro .copy p {
   color: #aeaeae;
 }
+/* Contact details under the intro (Figma Contact frame): Lato Light
+   19/26.6 in #e9ebe7; the email link keeps the accent link colour. */
+.page-intro--contact .copy p:not(.lead) {
+  font-size: 19px;
+  line-height: 26.6px;
+  color: #e9ebe7;
+}
 
 /* Links in running copy take the accent text colour. */
 .copy a:not(.button, .pill) {
