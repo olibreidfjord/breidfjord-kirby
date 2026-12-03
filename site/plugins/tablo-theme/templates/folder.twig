@@ -10,7 +10,7 @@
 
     {% set heading %}
       {%~ if headingBlock %}
-      {% include '@snippets/blocks/heading.twig' with { block: headingBlock } %}
+      {% include '@snippets/blocks/heading.twig' with { block: headingBlock, split: true } %}
       {%~ endif %}
     {% endset %}
 

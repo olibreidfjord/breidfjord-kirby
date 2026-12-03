@@ -5,7 +5,7 @@
   <section class="px-4 pt-[max(9rem,15%)] pb-0 md:px-8">
 
     {% set heading %}
-      {% include '@snippets/title.twig' %}
+      {% include '@snippets/title.twig' with { split: true } %}
     {% endset %}
 
     {% set body %}

@@ -1,0 +1,19 @@
+{#
+  Splits a plain-text page title onto two lines of about equal length
+  ("Works / Overview", "Works in / Churches", "Woven works / and
+  vestments"). One-word titles stay on one line. Pass: text.
+-#}
+{%- set words = text|trim|split(' ') -%}
+{%- if words|length < 2 -%}
+{{- text|trim -}}
+{%- else -%}
+{%- set total = text|trim|length -%}
+{%- set best = 1 -%}
+{%- set bestDiff = 9999 -%}
+{%- for i in 1..(words|length - 1) -%}
+{%- set firstLength = words|slice(0, i)|join(' ')|length -%}
+{%- set diff = (2 * firstLength - total + 1)|abs -%}
+{%- if diff < bestDiff -%}{%- set best = i -%}{%- set bestDiff = diff -%}{%- endif -%}
+{%- endfor -%}
+{{- words|slice(0, best)|join(' ') -}}<br>{{- words|slice(best)|join(' ') -}}
+{%- endif -%}

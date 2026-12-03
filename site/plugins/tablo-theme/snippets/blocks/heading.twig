@@ -7,5 +7,11 @@
   size5xl: 'text-5xl',
   size6xl: 'text-6xl',
   size7xl: 'text-7xl',
-}[block.size.value]) }}">{{ block.text.value | raw }}</{{ block.level.value }}>
+}[block.size.value]) }}">
+{%- if split and '<' not in block.text.value and '&' not in block.text.value -%}
+{% include '@snippets/title-lines.twig' with { text: block.text.value } only %}
+{%- else -%}
+{{ block.text.value | raw }}
+{%- endif -%}
+</{{ block.level.value }}>
 </div>
