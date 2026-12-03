@@ -75,7 +75,10 @@ document.addEventListener('DOMContentLoaded', function () {
 // Fade-in-on-scroll — shared by .section-intro and .masonry-item (each
 // selector's own CSS drives what actually fades/staggers; this just
 // toggles the trigger class via IntersectionObserver).
-function initFadeObserver(selector) {
+// `once`: stay visible after the first reveal. Intros use it with a 0
+// threshold, because a tall intro (the whole About text) can never show
+// 15% of itself on screen and would otherwise stay half-faded.
+function initFadeObserver(selector, { threshold = 0.15, once = false } = {}) {
   const items = document.querySelectorAll(selector)
   if (!items.length) return
 
@@ -86,15 +89,22 @@ function initFadeObserver(selector) {
 
   const observer = new IntersectionObserver((entries) => {
     entries.forEach((entry) => {
+      if (once) {
+        if (entry.isIntersecting) {
+          entry.target.classList.add('is-visible')
+          observer.unobserve(entry.target)
+        }
+        return
+      }
       entry.target.classList.toggle('is-visible', entry.isIntersecting)
     })
-  }, { threshold: 0.15, rootMargin: '0px 0px -10% 0px' })
+  }, { threshold, rootMargin: '0px 0px -10% 0px' })
 
   items.forEach((item) => observer.observe(item))
 }
 
 function initFades() {
-  initFadeObserver('.section-intro')
+  initFadeObserver('.section-intro', { threshold: 0, once: true })
   initFadeObserver('.masonry-item')
 }
 

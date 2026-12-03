@@ -2,16 +2,26 @@
 
 {% block main %}
 
-  <section class="px-4 pt-[max(9rem,20%)] md:px-8">
+  {#
+    Text pages (About, Contact): title left, standfirst and body text in
+    the right-hand column from the top, same layout and lead style as the
+    Works intro (section-intro.twig).
+  #}
+  <section class="px-4 pt-[max(9rem,20%)] pb-[10%] md:px-8">
 
     {% set heading %}
       {% include '@snippets/title.twig' %}
     {% endset %}
 
     {% set body %}
-      {%~ if page.standfirst.isNotEmpty %}
-      <p class="text-2xl font-copy text-[#aeaeae]">{{ page.standfirst }}</p>
-      {%~ endif %}
+      <div class="copy">
+        {%~ if page.standfirst.isNotEmpty %}
+        <p>{{ page.standfirst }}</p>
+        {%~ endif %}
+        {%~ if page.text.isNotEmpty %}
+        {{ page.text.kirbytext | raw }}
+        {%~ endif %}
+      </div>
     {% endset %}
 
     <div class="page-intro">
@@ -19,15 +29,5 @@
     </div>
 
   </section>
-
-  {%~ if page.text.isNotEmpty %}
-  <section class="px-4 pt-16 pb-[10%] md:px-8">
-
-    <div class="copy longform text-2xl max-w-copy">
-      {{ page.text.kirbytext | raw }}
-    </div>
-
-  </section>
-  {%~ endif %}
 
 {% endblock main %}

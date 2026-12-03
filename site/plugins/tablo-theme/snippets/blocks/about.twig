@@ -1,22 +1,23 @@
 {#
-  Short about block (home): photo left, text right, on the same two-column
-  grid as the page intro so the text lines up with the lead paragraph.
+  Short about block (home): photo left, text right, on the same 12-column
+  grid as the page intro so the text lines up with the lead paragraph
+  (column 7). Photo starts on the column 2 line, max 456 px wide.
   Put it in a full-width layout row.
 #}
 {% set photo = block.image.toFile %}
-<div class="about-block max-w-7xl mr-auto grid grid-cols-1 lg:grid-cols-2 gap-8 items-start">
-  <div class="lg:flex lg:justify-end">
+<div class="about-block grid grid-cols-1 lg:grid-cols-12 gap-8 lg:gap-x-6 items-start">
+  <div class="lg:col-start-2 lg:col-span-5">
     {%~ if photo %}
     {%~ set thumb = photo.thumb({ width: 864, format: 'webp' }) %}
     <img
-      class="w-full h-auto lg:max-w-[27rem]"
+      class="w-full h-auto lg:max-w-[456px]"
       src="{{ thumb.url }}"
       srcset="{{ photo.srcset({
         '432w':  { width: 432,  format: 'webp' },
         '864w':  { width: 864,  format: 'webp' },
         '1296w': { width: 1296, format: 'webp' },
       }) }}"
-      sizes="(min-width: 1024px) 27rem, 100vw"
+      sizes="(min-width: 1024px) 456px, 100vw"
       width="{{ thumb.width }}"
       height="{{ thumb.height }}"
       alt="{{ photo.alt }}"
@@ -25,7 +26,7 @@
     >
     {%~ endif %}
   </div>
-  <div class="flex flex-col gap-4 lg:max-w-[33rem]">
+  <div class="flex flex-col gap-4 lg:col-start-7 lg:col-span-6 lg:max-w-[33rem]">
     {%~ if block.heading.isNotEmpty %}
     <h2 class="text-4xl uppercase tracking-[0.7px]">{{ block.heading }}</h2>
     {%~ endif %}

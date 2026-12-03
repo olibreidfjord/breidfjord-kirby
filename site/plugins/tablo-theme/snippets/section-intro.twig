@@ -1,17 +1,19 @@
 {#
   Two-column editorial intro: headline left, body copy right, top-aligned,
-  collapsing to a single stacked column below lg. Shared by the home,
+  collapsing to a single stacked column below lg. From lg up it sits on the
+  12-column grid (24 px gutters inside the 32 px page margins): headline in
+  columns 1-6, body from column 7 (732 px at 1440 px wide), max 624 px. Shared by the home,
   works, and individual project pages — callers pass pre-rendered
   heading/body markup:
     {% set heading %}...{% endset %}
     {% set body %}...{% endset %}
     {% include '@snippets/section-intro.twig' with { heading, body } %}
 #}
-<div class="section-intro max-w-7xl mr-auto grid grid-cols-1 lg:grid-cols-2 gap-8 items-start">
-  <div class="section-intro-heading">
+<div class="section-intro grid grid-cols-1 lg:grid-cols-12 gap-8 lg:gap-x-6 items-start">
+  <div class="section-intro-heading lg:col-span-6">
     {{ heading }}
   </div>
-  <div class="section-intro-body">
+  <div class="section-intro-body lg:col-start-7 lg:col-span-6 lg:max-w-[624px]">
     {{ body }}
   </div>
 </div>
