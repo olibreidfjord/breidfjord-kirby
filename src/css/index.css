@@ -405,7 +405,9 @@ html {
   .featured-track { gap: 3rem; padding-right: 2rem; }
 }
 @variant lg {
-  .featured-tile { width: clamp(18rem, 31vw, 30rem); }
+  /* 33.6vw = ~484 px at 1440 px wide (Figma Home tiles), 52 px apart. */
+  .featured-tile { width: clamp(18rem, 33.6vw, 40rem); }
+  .featured-track { gap: 52px; }
 }
 .featured.is-pinned .featured-sticky {
   /* Sized to its content; featured-scroll.js sets `top` so it pins centred
@@ -423,7 +425,52 @@ html {
 }
 .featured.is-pinned .featured-tile {
   /* Never taller than the screen allows, so the whole tile and caption fit. */
-  width: min(clamp(18rem, 31vw, 30rem), calc(100svh - 19rem));
+  width: min(clamp(18rem, 33.6vw, 40rem), calc(100svh - 19rem));
+}
+
+/* Tile caption (Figma Home tiles): title Bellefair 20/30, label Lato
+   14/20, circle arrow top-right. 26 px from image to title. */
+.featured-caption {
+  display: flex;
+  justify-content: space-between;
+  align-items: flex-start;
+  gap: 1rem;
+  margin-top: 26px;
+}
+.featured-title {
+  font-family: 'Bellefair', serif;
+  font-size: 20px;
+  line-height: 30px;
+  letter-spacing: 0.5px;
+  text-transform: uppercase;
+  color: #ffffff;
+}
+.featured-label {
+  margin-top: 4px;
+  font-family: 'Lato', sans-serif;
+  font-weight: 400;
+  font-size: 14px;
+  line-height: 20px;
+  letter-spacing: 1.7px;
+  text-transform: uppercase;
+  color: #aeaeae;
+}
+.circle-arrow {
+  flex: none;
+  margin-top: 2px;
+  color: var(--color-accent);
+  transition: color 0.2s ease, transform 0.2s ease;
+}
+.group:hover .circle-arrow,
+.group:focus-visible .circle-arrow {
+  color: #ffffff;
+  transform: translateX(3px);
+}
+@media (prefers-reduced-motion: reduce) {
+  .group:hover .circle-arrow,
+  .group:focus-visible .circle-arrow {
+    transform: none;
+  }
 }
 
 /* About block (home) */

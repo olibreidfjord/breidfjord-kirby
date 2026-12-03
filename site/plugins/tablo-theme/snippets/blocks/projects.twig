@@ -37,7 +37,7 @@
                   '960w':  { width: 960,  height: 960,  crop: true, format: 'webp' },
                   '1200w': { width: 1200, height: 1200, crop: true, format: 'webp' },
                 }) }}"
-                sizes="(min-width: 1024px) 31vw, 80vw"
+                sizes="(min-width: 1024px) 34vw, 80vw"
                 width="720"
                 height="720"
                 alt=""
@@ -49,10 +49,15 @@
                 <span class="grid-hover-label">View</span>
               </div>
             </div>
-            <h3 class="mt-6 text-2xl leading-[30px] uppercase tracking-[0.5px] text-white">{{ project.title }}</h3>
-            {%~ if project.description.isNotEmpty %}
-            <p class="mt-1 font-copy text-sm uppercase tracking-[1.7px] text-[#aeaeae]">{{ project.description }}</p>
-            {%~ endif %}
+            <div class="featured-caption">
+              <div>
+                <h3 class="featured-title">{{ project.title }}</h3>
+                {%~ if project.description.isNotEmpty %}
+                <p class="featured-label">{{ project.description }}</p>
+                {%~ endif %}
+              </div>
+              {%~ include '@snippets/icon-circle-arrow.twig' ~%}
+            </div>
           </a>
         </li>
         {%~ endfor %}
