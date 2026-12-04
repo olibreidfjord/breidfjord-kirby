@@ -73,6 +73,26 @@ document.addEventListener('DOMContentLoaded', function () {
   initHomeParallax()
 })
 
+// Links to other websites open in a new tab (December 2026): social
+// links, links in page text, anything whose host isn't this site. Links
+// within the site, mailto: and tel: stay as they are. Turbo leaves
+// target="_blank" links alone.
+function initExternalLinks() {
+  document.querySelectorAll('a[href]').forEach((a) => {
+    const url = new URL(a.getAttribute('href'), location.href)
+    if (!/^https?:$/.test(url.protocol) || url.host === location.host) return
+    a.target = '_blank'
+    const rel = new Set((a.rel || '').split(/\s+/).filter(Boolean))
+    rel.add('noopener')
+    a.rel = [...rel].join(' ')
+  })
+}
+document.addEventListener('turbo:load', initExternalLinks)
+document.addEventListener('DOMContentLoaded', function () {
+  if (typeof Turbo !== 'undefined') return
+  initExternalLinks()
+})
+
 // Featured works pinned row (home)
 document.addEventListener('turbo:load', initFeaturedScroll)
 document.addEventListener('DOMContentLoaded', function () {
