@@ -36,8 +36,8 @@
     {%~ endif %}
     <div class="grid grid-cols-2 lg:grid-cols-4 gap-x-8 gap-y-12 items-start">
       {%~ for project in grp.members %}
-      <a class="flex flex-col" href="{{ project.url }}">
-        {%~ include '@snippets/grid-item.twig' with { image: project.getCoverImage } only ~%}
+      <a class="group flex flex-col" href="{{ project.url }}">
+        {%~ include '@snippets/grid-item.twig' with { image: project.getCoverImage, overlay: true } only ~%}
         <h3 class="tile-title mt-4">{{ project.title }}</h3>
         {%~ if project.description.isNotEmpty and project.description.value|lower != (grp.label ?? '')|lower %}
         <p class="tile-label">{{ project.description }}</p>
