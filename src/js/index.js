@@ -6,6 +6,7 @@ import { initSmoothScroll } from "./smooth-scroll";
 import { initHeroParallax } from "./hero-parallax";
 import { initLightbox } from "./lightbox";
 import { initFeaturedScroll } from "./featured-scroll";
+import { initHomeParallax } from "./home-parallax";
 
 // Page
 
@@ -63,6 +64,13 @@ document.addEventListener('turbo:load', initLightbox)
 document.addEventListener('DOMContentLoaded', function () {
   if (typeof Turbo !== 'undefined') return
   initLightbox()
+})
+
+// Home section parallax
+document.addEventListener('turbo:load', initHomeParallax)
+document.addEventListener('DOMContentLoaded', function () {
+  if (typeof Turbo !== 'undefined') return
+  initHomeParallax()
 })
 
 // Featured works pinned row (home)
