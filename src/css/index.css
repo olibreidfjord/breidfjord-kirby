@@ -482,7 +482,10 @@ html {
   margin-bottom: 2.5rem;
 }
 .featured-viewport {
-  margin-right: -1rem;
+  /* Bleeds to the right edge of the window, even when the page is capped
+     at the container width (100rem) on very wide screens. Works because
+     the row's column is centred: 50% - 50vw is the gap to the window edge. */
+  margin-right: calc(50% - 50vw);
   padding-bottom: 1rem;
   overflow-x: auto;
   overscroll-behavior-x: contain;
@@ -504,12 +507,12 @@ html {
   scroll-snap-align: start;
 }
 @variant md {
-  .featured-viewport { margin-right: -2rem; }
   .featured-track { gap: 3rem; padding-right: 2rem; }
 }
 @variant lg {
-  /* 33.6vw = ~484 px at 1440 px wide (Figma Home tiles), 52 px apart. */
-  .featured-tile { width: clamp(18rem, 33.6vw, 40rem); }
+  /* 33.6vw = ~484 px at 1440 px wide (Figma Home tiles), 52 px apart;
+     capped at 484 px so wider screens show more tiles, not bigger ones. */
+  .featured-tile { width: clamp(18rem, 33.6vw, 484px); }
   .featured-track { gap: 52px; }
 }
 .featured.is-pinned .featured-sticky {
@@ -528,7 +531,7 @@ html {
 }
 .featured.is-pinned .featured-tile {
   /* Never taller than the screen allows, so the whole tile and caption fit. */
-  width: min(clamp(18rem, 33.6vw, 40rem), calc(100svh - 19rem));
+  width: min(clamp(18rem, 33.6vw, 484px), calc(100svh - 19rem));
 }
 
 /* Tile captions (Figma, December 2026). .tile-title / .tile-label are
