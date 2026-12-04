@@ -65,6 +65,10 @@
   </style>
 
   {%~ if option('tablo.theme.smoothNavigation') %}
+  {#- Turbo wraps its page swaps in a view transition (styles in index.css). -#}
+  <meta name="view-transition" content="same-origin">
+  {#- No cached preview first: it made the transition play twice. -#}
+  <meta name="turbo-cache-control" content="no-preview">
   <script type="module" src="https://cdn.jsdelivr.net/npm/@hotwired/turbo@8.0.23/dist/turbo.es2017-esm.min.js"></script>
   {%~ endif %}
 

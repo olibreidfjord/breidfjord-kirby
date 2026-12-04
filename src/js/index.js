@@ -111,7 +111,18 @@ function initFadeObserver(selector, { threshold = 0.15, once = false } = {}) {
   items.forEach((item) => observer.observe(item))
 }
 
+// Arriving by a Turbo page swap, the page transition already reveals the
+// page, so the intros show at once instead of fading a second time. The
+// class goes on <html> before the new page renders (html persists across
+// Turbo visits); a full page load starts without it and still fades.
+document.addEventListener('turbo:before-render', () => {
+  document.documentElement.classList.add('arrived-by-transition')
+})
+
 function initFades() {
+  if (document.documentElement.classList.contains('arrived-by-transition')) {
+    document.querySelectorAll('.section-intro').forEach((el) => el.classList.add('is-visible'))
+  }
   initFadeObserver('.section-intro', { threshold: 0, once: true })
   initFadeObserver('.section-intro-aside', { threshold: 0.15, once: true })
   initFadeObserver('.masonry-item')

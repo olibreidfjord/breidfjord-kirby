@@ -342,6 +342,59 @@
   }
 }
 
+/* Page transitions (December 2026): view transitions. Turbo (smooth
+   navigation, blank.twig) runs them on its page swaps via the
+   <meta name="view-transition"> tag; @view-transition covers normal page
+   loads if Turbo is ever switched off. The header stays put; the old page fades out (0.2 s) and the new page
+   wipes in from top to bottom while fading up (0.6 s). Browsers without
+   support (Firefox for now) just load pages as before. Off with reduced
+   motion. Same-site navigations only. */
+@view-transition {
+  navigation: auto;
+}
+@media (prefers-reduced-motion: reduce) {
+  @view-transition {
+    navigation: none;
+  }
+  ::view-transition-old(root),
+  ::view-transition-new(root) {
+    animation: none;
+  }
+}
+.site-header {
+  view-transition-name: site-header;
+}
+::view-transition-group(site-header),
+::view-transition-old(site-header),
+::view-transition-new(site-header) {
+  animation: none;
+}
+::view-transition-old(root) {
+  animation: page-out 0.2s cubic-bezier(0.4, 0, 0.2, 1) both;
+}
+::view-transition-new(root) {
+  animation: page-in 0.6s cubic-bezier(0.4, 0, 0.2, 1) 0.1s both;
+}
+@keyframes page-out {
+  to { opacity: 0; }
+}
+@keyframes page-in {
+  from {
+    opacity: 0;
+    clip-path: inset(0 0 100% 0);
+  }
+  to {
+    opacity: 1;
+    clip-path: inset(0 0 0 0);
+  }
+}
+
+/* After a Turbo page swap the intros skip their fade (see index.js). */
+.arrived-by-transition .section-intro-heading,
+.arrived-by-transition .section-intro-body {
+  transition: none;
+}
+
 /* Nothing may push the page wider than the screen. `clip`, unlike
    `hidden`, does not create a scroll container, so sticky and fixed
    elements keep working. On html only: body is capped at a max width
