@@ -43,6 +43,12 @@
   {%~ with { favicon: site.favicon.toFile } %}
   <link rel="icon" type="{{ favicon.mime }}" href="{{ favicon.url }}">
   {%~ endwith %}
+  {%~ else %}
+  {#- "LB" in Bellefair on #121d12 (December 2026). The panel's Favicon
+      field, if ever filled in, takes over from these. -#}
+  <link rel="icon" href="/favicon.ico" sizes="48x48">
+  <link rel="icon" href="/assets/favicon/favicon.svg" type="image/svg+xml">
+  <link rel="apple-touch-icon" href="/assets/favicon/apple-touch-icon.png">
   {%~ endif %}
 
   <link rel="stylesheet" href="{{ kirby.plugin('tablo/theme').asset('main.css').mediaUrl }}">
