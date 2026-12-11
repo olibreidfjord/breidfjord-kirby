@@ -7,6 +7,7 @@ import { initHeroParallax } from "./hero-parallax";
 import { initLightbox } from "./lightbox";
 import { initFeaturedScroll } from "./featured-scroll";
 import { initHomeParallax } from "./home-parallax";
+import { initMegaMenu } from "./mega-menu";
 
 // Page
 
@@ -64,6 +65,13 @@ document.addEventListener('turbo:load', initLightbox)
 document.addEventListener('DOMContentLoaded', function () {
   if (typeof Turbo !== 'undefined') return
   initLightbox()
+})
+
+// Works mega menu (header)
+document.addEventListener('turbo:load', initMegaMenu)
+document.addEventListener('DOMContentLoaded', function () {
+  if (typeof Turbo !== 'undefined') return
+  initMegaMenu()
 })
 
 // Home section parallax

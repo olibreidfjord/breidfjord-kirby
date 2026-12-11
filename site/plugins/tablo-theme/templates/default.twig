@@ -18,7 +18,8 @@
       <nav class="hidden lg:block">
         <ul class="flex flex-row flex-wrap gap-x-6">
           {%~ for item in site.mainMenu.toStructure %}
-          <li>{% include '@snippets/link.twig' with { class: 'p-2', link: item.link, title: item.title, blank: item.blank, rel: item.rel, underline: item.link.toPage.isOpen } %}</li>
+          {%~ set linkedPage = item.link.toPage %}
+          <li{% if linkedPage and linkedPage.id == 'projects' %} data-mega-trigger{% endif %}>{% include '@snippets/link.twig' with { class: 'p-2', link: item.link, title: item.title, blank: item.blank, rel: item.rel, underline: item.link.toPage.isOpen } %}</li>
           {%~ endfor %}
         </ul>
       </nav>
@@ -37,6 +38,7 @@
       </button>
     </div>
   </header>
+  {% include '@snippets/mega-menu.twig' %}
 </div>
 
 {%~ if site.hero.isNotEmpty and page.isHomePage ~%}

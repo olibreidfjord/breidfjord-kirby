@@ -1,0 +1,34 @@
+{#
+  Works mega menu (December 2026). Opens under the header when you hover or
+  focus WORKS on large screens: the Works groups as columns, plus a cover
+  preview that follows the category you hover. Behaviour in mega-menu.js,
+  styles in index.css (.mega). Hidden below lg, where the burger menu is.
+#}
+{%- set groups = site.worksGroups -%}
+{%- if groups -%}
+{%- set firstCover = (groups|first).members.first.getCoverImage -%}
+<div class="mega" id="mega-works" data-mega-panel>
+  <div class="mega-inner">
+    <div class="mega-grid">
+      {%~ for grp in groups %}
+      <div class="mega-col" style="--i: {{ loop.index0 }}">
+        <p class="mega-label">{{ grp.label ?? 'More' }}</p>
+        <ul>
+          {%~ for project in grp.members %}
+          {%~ set cover = project.getCoverImage %}
+          <li><a class="mega-link" href="{{ project.url }}"
+            {%- if cover and cover.type == 'image' %} data-mega-cover="{{ cover.thumb({ width: 640, height: 640, crop: true, format: 'webp' }).url }}"{% endif -%}
+          >{{ project.title }}</a></li>
+          {%~ endfor %}
+        </ul>
+      </div>
+      {%~ endfor %}
+      <div class="mega-preview" style="--i: {{ groups|length }}" aria-hidden="true">
+        {%~ if firstCover and firstCover.type == 'image' %}
+        <img src="{{ firstCover.thumb({ width: 640, height: 640, crop: true, format: 'webp' }).url }}" alt="" width="640" height="640" data-mega-preview>
+        {%~ endif %}
+      </div>
+    </div>
+  </div>
+</div>
+{%- endif -%}

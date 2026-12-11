@@ -1,29 +1,10 @@
 {#
   Works index, grouped. Each category carries a "group" field (project
-  blueprint); groups show in the fixed order below, categories inside a
-  group in panel order. Categories with no group come last, without a
-  heading, so nothing disappears before groups are assigned.
+  blueprint); site.worksGroups (plugin index.php) returns the groups in
+  their fixed order, categories inside a group in panel order. Categories
+  with no group come last, without a heading.
 #}
-{% set groups = {
-  'stained-glass': 'Stained glass',
-  'paintings': 'Paintings',
-  'textiles-sculptures-exhibitions': 'Textiles, sculptures and exhibitions',
-  'drawings': 'Drawings',
-} %}
-{% set all = site.find('projects').children().listed %}
-{% set sets = [] %}
-{% for key, label in groups %}
-  {% set members = [] %}
-  {% for project in all %}
-    {% if project.group.value == key %}{% set members = members|merge([project]) %}{% endif %}
-  {% endfor %}
-  {% if members is not empty %}{% set sets = sets|merge([{ label: label, members: members }]) %}{% endif %}
-{% endfor %}
-{% set rest = [] %}
-{% for project in all %}
-  {% if project.group.value not in groups|keys %}{% set rest = rest|merge([project]) %}{% endif %}
-{% endfor %}
-{% if rest is not empty %}{% set sets = sets|merge([{ label: null, members: rest }]) %}{% endif %}
+{% set sets = site.worksGroups %}
 
 <div class="flex flex-col gap-24">
   {%~ for grp in sets %}

@@ -1,75 +1,62 @@
-<nav id="mobile-menu" class="fixed inset-0 z-999 w-full h-full flex flex-col lg:hidden" role="dialog" aria-modal="true" hidden>
-  <div id="mobile-menu-overlay" class="absolute inset-0 bg-[#121d12]/98"></div>
-  <div id="mobile-menu-content" class="absolute inset-0">
-    <div class="px-4 py-8 md:p-8">
-      {%~ with {
-        logo:        site.logo.toFile,
-        logo_height: site.logo_height.toInt,
-        title_size:  site.logo_title_size.toInt,
-      } %}
-      <div style="height: {{ logo ? (logo_height ?: logo.height) : title_size }}px"></div>
-      {%~ endwith %}
+{#
+  Mobile menu (December 2026), below lg. Styled like the header and footer:
+  Bellefair caps with 1.6 px tracking, #454d45 dividers, FACEBOOK |
+  INSTAGRAM at the bottom. WORKS opens a panel that slides in from the
+  right with the Works groups and categories (no images). The header stays
+  on top (z-index), so its wordmark and close button remain visible.
+  Behaviour in mobile-menu.js, styles in index.css (.mm-*).
+#}
+{%- set menuItems = site.mobileMenu.isNotEmpty ? site.mobileMenu.toStructure : site.mainMenu.toStructure -%}
+{%- set worksGroupsList = site.worksGroups -%}
+<nav id="mobile-menu" class="mm fixed inset-0 z-999 lg:hidden" role="dialog" aria-modal="true" aria-label="Menu" hidden>
+  <div id="mobile-menu-overlay" class="mm-overlay"></div>
+  <div id="mobile-menu-content" class="mm-content">
+
+    <div class="mm-panel mm-panel--main" data-mm-main>
+      <ul class="mm-list">
+        {%~ for item in menuItems %}
+        {%~ set linkedPage = item.link.toPage %}
+        {%~ set label = item.title.isNotEmpty ? item.title.value : item.link.toTitle %}
+        <li class="mm-item{{ linkedPage and linkedPage.isOpen ? ' is-current' : '' }}">
+          {%~ if linkedPage and linkedPage.id == 'projects' and worksGroupsList %}
+          <button type="button" class="mm-link mm-link--more" data-mm-open aria-expanded="false" aria-controls="mm-works">
+            <span>{{ label }}</span>
+            <svg aria-hidden="true" width="24" height="24" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.5"><path d="M5 12h14M13 6l6 6-6 6"/></svg>
+          </button>
+          {%~ else %}
+          <a class="mm-link" href="{{ item.link.toUrl }}"{% if linkedPage and linkedPage.isOpen %} aria-current="page"{% endif %}>{{ label }}</a>
+          {%~ endif %}
+        </li>
+        {%~ endfor %}
+      </ul>
+
+      {%~ if site.socialLinks.isNotEmpty %}
+      <nav class="mm-social footer-social" aria-label="Social media">
+        {%~ include '@snippets/social-icons.twig' with { links: site.socialLinks.toStructure, labels: true } only ~%}
+      </nav>
+      {%~ endif %}
     </div>
 
-    <div class="flex-1 flex flex-col justify-center">
-      <div class="py-4 md:p-4">
-        <ul class="p-2 text-5xl break-words">
-          {%~ if site.mobileMenu.isNotEmpty %}
-          {%~ for link in site.mobileMenu.toStructure %}
-          <li>{%
-            include '@snippets/link.twig'
-            with {
-              class:     'p-2',
-              center:    true,
-              link:      item.link,
-              title:     item.title,
-              blank:     item.blank,
-              rel:       item.rel,
-              underline: item.link.toPage.isOpen,
-            }
-          %}</li>
+    {%~ if worksGroupsList %}
+    <div class="mm-panel mm-panel--sub" id="mm-works" data-mm-sub aria-hidden="true">
+      <button type="button" class="mm-back" data-mm-back>
+        <svg aria-hidden="true" width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.5"><path d="M19 12H5M11 6l-6 6 6 6"/></svg>
+        Back
+      </button>
+      {%~ set works = site.find('projects') %}
+      <a class="mm-link mm-link--all" href="{{ works.url }}">All works</a>
+      {%~ for grp in worksGroupsList %}
+      <div class="mm-group">
+        <p class="mm-label">{{ grp.label ?? 'More' }}</p>
+        <ul>
+          {%~ for project in grp.members %}
+          <li><a class="mm-sublink" href="{{ project.url }}"{% if project.isOpen %} aria-current="page"{% endif %}>{{ project.title }}</a></li>
           {%~ endfor %}
-          {%~ elseif site.mainMenu.isNotEmpty %}
-          {%~ for item in site.mainMenu.toStructure %}
-          <li>{%
-            include '@snippets/link.twig'
-            with {
-              class:     'p-2',
-              center:    true,
-              link:      item.link,
-              title:     item.title,
-              blank:     item.blank,
-              rel:       item.rel,
-              underline: item.link.toPage.isOpen,
-            }
-          %}</li>
-          {%~ endfor %}
-          {%~ else %}
-          {%~ with { pages: site.pages.listed } %}
-          {%~ if pages.count %}
-          {%~ for page in pages %}
-          <li><a class="block p-2 text-center {{ page.isOpen ? 'underline' : 'hover:underline' }}" href="{{ page.url }}">{{ page.title }}</a></li>
-          {%~ endfor %}
-          {%~ endif %}
-          {%~ endwith %}
-          {%~ endif %}
         </ul>
       </div>
-      {%~ if site.actions.isNotEmpty %}
-      <div class="py-4 md:p-4">
-        <aside class="p-4 flex flex-col gap-2 text-action max-w-md mx-auto">
-          {% include '@snippets/actions.twig' with {
-            actions: site.actions.toStructure,
-            center: true,
-          } %}
-        </aside>
-      </div>
-      {%~ endif %}
-      {%~ if site.socialLinks.isNotEmpty ~%}
-      <div class="py-4 md:p-4">
-        {%~ include '@snippets/social-icons.twig' with { links: site.socialLinks.toStructure, class: 'p-2', center: true } only ~%}
-      </div>
-      {%~ endif ~%}
+      {%~ endfor %}
     </div>
+    {%~ endif %}
+
   </div>
 </nav>

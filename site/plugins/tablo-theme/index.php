@@ -62,6 +62,34 @@ Kirby::plugin('tablo/theme', [
         'project' => 'ProjectPage',
     ],
     'siteMethods' => [
+        // Works categories grouped by their "Group on the Works page" field,
+        // in a fixed order; ungrouped categories come last without a label.
+        // Shared by the Works overview and the header mega menu.
+        'worksGroups' => function () {
+            $labels = [
+                'stained-glass'                   => 'Stained glass',
+                'paintings'                       => 'Paintings',
+                'textiles-sculptures-exhibitions' => 'Textiles, sculptures and exhibitions',
+                'drawings'                        => 'Drawings',
+            ];
+            $works = $this->find('projects');
+            if (!$works) {
+                return [];
+            }
+            $all  = $works->children()->listed();
+            $sets = [];
+            foreach ($labels as $key => $label) {
+                $members = $all->filter(fn ($p) => $p->group()->value() === $key);
+                if ($members->count()) {
+                    $sets[] = ['key' => $key, 'label' => $label, 'members' => $members];
+                }
+            }
+            $rest = $all->filter(fn ($p) => !array_key_exists((string)$p->group()->value(), $labels));
+            if ($rest->count()) {
+                $sets[] = ['key' => null, 'label' => null, 'members' => $rest];
+            }
+            return $sets;
+        },
         'theme' => function (?string $scope = null) {
             // parse props
             $data = $this->theme_props()->value ?? '';

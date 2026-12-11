@@ -399,6 +399,273 @@
   transition: none;
 }
 
+/* Works mega menu (December 2026, mega-menu.twig + mega-menu.js).
+   Drops down under the 80 px header on large screens. The height opens
+   with an expo-out ease (0.5 s) using the grid-rows 0fr -> 1fr technique;
+   the columns and the cover preview fade up 40 ms apart. Columns sit on the
+   12-column grid: four groups across columns 1-8, preview in 10-12. */
+.mega {
+  --ease-expo-out: cubic-bezier(0.16, 1, 0.3, 1);
+  position: absolute;
+  top: 100%;
+  left: 0;
+  right: 0;
+  display: grid;
+  grid-template-rows: 0fr;
+  background: #121d12;
+  border-bottom: 1px solid transparent;
+  visibility: hidden;
+  transition:
+    grid-template-rows 0.45s var(--ease-expo-out),
+    border-color 0.2s ease,
+    visibility 0s linear 0.45s;
+}
+.mega.is-open {
+  grid-template-rows: 1fr;
+  border-bottom-color: var(--color-line);
+  visibility: visible;
+  transition:
+    grid-template-rows 0.5s var(--ease-expo-out),
+    border-color 0.2s ease,
+    visibility 0s;
+}
+.mega-inner {
+  min-height: 0;
+  overflow: hidden;
+}
+.mega-grid {
+  display: grid;
+  grid-template-columns: repeat(12, minmax(0, 1fr));
+  column-gap: 24px;
+  padding: 40px 32px 48px;
+}
+.mega-col,
+.mega-preview {
+  opacity: 0;
+  transform: translateY(8px);
+  transition: opacity 0.2s ease, transform 0.2s ease;
+}
+.mega-col {
+  grid-column: span 2;
+}
+.mega.is-open .mega-col,
+.mega.is-open .mega-preview {
+  opacity: 1;
+  transform: none;
+  transition:
+    opacity 0.4s ease calc(80ms + var(--i) * 40ms),
+    transform 0.5s var(--ease-expo-out) calc(80ms + var(--i) * 40ms);
+}
+.mega-label {
+  margin-bottom: 16px;
+  font-family: 'Lato', sans-serif;
+  font-weight: 400;
+  font-size: 14px;
+  line-height: 20px;
+  letter-spacing: 1.7px;
+  text-transform: uppercase;
+  color: #aeaeae;
+}
+.mega-link {
+  display: block;
+  padding: 4px 0;
+  font-family: 'Bellefair', serif;
+  font-size: 20px;
+  line-height: 30px;
+  letter-spacing: 0.5px;
+  text-transform: uppercase;
+  color: #ffffff;
+  transition: opacity 0.2s ease;
+}
+.mega-grid:has(.mega-link:hover) .mega-link:not(:hover) {
+  opacity: 0.6;
+}
+.mega-preview {
+  grid-column: 10 / span 3;
+  align-self: start;
+  aspect-ratio: 1;
+  overflow: hidden;
+  background: color-mix(in srgb, #ffffff 5%, transparent);
+}
+.mega-preview img {
+  display: block;
+  width: 100%;
+  height: 100%;
+  object-fit: cover;
+  transition: opacity 0.25s ease;
+}
+@media (width < 64rem) {
+  .mega {
+    display: none;
+  }
+}
+@media (prefers-reduced-motion: reduce) {
+  .mega,
+  .mega.is-open,
+  .mega-col,
+  .mega-preview,
+  .mega.is-open .mega-col,
+  .mega.is-open .mega-preview,
+  .mega-preview img {
+    transition: none;
+  }
+}
+
+/* Mobile menu (December 2026, mobile-menu.twig + mobile-menu.js). In
+   line with the header: Bellefair caps, 1.6 px tracking, #454d45 dividers.
+   The header (z-index 9999) stays above it with the wordmark and the close
+   button. WORKS slides a second panel in from the right (0.45 s, expo out). */
+.mm-overlay {
+  position: absolute;
+  inset: 0;
+  background: #121d12;
+}
+.mm-content {
+  position: absolute;
+  inset: var(--header-height) 0 0;
+  overflow: hidden;
+}
+.mm-panel {
+  position: absolute;
+  inset: 0;
+  display: flex;
+  flex-direction: column;
+  padding: 24px 16px 40px;
+  overflow-y: auto;
+  overscroll-behavior: contain;
+  transition:
+    transform 0.45s cubic-bezier(0.16, 1, 0.3, 1),
+    opacity 0.3s ease,
+    visibility 0s linear 0.45s;
+}
+@media (width >= 48rem) {
+  .mm-panel { padding-inline: 32px; }
+}
+.mm-panel--sub {
+  transform: translateX(100%);
+  visibility: hidden;
+}
+.mm.is-sub-open .mm-panel--main {
+  transform: translateX(-25%);
+  opacity: 0;
+  visibility: hidden;
+}
+.mm.is-sub-open .mm-panel--sub {
+  transform: none;
+  visibility: visible;
+  transition:
+    transform 0.45s cubic-bezier(0.16, 1, 0.3, 1),
+    opacity 0.3s ease,
+    visibility 0s;
+}
+.mm-panel--main {
+  transition:
+    transform 0.45s cubic-bezier(0.16, 1, 0.3, 1),
+    opacity 0.3s ease,
+    visibility 0s;
+}
+.mm.is-sub-open .mm-panel--main {
+  transition:
+    transform 0.45s cubic-bezier(0.16, 1, 0.3, 1),
+    opacity 0.3s ease,
+    visibility 0s linear 0.45s;
+}
+.mm-list {
+  border-top: 1px solid var(--color-line);
+}
+.mm-item {
+  border-bottom: 1px solid var(--color-line);
+}
+.mm-link {
+  display: flex;
+  width: 100%;
+  align-items: center;
+  justify-content: space-between;
+  padding: 20px 0;
+  font-family: 'Bellefair', serif;
+  font-size: 28px;
+  line-height: 36px;
+  letter-spacing: 1.6px;
+  text-transform: uppercase;
+  text-align: left;
+  color: #ffffff;
+  cursor: pointer;
+}
+.mm-link svg {
+  flex: none;
+  color: var(--color-accent);
+}
+/* Current page: the others dim, as in the desktop nav. */
+.mm-list:has(.is-current) .mm-item:not(.is-current) .mm-link {
+  opacity: 0.6;
+}
+.mm-social {
+  margin-top: auto;
+  padding-top: 40px;
+}
+/* Cancel the list's and links' 8 px paddings so FACEBOOK lines up with
+   the menu text. */
+.mm-social .social-icons {
+  margin-left: -16px;
+}
+.mm-back {
+  display: inline-flex;
+  align-items: center;
+  gap: 8px;
+  align-self: flex-start;
+  padding: 8px 0;
+  margin-bottom: 8px;
+  font-family: 'Lato', sans-serif;
+  font-weight: 400;
+  font-size: 14px;
+  line-height: 20px;
+  letter-spacing: 1.7px;
+  text-transform: uppercase;
+  color: #aeaeae;
+  cursor: pointer;
+}
+.mm-back svg {
+  color: var(--color-accent);
+}
+.mm-link--all {
+  border-top: 1px solid var(--color-line);
+  border-bottom: 1px solid var(--color-line);
+  margin-bottom: 32px;
+}
+.mm-group + .mm-group {
+  margin-top: 32px;
+}
+.mm-label {
+  margin-bottom: 8px;
+  font-family: 'Lato', sans-serif;
+  font-weight: 400;
+  font-size: 14px;
+  line-height: 20px;
+  letter-spacing: 1.7px;
+  text-transform: uppercase;
+  color: #aeaeae;
+}
+.mm-sublink {
+  display: block;
+  padding: 6px 0;
+  font-family: 'Bellefair', serif;
+  font-size: 20px;
+  line-height: 30px;
+  letter-spacing: 0.5px;
+  text-transform: uppercase;
+  color: #ffffff;
+}
+.mm-sublink[aria-current="page"] {
+  color: var(--color-accent-text);
+}
+@media (prefers-reduced-motion: reduce) {
+  .mm-panel,
+  .mm.is-sub-open .mm-panel--main,
+  .mm.is-sub-open .mm-panel--sub {
+    transition: none;
+  }
+}
+
 /* Nothing may push the page wider than the screen. `clip`, unlike
    `hidden`, does not create a scroll container, so sticky and fixed
    elements keep working. On html only: body is capped at a max width
