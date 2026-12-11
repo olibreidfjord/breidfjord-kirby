@@ -38,10 +38,11 @@
     padding: 0 24px;
     border: 1px solid var(--color-line);
     border-radius: 9999px;
-    font-family: 'Bellefair', serif;
-    font-size: 16px;
+    font-family: 'Lato', sans-serif;
+    font-weight: 400;
+    font-size: 14px;
     line-height: 24px;
-    letter-spacing: 1.6px;
+    letter-spacing: 0.1em;
     text-transform: uppercase;
     color: #ffffff;
     white-space: nowrap;

@@ -278,19 +278,41 @@
 }
 
 /* Site footer, December 2026: accent rule, wordmark + copyright on the
-   left, FACEBOOK | INSTAGRAM on the right. Wordmark reuses .site-title. */
+   left, FACEBOOK | INSTAGRAM on the right. */
 .footer-rule {
   border: 0;
   border-top: 1px solid var(--color-line);
 }
 
+/* Functional text in Lato (December 2026): regular, caps, 0.1em tracking. */
 .footer-meta,
 .footer-social a {
-  font-family: 'Bellefair', serif;
+  font-family: 'Lato', sans-serif;
+  font-weight: 400;
   text-transform: uppercase;
-  font-size: 16px;
+  font-size: 15px;
   line-height: 24px;
-  letter-spacing: 1.6px;
+  letter-spacing: 0.1em;
+  color: #aeaeae;
+}
+.footer-social a {
+  transition: color 0.2s ease;
+}
+.footer-social a:hover,
+.footer-social a:focus-visible {
+  color: #ffffff;
+}
+/* Footer wordmark: Lato caps, white (Figma: Lato Medium; the site loads
+   Lato 300/400, so it renders as Regular). */
+.footer-wordmark {
+  font-family: 'Lato', sans-serif;
+  font-weight: 400;
+  font-size: 15px;
+  line-height: 36px;
+  letter-spacing: 0.1em;
+  text-transform: uppercase;
+  white-space: nowrap;
+  color: #ffffff;
 }
 
 .footer-social .social-icons svg,
@@ -462,17 +484,18 @@
   font-weight: 400;
   font-size: 14px;
   line-height: 20px;
-  letter-spacing: 1.7px;
+  letter-spacing: 0.1em;
   text-transform: uppercase;
   color: #aeaeae;
 }
 .mega-link {
   display: block;
   padding: 4px 0;
-  font-family: 'Bellefair', serif;
-  font-size: 20px;
-  line-height: 30px;
-  letter-spacing: 0.5px;
+  font-family: 'Lato', sans-serif;
+  font-weight: 400;
+  font-size: 16px;
+  line-height: 28px;
+  letter-spacing: 0.1em;
   text-transform: uppercase;
   color: #ffffff;
   transition: opacity 0.2s ease;
@@ -582,10 +605,11 @@
   align-items: center;
   justify-content: space-between;
   padding: 20px 0;
-  font-family: 'Bellefair', serif;
-  font-size: 28px;
-  line-height: 36px;
-  letter-spacing: 1.6px;
+  font-family: 'Lato', sans-serif;
+  font-weight: 400;
+  font-size: 20px;
+  line-height: 28px;
+  letter-spacing: 0.1em;
   text-transform: uppercase;
   text-align: left;
   color: #ffffff;
@@ -619,7 +643,7 @@
   font-weight: 400;
   font-size: 14px;
   line-height: 20px;
-  letter-spacing: 1.7px;
+  letter-spacing: 0.1em;
   text-transform: uppercase;
   color: #aeaeae;
   cursor: pointer;
@@ -641,17 +665,18 @@
   font-weight: 400;
   font-size: 14px;
   line-height: 20px;
-  letter-spacing: 1.7px;
+  letter-spacing: 0.1em;
   text-transform: uppercase;
   color: #aeaeae;
 }
 .mm-sublink {
   display: block;
   padding: 6px 0;
-  font-family: 'Bellefair', serif;
-  font-size: 20px;
-  line-height: 30px;
-  letter-spacing: 0.5px;
+  font-family: 'Lato', sans-serif;
+  font-weight: 400;
+  font-size: 16px;
+  line-height: 28px;
+  letter-spacing: 0.1em;
   text-transform: uppercase;
   color: #ffffff;
 }
@@ -826,7 +851,7 @@ html {
   font-weight: 400;
   font-size: 14px;
   line-height: 20px;
-  letter-spacing: 1.7px;
+  letter-spacing: 0.1em;
   text-transform: uppercase;
   color: #aeaeae;
 }
@@ -941,11 +966,12 @@ body {
   }
 }
 
-/* Nav: Bellefair caps 16/24, 1.6 px tracking */
+/* Nav: Lato caps 16/24, 0.1em tracking */
 .site-header nav a {
   text-transform: uppercase;
-  letter-spacing: 1.6px;
-  font-family: 'Bellefair', serif;
+  letter-spacing: 0.1em;
+  font-family: 'Lato', sans-serif;
+  font-weight: 400;
   font-size: 16px;
   line-height: 24px;
 }
@@ -1126,7 +1152,7 @@ body.lightbox-open {
   color: white;
   font-family: 'Lato', sans-serif;
   font-weight: 300;
-  letter-spacing: 0.05em;
+  letter-spacing: 0.1em;
   text-transform: uppercase;
 }
 
