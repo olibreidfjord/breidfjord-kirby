@@ -12,7 +12,7 @@
     <div class="mega-grid">
       {%~ for grp in groups %}
       <div class="mega-col" style="--i: {{ loop.index0 }}">
-        <p class="mega-label">{{ grp.label ?? 'More' }}</p>
+        <p class="mega-label">{{ grp.label ?? t('bf.more') }}</p>
         <ul>
           {%~ for project in grp.members %}
           {%~ set cover = project.getCoverImage %}

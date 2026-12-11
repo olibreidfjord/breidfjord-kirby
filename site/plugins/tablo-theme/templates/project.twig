@@ -15,7 +15,7 @@
     {%~ if page.parent %}
     <a class="mb-7 inline-flex flex-row items-center gap-2.5 min-h-11 font-copy text-sm uppercase tracking-[0.1em] text-accent-text hover:text-white" href="{{ page.parent.url }}">
       <svg aria-hidden="true" width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.5"><path d="M19 12H5M11 6l-6 6 6 6"/></svg>
-      All {{ page.parent.title | lower }}
+      {{ t('bf.allWorks') }}
     </a>
     {%~ endif %}
 

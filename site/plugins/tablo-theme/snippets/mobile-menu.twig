@@ -8,7 +8,7 @@
 #}
 {%- set menuItems = site.mobileMenu.isNotEmpty ? site.mobileMenu.toStructure : site.mainMenu.toStructure -%}
 {%- set worksGroupsList = site.worksGroups -%}
-<nav id="mobile-menu" class="mm fixed inset-0 z-999 lg:hidden" role="dialog" aria-modal="true" aria-label="Menu" hidden>
+<nav id="mobile-menu" class="mm fixed inset-0 z-999 lg:hidden" role="dialog" aria-modal="true" aria-label="{{ t('tablo.label.menu') }}" hidden>
   <div id="mobile-menu-overlay" class="mm-overlay"></div>
   <div id="mobile-menu-content" class="mm-content">
 
@@ -18,7 +18,7 @@
         {%~ set linkedPage = item.link.toPage %}
         {%~ set label = item.title.isNotEmpty ? item.title.value : item.link.toTitle %}
         <li class="mm-item{{ linkedPage and linkedPage.isOpen ? ' is-current' : '' }}">
-          {%~ if linkedPage and linkedPage.id == 'projects' and worksGroupsList %}
+          {%~ if linkedPage and linkedPage.is(site.worksPage) and worksGroupsList %}
           <button type="button" class="mm-link mm-link--more" data-mm-open aria-expanded="false" aria-controls="mm-works">
             <span>{{ label }}</span>
             <svg aria-hidden="true" width="24" height="24" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.5"><path d="M5 12h14M13 6l6 6-6 6"/></svg>
@@ -30,24 +30,27 @@
         {%~ endfor %}
       </ul>
 
-      {%~ if site.socialLinks.isNotEmpty %}
-      <nav class="mm-social footer-social" aria-label="Social media">
-        {%~ include '@snippets/social-icons.twig' with { links: site.socialLinks.toStructure, labels: true } only ~%}
-      </nav>
-      {%~ endif %}
+      <div class="mm-foot">
+        {%~ if site.socialLinks.isNotEmpty %}
+        <nav class="mm-social footer-social" aria-label="{{ t('bf.socialMedia') }}">
+          {%~ include '@snippets/social-icons.twig' with { links: site.socialLinks.toStructure, labels: true } only ~%}
+        </nav>
+        {%~ endif %}
+        {% include '@snippets/lang-switch.twig' with { class: 'lang-switch--large inline-flex' } only %}
+      </div>
     </div>
 
     {%~ if worksGroupsList %}
     <div class="mm-panel mm-panel--sub" id="mm-works" data-mm-sub aria-hidden="true">
       <button type="button" class="mm-back" data-mm-back>
         <svg aria-hidden="true" width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.5"><path d="M19 12H5M11 6l-6 6 6 6"/></svg>
-        Back
+        {{ t('bf.back') }}
       </button>
-      {%~ set works = site.find('projects') %}
-      <a class="mm-link mm-link--all" href="{{ works.url }}">All works</a>
+      {%~ set works = site.worksPage %}
+      <a class="mm-link mm-link--all" href="{{ works.url }}">{{ t('bf.allWorks') }}</a>
       {%~ for grp in worksGroupsList %}
       <div class="mm-group">
-        <p class="mm-label">{{ grp.label ?? 'More' }}</p>
+        <p class="mm-label">{{ grp.label ?? t('bf.more') }}</p>
         <ul>
           {%~ for project in grp.members %}
           <li><a class="mm-sublink" href="{{ project.url }}"{% if project.isOpen %} aria-current="page"{% endif %}>{{ project.title }}</a></li>

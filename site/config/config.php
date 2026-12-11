@@ -13,6 +13,10 @@ if (str_contains($host, 'kirby.test')) {
 }
 
 return [
+    // Icelandic (default, /) and English (/en). Switches on by itself once
+    // the content has been split into .is.txt / .en.txt files by
+    // scripts/i18n/migrate.py, so the code can be deployed before that.
+    'languages' => is_file(dirname(__DIR__, 2) . '/content/site.is.txt'),
     'debug' => str_contains($host, '.test'),
     'yaml.handler' => 'symfony',
     'url' => $url,

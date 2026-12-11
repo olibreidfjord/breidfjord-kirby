@@ -18,6 +18,7 @@ fields:
   size:
     label: Size
     type: text
+    translate: false
     help: 'Dimensions exactly as they should read, e.g. 860 x 190 cm'
 
   location:
@@ -28,4 +29,5 @@ fields:
   year:
     label: Year
     type: text
+    translate: false
     help: 'e.g. 1999, or a range such as 1998–1999'

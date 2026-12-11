@@ -34,7 +34,7 @@
     <div class="about-text">{{ block.text.value | raw }}</div>
     {%~ endif %}
     {%~ if block.link.isNotEmpty %}
-    {%~ include '@snippets/pill-link.twig' with { url: block.link.toUrl, text: block.linkText.or('Read more').value, class: 'mt-4 self-start' } only ~%}
+    {%~ include '@snippets/pill-link.twig' with { url: block.link.toUrl, text: block.linkText.or(t('bf.readMore')).value, class: 'mt-4 self-start' } only ~%}
     {%~ endif %}
   </div>
 </div>

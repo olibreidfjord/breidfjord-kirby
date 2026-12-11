@@ -623,9 +623,14 @@
 .mm-list:has(.is-current) .mm-item:not(.is-current) .mm-link {
   opacity: 0.6;
 }
-.mm-social {
+.mm-foot {
   margin-top: auto;
   padding-top: 40px;
+  display: flex;
+  flex-wrap: wrap;
+  align-items: center;
+  justify-content: space-between;
+  gap: 16px;
 }
 /* Cancel the list's and links' 8 px paddings so FACEBOOK lines up with
    the menu text. */
@@ -689,6 +694,58 @@
   .mm.is-sub-open .mm-panel--sub {
     transition: none;
   }
+}
+
+/* Header dividers and the IS / EN switcher (December 2026, Figma Top
+   Navigation). Dividers 1 x 25 px in the line colour; the switcher is a
+   20 px pill with a 0.8 px white outline, radius 5.6 px, Lato Bold 10 px
+   with 0.2em tracking; the current language is filled white. */
+.nav-divider {
+  width: 1px;
+  height: 25px;
+  margin-inline: 8px;
+  background: var(--color-line);
+}
+/* display comes from utility classes (hidden lg:inline-flex / inline-flex),
+   so the header can hide it on small screens. */
+.lang-switch {
+  align-items: stretch;
+  height: 20px;
+  border: 0.8px solid #ffffff;
+  border-radius: 5.6px;
+  overflow: hidden;
+}
+.lang-switch a {
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  min-width: 33px;
+  padding: 0 6px 0 calc(6px + 0.2em);
+  font-family: 'Lato', sans-serif;
+  font-weight: 700;
+  font-size: 10px;
+  line-height: 19.2px;
+  letter-spacing: 0.2em;
+  text-transform: uppercase;
+  color: #ffffff;
+  transition: background-color 0.2s ease, color 0.2s ease;
+}
+.lang-switch a:not(.is-active):hover,
+.lang-switch a:not(.is-active):focus-visible {
+  background: color-mix(in srgb, #ffffff 15%, transparent);
+}
+.lang-switch a.is-active {
+  background: #ffffff;
+  color: #121d12;
+}
+/* Mobile menu: a touch-friendly size. */
+.lang-switch--large {
+  height: 32px;
+  border-radius: 8px;
+}
+.lang-switch--large a {
+  min-width: 48px;
+  font-size: 12px;
 }
 
 /* Nothing may push the page wider than the screen. `clip`, unlike

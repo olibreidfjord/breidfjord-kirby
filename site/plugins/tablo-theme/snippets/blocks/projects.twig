@@ -8,15 +8,15 @@
   row. Covers are cropped square around the focus point set in the panel.
 #}
 {% set picked = (block is defined and block.projects.isNotEmpty) ? block.projects.toPages : null %}
-{% set projects = projects ?? picked ?? site.find('projects').children().listed %}
-{% set works = site.find('projects') %}
-{% set heading = (block is defined and block.heading.isNotEmpty) ? block.heading.value : 'Featured works' %}
+{% set works = site.worksPage %}
+{% set projects = projects ?? picked ?? works.children().listed %}
+{% set heading = (block is defined and block.heading.isNotEmpty) ? block.heading.value : t('bf.featuredWorks') %}
 <section class="featured" data-featured aria-label="{{ heading }}">
   <div class="featured-sticky">
     <div class="featured-head">
       <h2 class="text-4xl uppercase tracking-[0.7px]">{{ heading }}</h2>
       {%~ if works %}
-      {%~ include '@snippets/pill-link.twig' with { url: works.url, text: 'All works' } only ~%}
+      {%~ include '@snippets/pill-link.twig' with { url: works.url, text: t('bf.allWorks') } only ~%}
       {%~ endif %}
     </div>
     <div class="featured-viewport" data-featured-viewport>
@@ -46,7 +46,7 @@
               >
               {%~ endif %}
               <div class="grid-hover-overlay" aria-hidden="true">
-                <span class="grid-hover-label">View</span>
+                <span class="grid-hover-label">{{ t('bf.view') }}</span>
               </div>
             </div>
             <div class="featured-caption">

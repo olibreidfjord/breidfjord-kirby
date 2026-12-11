@@ -1,5 +1,7 @@
 label: Social Links
 type: structure
+# Same links in both languages.
+translate: false
 fields:
   icon:
     label: Icon

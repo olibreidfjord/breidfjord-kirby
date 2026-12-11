@@ -9,3 +9,5 @@ site/accounts/
 content/
 node_modules/
 .claude/
+# Content backups from scripts/i18n/migrate.py
+content-backup-*.tar.gz

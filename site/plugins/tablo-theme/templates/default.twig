@@ -19,17 +19,22 @@
         <ul class="flex flex-row flex-wrap gap-x-6">
           {%~ for item in site.mainMenu.toStructure %}
           {%~ set linkedPage = item.link.toPage %}
-          <li{% if linkedPage and linkedPage.id == 'projects' %} data-mega-trigger{% endif %}>{% include '@snippets/link.twig' with { class: 'p-2', link: item.link, title: item.title, blank: item.blank, rel: item.rel, underline: item.link.toPage.isOpen } %}</li>
+          <li{% if linkedPage and linkedPage.is(site.worksPage) %} data-mega-trigger{% endif %}>{% include '@snippets/link.twig' with { class: 'p-2', link: item.link, title: item.title, blank: item.blank, rel: item.rel, underline: item.link.toPage.isOpen } %}</li>
           {%~ endfor %}
         </ul>
       </nav>
       {%~ endif %}
       {%~ if site.socialLinks.isNotEmpty %}
-      <nav class="hidden lg:block" aria-label="Social media">
+      <span class="nav-divider hidden lg:block" aria-hidden="true"></span>
+      <nav class="hidden lg:block" aria-label="{{ t('bf.socialMedia') }}">
         {%~ include '@snippets/social-icons.twig' with { links: site.socialLinks.toStructure, class: 'gap-1' } only ~%}
       </nav>
       {%~ endif %}
-      <button id="mobile-menu-toggle" type="button" class="flex p-4 cursor-pointer lg:hidden" aria-label="Toggle menu">
+      {%~ if kirby.languages.count > 1 %}
+      <span class="nav-divider hidden lg:block" aria-hidden="true"></span>
+      {% include '@snippets/lang-switch.twig' with { class: 'hidden lg:inline-flex ml-2' } only %}
+      {%~ endif %}
+      <button id="mobile-menu-toggle" type="button" class="flex p-4 cursor-pointer lg:hidden" aria-label="{{ t('bf.toggleMenu') }}">
         <svg width="24" height="24" viewBox="0 0 24 24" stroke="currentColor" stroke-width="2">
           <line x1="2" x2="22" y1="6" y2="6" />
           <line x1="2" x2="22" y1="12" y2="12" />
@@ -73,11 +78,11 @@
     <div class="pt-5 pb-[51px] md:px-4 flex flex-col items-start gap-4 lg:flex-row lg:items-center lg:justify-between">
       <div class="p-4 flex flex-col gap-4 md:flex-row md:items-center">
         <a class="footer-wordmark" href="{{ site.url }}">{{ site.title }}</a>
-        <p class="footer-meta">All rights reserved &copy; {{ 'now' | date('Y') }}</p>
+        <p class="footer-meta">{{ t('bf.rights') }} &copy; {{ 'now' | date('Y') }}</p>
       </div>
 
       {%~ if site.socialLinks.isNotEmpty ~%}
-      <nav class="footer-social" aria-label="Social media">
+      <nav class="footer-social" aria-label="{{ t('bf.socialMedia') }}">
         {%~ include '@snippets/social-icons.twig' with { links: site.socialLinks.toStructure, labels: true } only ~%}
       </nav>
       {%~ endif ~%}

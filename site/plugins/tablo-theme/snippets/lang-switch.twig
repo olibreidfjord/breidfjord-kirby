@@ -1,0 +1,19 @@
+{#
+  IS / EN language switcher (December 2026, Figma Top Navigation): a small
+  outlined pill, the current language filled white. Links to the same page
+  in the other language. Only shown once languages are switched on.
+  Pass `class` for extra classes.
+#}
+{%- if kirby.languages.count > 1 -%}
+<nav class="{{ clsx('lang-switch', class) }}" aria-label="{{ t('bf.language') }}">
+  {#- default language (IS) first -#}
+  {%- set langs = [] -%}
+  {%- for lang in kirby.languages -%}
+  {%- set langs = lang.isDefault ? [lang]|merge(langs) : langs|merge([lang]) -%}
+  {%- endfor -%}
+  {%- for lang in langs -%}
+  {%- set current = kirby.language and lang.code == kirby.language.code -%}
+  <a href="{{ page.url(lang.code) }}" hreflang="{{ lang.code }}" lang="{{ lang.code }}" title="{{ lang.name }}"{% if current %} class="is-active" aria-current="true"{% endif %}>{{ lang.code | upper }}</a>
+  {%- endfor -%}
+</nav>
+{%- endif -%}

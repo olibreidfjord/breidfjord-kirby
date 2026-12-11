@@ -19,6 +19,7 @@ Kirby::plugin('tablo/theme', [
             include __DIR__ . '/translations/en.php',
             option('tablo.theme.translations') ?? [],
         ),
+        'is' => include __DIR__ . '/translations/is.php',
     ],
     'blueprints' => [
         'site'                   => __DIR__ . '/blueprints/site.yml',
@@ -65,14 +66,17 @@ Kirby::plugin('tablo/theme', [
         // Works categories grouped by their "Group on the Works page" field,
         // in a fixed order; ungrouped categories come last without a label.
         // Shared by the Works overview and the header mega menu.
+        // The Works page: the site's folder page. Looked up by template, not
+        // by slug, because its address differs per language (verk / works).
+        'worksPage' => function () {
+            return $this->children()->filterBy('intendedTemplate', 'folder')->first();
+        },
         'worksGroups' => function () {
-            $labels = [
-                'stained-glass'                   => 'Stained glass',
-                'paintings'                       => 'Paintings',
-                'textiles-sculptures-exhibitions' => 'Textiles, sculptures and exhibitions',
-                'drawings'                        => 'Drawings',
-            ];
-            $works = $this->find('projects');
+            $labels = [];
+            foreach (['stained-glass', 'paintings', 'textiles-sculptures-exhibitions', 'drawings'] as $key) {
+                $labels[$key] = t('bf.group.' . $key);
+            }
+            $works = $this->worksPage();
             if (!$works) {
                 return [];
             }

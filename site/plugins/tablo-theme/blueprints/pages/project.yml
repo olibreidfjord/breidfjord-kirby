@@ -10,6 +10,7 @@ tabs:
           media:
             label: Media
             type: files
+            translate: false
             # New uploads get the Gallery Image template (Title, Size,
             # Location, Year). `template:` is not a files-field option in
             # Kirby 5, so it was ignored and uploads had no template.
@@ -29,6 +30,7 @@ tabs:
             type: files
             multiple: false
             uploads: gallery-image
+            translate: false
             layout: cards
             size: full
             info: "{{ file.dimensions }}"
@@ -52,6 +54,7 @@ tabs:
       group:
         label: Group on the Works page
         type: select
+        translate: false
         help: Which heading this category sits under on the Works page. Categories with no group show last, without a heading.
         options:
           stained-glass: Stained glass

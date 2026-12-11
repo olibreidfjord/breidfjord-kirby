@@ -1,0 +1,1921 @@
+{
+ "1_stained-glass-churches": {
+  "1.jpg": {
+   "worktitle": "Bústaðakirkja, Reykjavík Hliðar gluggi",
+   "clear_location": true,
+   "source": "Verkalisti Steindir gluggar Kirkjur.docx line 1"
+  },
+  "10.jpg": {
+   "worktitle": "Minningargluggi um Robert Burns St.Giles Cathedral Edinborg detail",
+   "clear_location": true,
+   "source": "Verkalisti Steindir gluggar Kirkjur.docx line 10"
+  },
+  "11.jpg": {
+   "worktitle": "Minningargluggi um Robert Burns Painting the full size cartoon",
+   "clear_location": true,
+   "source": "Verkalisti Steindir gluggar Kirkjur.docx line 11"
+  },
+  "12.jpg": {
+   "worktitle": "Minningargluggi um Robert Burns Painting the full size cartoon",
+   "clear_location": true,
+   "source": "Verkalisti Steindir gluggar Kirkjur.docx line 12"
+  },
+  "13.jpg": {
+   "worktitle": "Katholische Kirche, Rotenzimmern, Þýskalandi",
+   "clear_location": true,
+   "source": "Verkalisti Steindir gluggar Kirkjur.docx line 13"
+  },
+  "14.jpg": {
+   "worktitle": "Katholische Kirche, Rotenzimmern, Þýskalandi",
+   "clear_location": true,
+   "source": "Verkalisti Steindir gluggar Kirkjur.docx line 14"
+  },
+  "15.jpg": {
+   "worktitle": "The Catholic Church, Mengen, Rulfingen, Þýskalandi",
+   "clear_location": true,
+   "source": "Verkalisti Steindir gluggar Kirkjur.docx line 15"
+  },
+  "16.jpg": {
+   "worktitle": "The Transformation Katholische Kirche, Steibis, Þýskalandi",
+   "clear_location": true,
+   "source": "Verkalisti Steindir gluggar Kirkjur.docx line 16"
+  },
+  "17.jpg": {
+   "worktitle": "New Jerusalem Katholische Kirche, Steibis, Þýskalandi",
+   "clear_location": true,
+   "source": "Verkalisti Steindir gluggar Kirkjur.docx line 17"
+  },
+  "18.jpg": {
+   "worktitle": "Katholische Kirche, Steibis, Þýskalandi",
+   "clear_location": true,
+   "source": "Verkalisti Steindir gluggar Kirkjur.docx line 18"
+  },
+  "19.jpg": {
+   "worktitle": "Katholische Kirche, Steibis, Þýskalandi",
+   "clear_location": true,
+   "source": "Verkalisti Steindir gluggar Kirkjur.docx line 19"
+  },
+  "2.jpg": {
+   "worktitle": "Bústaðakirkja, Reykjavík Utanfrá séð",
+   "clear_location": true,
+   "source": "Verkalisti Steindir gluggar Kirkjur.docx line 2"
+  },
+  "20.jpg": {
+   "worktitle": "Hólaneskirkja Skagaströnd",
+   "clear_location": true,
+   "source": "Verkalisti Steindir gluggar Kirkjur.docx line 20"
+  },
+  "21.jpg": {
+   "worktitle": "Hólaneskirkja Skagaströnd,hluti verks",
+   "clear_location": true,
+   "source": "Verkalisti Steindir gluggar Kirkjur.docx line 21"
+  },
+  "22.jpg": {
+   "worktitle": "Grensáskirkja, Reykjavík,V estur glugginn",
+   "clear_location": true,
+   "source": "Verkalisti Steindir gluggar Kirkjur.docx line 22"
+  },
+  "23.jpg": {
+   "worktitle": "Grensáskirkja, Reykjavík, Austur gluggnn",
+   "clear_location": true,
+   "source": "Verkalisti Steindir gluggar Kirkjur.docx line 23"
+  },
+  "24.jpg": {
+   "worktitle": "Grensáskirkja, Reykjavík, BláaKapellan",
+   "clear_location": true,
+   "source": "Verkalisti Steindir gluggar Kirkjur.docx line 24"
+  },
+  "25.jpg": {
+   "worktitle": "Grensáskirkja, Reykjavík, Bláa Kapellan, hluti verks",
+   "clear_location": true,
+   "source": "Verkalisti Steindir gluggar Kirkjur.docx line 25"
+  },
+  "26.jpg": {
+   "worktitle": "Fella og Hólakirkja, Reykjavík",
+   "clear_location": true,
+   "source": "Verkalisti Steindir gluggar Kirkjur.docx line 26"
+  },
+  "27.jpg": {
+   "worktitle": "Fella og Hólakirkja, Reykjavík",
+   "clear_location": true,
+   "source": "Verkalisti Steindir gluggar Kirkjur.docx line 27"
+  },
+  "28.jpg": {
+   "worktitle": "Fella og Hólakirkja, Reykjavík,Sólargeislar yfir skírnarfonti",
+   "clear_location": true,
+   "source": "Verkalisti Steindir gluggar Kirkjur.docx line 28"
+  },
+  "29.jpg": {
+   "worktitle": "Fella og Hólakirkja, Reykjavík, 7 gjafir mannsandans",
+   "clear_location": true,
+   "source": "Verkalisti Steindir gluggar Kirkjur.docx line 29"
+  },
+  "3.jpg": {
+   "worktitle": "Bústaðakirkja",
+   "clear_location": true,
+   "source": "Verkalisti Steindir gluggar Kirkjur.docx line 3"
+  },
+  "30.jpg": {
+   "worktitle": "Dýrð-Vald-Virðing Hallgrímskirkja",
+   "clear_location": true,
+   "source": "Verkalisti Steindir gluggar Kirkjur.docx line 30"
+  },
+  "31.jpg": {
+   "worktitle": "Dýrð-Vald-Virðing Hallgrímskirkja",
+   "clear_location": true,
+   "source": "Verkalisti Steindir gluggar Kirkjur.docx line 31"
+  },
+  "32.jpg": {
+   "worktitle": "Dýrð-Vald-Virðing Hallgrímskirkja,hluti verks",
+   "clear_location": true,
+   "source": "Verkalisti Steindir gluggar Kirkjur.docx line 32"
+  },
+  "33.jpg": {
+   "worktitle": "Dýrð-Vald-Virðing Hallgrímskirkja og Bronshurð",
+   "clear_location": true,
+   "source": "Verkalisti Steindir gluggar Kirkjur.docx line 33"
+  },
+  "34.jpg": {
+   "worktitle": "Komið til mín Hallgrímskirkja Bronshurð",
+   "clear_location": true,
+   "source": "Verkalisti Steindir gluggar Kirkjur.docx line 34"
+  },
+  "35.jpg": {
+   "worktitle": "Erkienglarnir Hallgrímskirkja Bronshurð innanverð",
+   "clear_location": true,
+   "source": "Verkalisti Steindir gluggar Kirkjur.docx line 35"
+  },
+  "36.jpg": {
+   "worktitle": "Hallgrímskirkja Bronshurð Vinna bronshurðina hjá Strassacker Þýskalandi",
+   "clear_location": true,
+   "source": "Verkalisti Steindir gluggar Kirkjur.docx line 36"
+  },
+  "37.jpg": {
+   "worktitle": "Kristnitakan ,að degi til Grafarvogskirkja",
+   "clear_location": true,
+   "source": "Verkalisti Steindir gluggar Kirkjur.docx line 37"
+  },
+  "38.jpg": {
+   "worktitle": "Kristnitakan, að næturlagi, raflýstur glugginn Grafarvogskirkja",
+   "clear_location": true,
+   "source": "Verkalisti Steindir gluggar Kirkjur.docx line 38"
+  },
+  "39.jpg": {
+   "worktitle": "Kristnitakan Grafarvogskirkja. Vinnuteikning máluð í fullri stærð",
+   "clear_location": true,
+   "source": "Verkalisti Steindir gluggar Kirkjur.docx line 39"
+  },
+  "4.jpg": {
+   "worktitle": "Fossvogskapella",
+   "clear_location": true,
+   "source": "Verkalisti Steindir gluggar Kirkjur.docx line 4"
+  },
+  "40.jpg": {
+   "worktitle": "5 Glerárkirkja, Akureyri",
+   "clear_location": true,
+   "source": "Verkalisti Steindir gluggar Kirkjur.docx line 40"
+  },
+  "41.jpg": {
+   "worktitle": "St. Jacobi – Church , Bornhöved, Þýskalandi",
+   "clear_location": true,
+   "source": "Verkalisti Steindir gluggar Kirkjur.docx line 41"
+  },
+  "42.jpg": {
+   "worktitle": "St. Jacobi – Church, Bornhöved, Þýskalandi",
+   "clear_location": true,
+   "source": "Verkalisti Steindir gluggar Kirkjur.docx line 42"
+  },
+  "43.jpg": {
+   "worktitle": "Nýr Aðalinngangur St.Giles Dómkirkjunnar",
+   "clear_location": true,
+   "source": "Verkalisti Steindir gluggar Kirkjur.docx line 43"
+  },
+  "44.jpg": {
+   "worktitle": "Nýr Aðalinngangur Stálhlið 40 fermetrar og glermálverk Model",
+   "clear_location": true,
+   "source": "Verkalisti Steindir gluggar Kirkjur.docx line 44"
+  },
+  "45.jpg": {
+   "worktitle": "Aðalinngangur St.Giles Dómkirkjunnar Glermálverk Model",
+   "clear_location": true,
+   "source": "Verkalisti Steindir gluggar Kirkjur.docx line 45"
+  },
+  "46.jpg": {
+   "worktitle": "Aðalinngangur St.Giles Dómkirkjunnar Glermálverk",
+   "clear_location": true,
+   "source": "Verkalisti Steindir gluggar Kirkjur.docx line 46"
+  },
+  "47.jpg": {
+   "worktitle": "Aðalinngangur St.Giles Dómkirkjunnar Glermálverk",
+   "clear_location": true,
+   "source": "Verkalisti Steindir gluggar Kirkjur.docx line 47"
+  },
+  "48.jpg": {
+   "worktitle": "Aðalinngangur St.Giles Dómkirkjunnar Glermálverk",
+   "clear_location": true,
+   "source": "Verkalisti Steindir gluggar Kirkjur.docx line 48"
+  },
+  "49.jpg": {
+   "worktitle": "Aðalinngangur St.Giles. The ceiling of the church seen through the glass roof",
+   "clear_location": true,
+   "source": "Verkalisti Steindir gluggar Kirkjur.docx line 49"
+  },
+  "5.jpg": {
+   "worktitle": "Fossvogskapella Utanfrá séð",
+   "clear_location": true,
+   "source": "Verkalisti Steindir gluggar Kirkjur.docx line 5"
+  },
+  "50.jpg": {
+   "worktitle": "Aðalinngangur St.Giles Dómkirkjunnar Stálhlið og glerhlið opið",
+   "clear_location": true,
+   "source": "Verkalisti Steindir gluggar Kirkjur.docx line 50"
+  },
+  "51.jpg": {
+   "worktitle": "Séð innum aðalinngang St. Giles Dómkirkjunnar",
+   "clear_location": true,
+   "source": "Verkalisti Steindir gluggar Kirkjur.docx line 51"
+  },
+  "52.jpg": {
+   "worktitle": "Aðalinngangur St.Giles Stálhlið 40 fermetrar Vinnuteikning í fullri stærð",
+   "clear_location": true,
+   "source": "Verkalisti Steindir gluggar Kirkjur.docx line 52"
+  },
+  "53.jpg": {
+   "worktitle": "Aðalinngangur St.Giles Dómkirkjunnar Stálhlið í vinnslu hjá Teknís í Hafnarfirði",
+   "clear_location": true,
+   "source": "Verkalisti Steindir gluggar Kirkjur.docx line 53"
+  },
+  "54.jpg": {
+   "worktitle": "From Heaven to Earth Diamond Jubilee Window Southwark",
+   "clear_location": true,
+   "source": "Verkalisti Steindir gluggar Kirkjur.docx line 54"
+  },
+  "55.jpg": {
+   "worktitle": "From Heaven to Earth Drottningarheimsókn",
+   "clear_location": true,
+   "source": "Verkalisti Steindir gluggar Kirkjur.docx line 55"
+  },
+  "6.jpg": {
+   "worktitle": "Minningargluggi um Robert Burns St.Giles Cathedral Edinborg",
+   "clear_location": true,
+   "source": "Verkalisti Steindir gluggar Kirkjur.docx line 6"
+  },
+  "7.jpg": {
+   "worktitle": "Minningargluggi um Robert Burns St.Giles Cathedral Edinborg",
+   "clear_location": true,
+   "source": "Verkalisti Steindir gluggar Kirkjur.docx line 7"
+  },
+  "8.jpg": {
+   "worktitle": "Minningargluggi um Robert Burns hluti verks St.Giles Cathedral",
+   "clear_location": true,
+   "source": "Verkalisti Steindir gluggar Kirkjur.docx line 8"
+  },
+  "9.jpg": {
+   "worktitle": "Minningargluggi um Robert Burns hluti verks St.Giles Cathedral",
+   "clear_location": true,
+   "source": "Verkalisti Steindir gluggar Kirkjur.docx line 9"
+  }
+ },
+ "2_stained-glass-public-buildings": {
+  "1.jpg": {
+   "worktitle": "Vorblót Esjubergi",
+   "clear_location": true,
+   "source": "Verkalisti Steindir gluggar opninber.docx line 1"
+  },
+  "10.jpg": {
+   "worktitle": "Íkarus Unnið við stækkun í fulla stærð",
+   "clear_location": true,
+   "source": "Verkalisti Steindir gluggar opninber.docx line 10"
+  },
+  "11.jpg": {
+   "worktitle": "Íkarus ég í stiga",
+   "clear_location": true,
+   "source": "Verkalisti Steindir gluggar opninber.docx line 11"
+  },
+  "12.jpg": {
+   "worktitle": "Urð Barnaskólinn á Kópaskeri",
+   "clear_location": true,
+   "source": "Verkalisti Steindir gluggar opninber.docx line 12"
+  },
+  "13.jpg": {
+   "worktitle": "Urð Barnaskólinn á Kópaskeri",
+   "clear_location": true,
+   "source": "Verkalisti Steindir gluggar opninber.docx line 13"
+  },
+  "14.jpg": {
+   "worktitle": "Mannsandinn Þjóðarbókhlaðan",
+   "clear_location": true,
+   "source": "Verkalisti Steindir gluggar opninber.docx line 14"
+  },
+  "15.jpg": {
+   "worktitle": "Mannsandinn Listaverkið á vinnustofunni",
+   "clear_location": true,
+   "source": "Verkalisti Steindir gluggar opninber.docx line 15"
+  },
+  "16.jpg": {
+   "worktitle": "Mannsandinn Þjóðarbókhlaðan",
+   "clear_location": true,
+   "source": "Verkalisti Steindir gluggar opninber.docx line 16"
+  },
+  "17.jpg": {
+   "worktitle": "Hæstiréttur Íslands",
+   "clear_location": true,
+   "source": "Verkalisti Steindir gluggar opninber.docx line 17"
+  },
+  "18.jpg": {
+   "worktitle": "Hæstiréttur Íslands",
+   "clear_location": true,
+   "source": "Verkalisti Steindir gluggar opninber.docx line 18"
+  },
+  "19.jpg": {
+   "worktitle": "Hæstiréttur Íslands",
+   "clear_location": true,
+   "source": "Verkalisti Steindir gluggar opninber.docx line 19"
+  },
+  "2.jpg": {
+   "worktitle": "Vorblót Esjubergi",
+   "clear_location": true,
+   "source": "Verkalisti Steindir gluggar opninber.docx line 2"
+  },
+  "20.jpg": {
+   "worktitle": "Hæstiréttur Íslands",
+   "clear_location": true,
+   "source": "Verkalisti Steindir gluggar opninber.docx line 20"
+  },
+  "21.jpg": {
+   "worktitle": "Hæstiréttur Íslands Myndir af frumdrögum og vinna við teikningu í fullri stærð. Teiknað á staðnum",
+   "clear_location": true,
+   "source": "Verkalisti Steindir gluggar opninber.docx line 21"
+  },
+  "22.jpg": {
+   "worktitle": "Hæstiréttur Íslands Hluti verks",
+   "clear_location": true,
+   "source": "Verkalisti Steindir gluggar opninber.docx line 22"
+  },
+  "23.jpg": {
+   "worktitle": "Hæstiréttur Íslands Teiknað á hvítan pappa á staðnum með koli",
+   "clear_location": true,
+   "source": "Verkalisti Steindir gluggar opninber.docx line 23"
+  },
+  "24.jpg": {
+   "worktitle": "Sendiráð Breta og Þjóðverja",
+   "clear_location": true,
+   "source": "Verkalisti Steindir gluggar opninber.docx line 24"
+  },
+  "25.jpg": {
+   "worktitle": "Sendiráð Breta og Þjóðverja",
+   "clear_location": true,
+   "source": "Verkalisti Steindir gluggar opninber.docx line 25"
+  },
+  "26.jpg": {
+   "worktitle": "Borgarbókasafn, Reykjavík",
+   "clear_location": true,
+   "source": "Verkalisti Steindir gluggar opninber.docx line 26"
+  },
+  "27.jpg": {
+   "worktitle": "Borgarbókasafn, Reykjavík",
+   "clear_location": true,
+   "source": "Verkalisti Steindir gluggar opninber.docx line 27"
+  },
+  "28.jpg": {
+   "worktitle": "Bjartsýnismaður Álverið 2005 2",
+   "clear_location": true,
+   "source": "Verkalisti Steindir gluggar opninber.docx line 28"
+  },
+  "29.jpg": {
+   "worktitle": "Sýn Völvunar Grand Hótel",
+   "clear_location": true,
+   "source": "Verkalisti Steindir gluggar opninber.docx line 29"
+  },
+  "3.jpg": {
+   "worktitle": "Reykjalundur",
+   "clear_location": true,
+   "source": "Verkalisti Steindir gluggar opninber.docx line 3"
+  },
+  "30.jpg": {
+   "worktitle": "Völuspá Grand Hótel",
+   "clear_location": true,
+   "source": "Verkalisti Steindir gluggar opninber.docx line 30"
+  },
+  "31.jpg": {
+   "worktitle": "Upplýsingablað Grand Hótel",
+   "clear_location": true,
+   "source": "Verkalisti Steindir gluggar opninber.docx line 31"
+  },
+  "32.jpg": {
+   "worktitle": "Völuspá utnfrá séð Grand Hótel",
+   "clear_location": true,
+   "source": "Verkalisti Steindir gluggar opninber.docx line 32"
+  },
+  "33.jpg": {
+   "worktitle": "Völuspá Hluti verks Grand Hótel",
+   "clear_location": true,
+   "source": "Verkalisti Steindir gluggar opninber.docx line 33"
+  },
+  "4.jpg": {
+   "worktitle": "Reykjalundur",
+   "clear_location": true,
+   "source": "Verkalisti Steindir gluggar opninber.docx line 4"
+  },
+  "5.jpg": {
+   "worktitle": "Hússtjórnarskólinn Akureyri",
+   "clear_location": true,
+   "source": "Verkalisti Steindir gluggar opninber.docx line 5"
+  },
+  "6.jpg": {
+   "worktitle": "Blái Drekinn í þvermál Glerbrot 85 Kjarvaksstaðir . Nú í Borgarleikhúsinu",
+   "clear_location": true,
+   "source": "Verkalisti Steindir gluggar opninber.docx line 6"
+  },
+  "7.jpg": {
+   "worktitle": "Flugþrá Flugstöð Leifs Eiríkssonar Mynd tekin fyrir breytingar",
+   "clear_location": true,
+   "source": "Verkalisti Steindir gluggar opninber.docx line 7"
+  },
+  "8.jpg": {
+   "worktitle": "Flugþrá Flugstöð Leifs Eiríkssonar Mynd tekin fyrir breytingar",
+   "clear_location": true,
+   "source": "Verkalisti Steindir gluggar opninber.docx line 8"
+  },
+  "9.jpg": {
+   "worktitle": "02 Íkarus Flugstöð Leifs Eiríkssonar",
+   "clear_location": true,
+   "source": "Verkalisti Steindir gluggar opninber.docx line 9"
+  }
+ },
+ "3_stained-glass-individual-artwork": {
+  "x-blai-hringurinn.jpg": {
+   "worktitle": "Blái hringurinn",
+   "source": "file name: x Blái hringurinn.jpg"
+  },
+  "x-glari-hringurinn.jpg": {
+   "worktitle": "Glæri hringurinn",
+   "source": "file name: x Glæri hringurinn.jpg"
+  },
+  "x-grani-hringurinn.jpg": {
+   "worktitle": "Græni hringurinn",
+   "source": "file name: x Græni hringurinn.jpg"
+  },
+  "x-guli-hringurinn-2.jpg": {
+   "worktitle": "Guli hringurinn",
+   "source": "file name:  x Guli hringurinn 2.jpg"
+  },
+  "x-maestro.jpg": {
+   "worktitle": "Maestro",
+   "source": "file name: x maestro.jpg"
+  },
+  "x-nattvaki.jpg": {
+   "worktitle": "Nattvaki",
+   "source": "file name: x nattvaki.jpg"
+  },
+  "x16.-awakening.jpg": {
+   "worktitle": "X16. Awakening",
+   "source": "file name: x16. Awakening.jpg"
+  },
+  "x34.jpg": {
+   "worktitle": "X34",
+   "source": "file name: x34.jpg"
+  },
+  "xa-01.jpg": {
+   "worktitle": "XA",
+   "source": "file name: xA 01.jpg"
+  },
+  "xa-02.jpg": {
+   "worktitle": "XA",
+   "source": "file name: xA 02.jpg"
+  }
+ },
+ "4_stained-glass-private-collections": {
+  "x-1974-b-02-eig.-gisli-b.bjornsson.jpg": {
+   "worktitle": "B 02 eig. Gísli B.Björnsson",
+   "source": "file name: x 1974 B 02 eig. Gísli B.Björnsson .jpg"
+  },
+  "x-1976-revolving-univerce.jpg": {
+   "worktitle": "Revolving Univerce",
+   "source": "file name: x 1976 Revolving Univerce.jpg"
+  },
+  "x-1988-samstilling-i-grau-170-95-cm-eig.johann-palsson.jpg": {
+   "worktitle": "Samstilling í gráu 170 Eig.Jóhann Pálsson",
+   "source": "file name: x 1988 Samstilling í gráu  170 95 cm Eig.Jóhann Pálsson.jpg"
+  },
+  "x-1997-the-poet-110-x-57-gefinn-noregskonungi-af-forseta-islands.jpg": {
+   "worktitle": "The Poet 110 x 57 Gefinn Noregskonungi af Forseta Íslands",
+   "source": "file name: x  1997 The Poet 110 x 57  Gefinn Noregskonungi af Forseta Íslands .jpg"
+  },
+  "x-2002-black-magic-130-x-95-cm-derix-glasgestaltung-germany.jpg": {
+   "worktitle": "Black Magic Derix Glasgestaltung Germany",
+   "source": "file name: x  2002 Black Magic  130 x 95 cm Derix Glasgestaltung Germany.jpg"
+  },
+  "x-983-kjarni-150-x-137-eigandi-pall-gudjmundsson.jpg": {
+   "worktitle": "Kjarni 150 x 137 eigandi Páll Guðmundsson",
+   "source": "file name: x 983  Kjarni 150 x 137  eigandi Páll Guðmundsson.jpg"
+  },
+  "x-kornelius.jpg": {
+   "worktitle": "Kornelius",
+   "source": "file name: x Kornelius.jpg"
+  },
+  "x-solon.jpg": {
+   "worktitle": "Sólon",
+   "source": "file name: x Sólon.jpg"
+  },
+  "x-sverrir-kristinsson-02.jpg": {
+   "worktitle": "Sverrir-kristinsson-02",
+   "source": "file name: x Sverrir-kristinsson-02.jpg"
+  },
+  "x-thor.jpg": {
+   "worktitle": "Thor",
+   "source": "file name: x Thor.jpg"
+  },
+  "x.-2009-handrit-125-x-125-cm-einkaeign-sigurdur-lindal.jpg": {
+   "worktitle": "X. 2009 Handrit Einkaeign Sigurdur Lindal",
+   "source": "file name: x. 2009 Handrit  125 x 125 cm  Einkaeign Sigurdur Lindal.jpg"
+  }
+ },
+ "5_sculptures": {
+  "x-06-drekaborn.jpg": {
+   "worktitle": "Drekabörn",
+   "source": "file name: x 06 Drekabörn.jpg"
+  },
+  "x-11-urdj-barnaskolinn-a-kopaskeri.jpg": {
+   "worktitle": "Urð Barnaskólinn á Kópaskeri",
+   "source": "file name: x 11 Urð Barnaskólinn á Kópaskeri..jpg"
+  },
+  "x-2a-blar-glerskulptur.jpg": {
+   "worktitle": "Blár glerskúlptúr",
+   "source": "file name: x 2A Blár glerskúlptúr.jpg"
+  },
+  "x-9-bronshaus.jpg": {
+   "worktitle": "Bronshaus",
+   "source": "file name: x 9 Bronshaus.jpg"
+  },
+  "x-file0406.jpg": {
+   "worktitle": "File0406",
+   "source": "file name: x File0406.jpg"
+  },
+  "x-jon-indiafari.jpg": {
+   "worktitle": "Jón indíafari",
+   "source": "file name: x jón indíafari.jpg"
+  },
+  "x-messengers-of-fortune.jpg": {
+   "worktitle": "Messengers-of-Fortune",
+   "source": "file name: x Messengers-of-Fortune.jpg"
+  },
+  "x-safn-skulptura-f.-facebook-2.jpg": {
+   "worktitle": "Safn skúlptúra f. facebook",
+   "source": "file name: x safn skúlptúra f. facebook 2.jpg"
+  }
+ },
+ "6_oil-paintings": {
+  "1.jpeg": {
+   "worktitle": "Olíumálverk í vinnslu á vinnustofunni 25. Október",
+   "clear_location": true,
+   "source": "Olíumálverk í vinnslu á vinnustofunni 25.docx line 1"
+  },
+  "10.jpeg": {
+   "worktitle": "Olíumálverk",
+   "clear_location": true,
+   "source": "Olíumálverk í vinnslu á vinnustofunni 25.docx line 10"
+  },
+  "11.jpg": {
+   "worktitle": "Olíumálverk",
+   "clear_location": true,
+   "source": "Olíumálverk í vinnslu á vinnustofunni 25.docx line 11"
+  },
+  "12.jpg": {
+   "worktitle": "Tvö olíumálverk",
+   "clear_location": true,
+   "source": "Olíumálverk í vinnslu á vinnustofunni 25.docx line 12"
+  },
+  "13.jpeg": {
+   "worktitle": "Olíumálverk",
+   "clear_location": true,
+   "source": "Olíumálverk í vinnslu á vinnustofunni 25.docx line 13"
+  },
+  "14.jpeg": {
+   "worktitle": "Olíumálverk",
+   "clear_location": true,
+   "source": "Olíumálverk í vinnslu á vinnustofunni 25.docx line 14"
+  },
+  "15.jpg": {
+   "worktitle": "Olíumálverk",
+   "clear_location": true,
+   "source": "Olíumálverk í vinnslu á vinnustofunni 25.docx line 15"
+  },
+  "16.jpg": {
+   "worktitle": "Olíumálverk á vinnustofunni",
+   "clear_location": true,
+   "source": "Olíumálverk í vinnslu á vinnustofunni 25.docx line 16"
+  },
+  "17.jpg": {
+   "worktitle": "Olíumálverk",
+   "clear_location": true,
+   "source": "Olíumálverk í vinnslu á vinnustofunni 25.docx line 17"
+  },
+  "18.jpg": {
+   "worktitle": "Olíumálverk",
+   "clear_location": true,
+   "source": "Olíumálverk í vinnslu á vinnustofunni 25.docx line 18"
+  },
+  "19.jpeg": {
+   "worktitle": "Olíumálverk",
+   "clear_location": true,
+   "source": "Olíumálverk í vinnslu á vinnustofunni 25.docx line 19"
+  },
+  "2.jpg": {
+   "worktitle": "Olíumálverk",
+   "clear_location": true,
+   "source": "Olíumálverk í vinnslu á vinnustofunni 25.docx line 2"
+  },
+  "20.jpg": {
+   "worktitle": "Olíumálverk",
+   "clear_location": true,
+   "source": "Olíumálverk í vinnslu á vinnustofunni 25.docx line 20"
+  },
+  "21.jpeg": {
+   "worktitle": "Olíumálverk",
+   "clear_location": true,
+   "source": "Olíumálverk í vinnslu á vinnustofunni 25.docx line 21"
+  },
+  "22.jpg": {
+   "worktitle": "Vitringur 120 xx",
+   "clear_location": true,
+   "source": "Olíumálverk í vinnslu á vinnustofunni 25.docx line 22"
+  },
+  "23.jpg": {
+   "worktitle": "Olíumálverk",
+   "clear_location": true,
+   "source": "Olíumálverk í vinnslu á vinnustofunni 25.docx line 23"
+  },
+  "24.jpeg": {
+   "worktitle": "Olíumálverk",
+   "clear_location": true,
+   "source": "Olíumálverk í vinnslu á vinnustofunni 25.docx line 24"
+  },
+  "25.jpeg": {
+   "worktitle": "Akríl málverk",
+   "clear_location": true,
+   "source": "Olíumálverk í vinnslu á vinnustofunni 25.docx line 25"
+  },
+  "26.jpg": {
+   "worktitle": "Akríl málverk",
+   "clear_location": true,
+   "source": "Olíumálverk í vinnslu á vinnustofunni 25.docx line 26"
+  },
+  "27.jpg": {
+   "worktitle": "Akríl málverk",
+   "clear_location": true,
+   "source": "Olíumálverk í vinnslu á vinnustofunni 25.docx line 27"
+  },
+  "28.jpg": {
+   "worktitle": "Akríl málverk",
+   "clear_location": true,
+   "source": "Olíumálverk í vinnslu á vinnustofunni 25.docx line 28"
+  },
+  "29.jpeg": {
+   "worktitle": "Akríl og blandað efni",
+   "clear_location": true,
+   "source": "Olíumálverk í vinnslu á vinnustofunni 25.docx line 29"
+  },
+  "3.jpg": {
+   "worktitle": "Töframaðurinn Olíumálverk",
+   "clear_location": true,
+   "source": "Olíumálverk í vinnslu á vinnustofunni 25.docx line 3"
+  },
+  "30.jpeg": {
+   "worktitle": "Stóra álmálverkið A",
+   "clear_location": true,
+   "source": "Olíumálverk í vinnslu á vinnustofunni 25.docx line 30"
+  },
+  "31.jpeg": {
+   "worktitle": "Stóra álmálverkið B",
+   "clear_location": true,
+   "source": "Olíumálverk í vinnslu á vinnustofunni 25.docx line 31"
+  },
+  "32.jpeg": {
+   "worktitle": "Litla Ál málverkið",
+   "clear_location": true,
+   "source": "Olíumálverk í vinnslu á vinnustofunni 25.docx line 32"
+  },
+  "4.jpg": {
+   "worktitle": "Olíumálverk",
+   "clear_location": true,
+   "source": "Olíumálverk í vinnslu á vinnustofunni 25.docx line 4"
+  },
+  "5.jpg": {
+   "worktitle": "Olíumálverk",
+   "clear_location": true,
+   "source": "Olíumálverk í vinnslu á vinnustofunni 25.docx line 5"
+  },
+  "6.jpg": {
+   "worktitle": "Sigurvegarinn",
+   "clear_location": true,
+   "source": "Olíumálverk í vinnslu á vinnustofunni 25.docx line 6"
+  },
+  "7.jpeg": {
+   "worktitle": "Olíumálverk í vinnslu á vinnustofunni 25. Október",
+   "clear_location": true,
+   "source": "Olíumálverk í vinnslu á vinnustofunni 25.docx line 7"
+  },
+  "8.jpeg": {
+   "worktitle": "Olíumálverk",
+   "clear_location": true,
+   "source": "Olíumálverk í vinnslu á vinnustofunni 25.docx line 8"
+  },
+  "9.jpeg": {
+   "worktitle": "Olíumálverk",
+   "clear_location": true,
+   "source": "Olíumálverk í vinnslu á vinnustofunni 25.docx line 9"
+  }
+ },
+ "7_pastel": {
+  "1.jpg": {
+   "worktitle": "Samsafn pastelmynda á vinnustofuveggnum",
+   "clear_location": true,
+   "source": "Verkalisti Pastelmyndir.docx line 1"
+  },
+  "10.jpg": {
+   "worktitle": "Pastelmynd",
+   "clear_location": true,
+   "source": "Verkalisti Pastelmyndir.docx line 10"
+  },
+  "11.jpg": {
+   "worktitle": "Pastelmynd",
+   "clear_location": true,
+   "source": "Verkalisti Pastelmyndir.docx line 11"
+  },
+  "12.jpg": {
+   "worktitle": "Pastelmyndir",
+   "clear_location": true,
+   "source": "Verkalisti Pastelmyndir.docx line 12"
+  },
+  "13.jpg": {
+   "worktitle": "Pastelmynd",
+   "clear_location": true,
+   "source": "Verkalisti Pastelmyndir.docx line 13"
+  },
+  "14.jpg": {
+   "worktitle": "Pastelmynd",
+   "clear_location": true,
+   "source": "Verkalisti Pastelmyndir.docx line 14"
+  },
+  "15.jpg": {
+   "worktitle": "Pastelmynd",
+   "clear_location": true,
+   "source": "Verkalisti Pastelmyndir.docx line 15"
+  },
+  "16.jpg": {
+   "worktitle": "Pastelmynd",
+   "clear_location": true,
+   "source": "Verkalisti Pastelmyndir.docx line 16"
+  },
+  "17.jpg": {
+   "worktitle": "Pastelmynd",
+   "clear_location": true,
+   "source": "Verkalisti Pastelmyndir.docx line 17"
+  },
+  "18.jpeg": {
+   "worktitle": "Pastelmynd",
+   "clear_location": true,
+   "source": "Verkalisti Pastelmyndir.docx line 18"
+  },
+  "2.jpg": {
+   "worktitle": "Pastelmynd",
+   "clear_location": true,
+   "source": "Verkalisti Pastelmyndir.docx line 2"
+  },
+  "3.jpg": {
+   "worktitle": "Pastelmynd",
+   "clear_location": true,
+   "source": "Verkalisti Pastelmyndir.docx line 3"
+  },
+  "4.jpg": {
+   "worktitle": "Pastelmynd 2019 Siya and óli",
+   "clear_location": true,
+   "source": "Verkalisti Pastelmyndir.docx line 4"
+  },
+  "5.jpg": {
+   "worktitle": "Pastelmynd",
+   "clear_location": true,
+   "source": "Verkalisti Pastelmyndir.docx line 5"
+  },
+  "6.jpg": {
+   "worktitle": "Pastelmynd",
+   "clear_location": true,
+   "source": "Verkalisti Pastelmyndir.docx line 6"
+  },
+  "7.jpg": {
+   "worktitle": "Pastelmynd",
+   "clear_location": true,
+   "source": "Verkalisti Pastelmyndir.docx line 7"
+  },
+  "8.jpg": {
+   "worktitle": "Pastelmynd",
+   "clear_location": true,
+   "source": "Verkalisti Pastelmyndir.docx line 8"
+  },
+  "9.jpg": {
+   "worktitle": "Pastelmynd",
+   "clear_location": true,
+   "source": "Verkalisti Pastelmyndir.docx line 9"
+  }
+ },
+ "8_watercolour": {
+  "1.jpeg": {
+   "worktitle": "Þrálátt höfuð Gouache og blandað efni",
+   "clear_location": true,
+   "source": "Verkalisti Vatnslistamyndir.docx line 1"
+  },
+  "10.jpg": {
+   "worktitle": "Tónskáldið vatnslitamynd",
+   "clear_location": true,
+   "source": "Verkalisti Vatnslistamyndir.docx line 10"
+  },
+  "11.jpg": {
+   "worktitle": "Sópransöngkonan vatnslitamynd",
+   "clear_location": true,
+   "source": "Verkalisti Vatnslistamyndir.docx line 11"
+  },
+  "12.jpg": {
+   "worktitle": "Bassasöngvarinn vatnslitamynd",
+   "clear_location": true,
+   "source": "Verkalisti Vatnslistamyndir.docx line 12"
+  },
+  "13.jpg": {
+   "worktitle": "Píanóleikarinn vatnslitamynd",
+   "clear_location": true,
+   "source": "Verkalisti Vatnslistamyndir.docx line 13"
+  },
+  "14.jpg": {
+   "worktitle": "Kontratenórinn vatnslitamynd",
+   "clear_location": true,
+   "source": "Verkalisti Vatnslistamyndir.docx line 14"
+  },
+  "15.jpg": {
+   "worktitle": "Söngkonan vatnslitamynd",
+   "clear_location": true,
+   "source": "Verkalisti Vatnslistamyndir.docx line 15"
+  },
+  "16.jpg": {
+   "worktitle": "Trommuleikarinn vatnslitamynd",
+   "clear_location": true,
+   "source": "Verkalisti Vatnslistamyndir.docx line 16"
+  },
+  "17.jpg": {
+   "worktitle": "Listunnandinn vatnslitamynd",
+   "clear_location": true,
+   "source": "Verkalisti Vatnslistamyndir.docx line 17"
+  },
+  "18.jpg": {
+   "worktitle": "Annartenórinn vatnslitamynd 201",
+   "clear_location": true,
+   "source": "Verkalisti Vatnslistamyndir.docx line 18"
+  },
+  "19.jpg": {
+   "worktitle": "Heimsókn á listasafn 1 45 x 38",
+   "clear_location": true,
+   "source": "Verkalisti Vatnslistamyndir.docx line 19"
+  },
+  "2.jpeg": {
+   "worktitle": "Upp upp mín Gouache og blandað efni",
+   "clear_location": true,
+   "source": "Verkalisti Vatnslistamyndir.docx line 2"
+  },
+  "20.jpg": {
+   "worktitle": "Heimsókn á listasafn 2 45 x 38",
+   "clear_location": true,
+   "source": "Verkalisti Vatnslistamyndir.docx line 20"
+  },
+  "21.jpg": {
+   "worktitle": "Vetur vatnslitamynd",
+   "clear_location": true,
+   "source": "Verkalisti Vatnslistamyndir.docx line 21"
+  },
+  "22.jpg": {
+   "worktitle": "Vor vatnslitamynd",
+   "clear_location": true,
+   "source": "Verkalisti Vatnslistamyndir.docx line 22"
+  },
+  "23.jpg": {
+   "worktitle": "Sumar vatnslitamynd",
+   "clear_location": true,
+   "source": "Verkalisti Vatnslistamyndir.docx line 23"
+  },
+  "24.jpg": {
+   "worktitle": "Vor vatnslitamynd",
+   "clear_location": true,
+   "source": "Verkalisti Vatnslistamyndir.docx line 24"
+  },
+  "3.jpeg": {
+   "worktitle": "Páskadagsmorgun Gouache og blandað efni 2 015",
+   "clear_location": true,
+   "source": "Verkalisti Vatnslistamyndir.docx line 3"
+  },
+  "4.jpeg": {
+   "worktitle": "Hvers ég bíð Gouache og blandað efni",
+   "clear_location": true,
+   "source": "Verkalisti Vatnslistamyndir.docx line 4"
+  },
+  "5.jpg": {
+   "worktitle": "Vatnslitamynd",
+   "clear_location": true,
+   "source": "Verkalisti Vatnslistamyndir.docx line 5"
+  },
+  "6.jpg": {
+   "worktitle": "Vatnslitamynd",
+   "clear_location": true,
+   "source": "Verkalisti Vatnslistamyndir.docx line 6"
+  },
+  "7.jpg": {
+   "worktitle": "Vatnslitamynd",
+   "clear_location": true,
+   "source": "Verkalisti Vatnslistamyndir.docx line 7"
+  },
+  "8.jpg": {
+   "worktitle": "Vatnslitamynd",
+   "clear_location": true,
+   "source": "Verkalisti Vatnslistamyndir.docx line 8"
+  },
+  "9.jpg": {
+   "worktitle": "Vatnslitamynd",
+   "clear_location": true,
+   "source": "Verkalisti Vatnslistamyndir.docx line 9"
+  }
+ },
+ "9_easter-eggs": {
+  "1.jpg": {
+   "worktitle": "Páskaegg frá mismundi tímum",
+   "clear_location": true,
+   "source": "Verkalisti Páskaegg.docx line 1"
+  },
+  "10.jpg": {
+   "worktitle": "Páskaegg í vinnslu",
+   "clear_location": true,
+   "source": "Verkalisti Páskaegg.docx line 10"
+  },
+  "11.jpg": {
+   "worktitle": "Páskaegg í vinnslu",
+   "clear_location": true,
+   "source": "Verkalisti Páskaegg.docx line 11"
+  },
+  "12.jpg": {
+   "worktitle": "Páskaegg í vinnslu",
+   "clear_location": true,
+   "source": "Verkalisti Páskaegg.docx line 12"
+  },
+  "13.jpg": {
+   "worktitle": "Páskaegg frá mismundi tímum",
+   "clear_location": true,
+   "source": "Verkalisti Páskaegg.docx line 13"
+  },
+  "14.jpg": {
+   "worktitle": "Páskaegg frá mismundi tímum",
+   "clear_location": true,
+   "source": "Verkalisti Páskaegg.docx line 14"
+  },
+  "15.jpg": {
+   "worktitle": "Páskaegg frá mismundi tímum",
+   "clear_location": true,
+   "source": "Verkalisti Páskaegg.docx line 15"
+  },
+  "16.jpg": {
+   "worktitle": "Páskaegg frá mismundi tímum",
+   "clear_location": true,
+   "source": "Verkalisti Páskaegg.docx line 16"
+  },
+  "17.jpg": {
+   "worktitle": "Páskaegg Það rignir",
+   "clear_location": true,
+   "source": "Verkalisti Páskaegg.docx line 17"
+  },
+  "2.jpg": {
+   "worktitle": "Páskaegg frá mismundi tímum",
+   "clear_location": true,
+   "source": "Verkalisti Páskaegg.docx line 2"
+  },
+  "4.jpg": {
+   "worktitle": "Páskaegg frá mismundi tímum",
+   "clear_location": true,
+   "source": "Verkalisti Páskaegg.docx line 4"
+  },
+  "5.jpg": {
+   "worktitle": "Páskaegg frá mismundi tímum",
+   "clear_location": true,
+   "source": "Verkalisti Páskaegg.docx line 5"
+  },
+  "6.jpg": {
+   "worktitle": "Páskaegg frá mismundi tímum",
+   "clear_location": true,
+   "source": "Verkalisti Páskaegg.docx line 6"
+  },
+  "7.jpg": {
+   "worktitle": "Páskaegg frá mismundi tímum",
+   "clear_location": true,
+   "source": "Verkalisti Páskaegg.docx line 7"
+  },
+  "8.jpg": {
+   "worktitle": "Páskaegg frá mismundi tímum",
+   "clear_location": true,
+   "source": "Verkalisti Páskaegg.docx line 8"
+  },
+  "9.jpg": {
+   "worktitle": "Páskaegg frá mismundi tímum",
+   "clear_location": true,
+   "source": "Verkalisti Páskaegg.docx line 9"
+  }
+ },
+ "10_textiles": {
+  "1.jpg": {
+   "worktitle": "Mannamyndir. Listasafn Kópavogs. Gerðarsafn",
+   "clear_location": true,
+   "source": "Verkalisti Vefnaður.docx line 1"
+  },
+  "10.jpg": {
+   "worktitle": "Myndofin yfirstóla fyrir Fella- og Hólakirkju Reykjavík",
+   "clear_location": true,
+   "source": "Verkalisti Vefnaður.docx line 10"
+  },
+  "11.jpg": {
+   "worktitle": "Grænn hökull og grænt prediunarstólsklæði fyrir Fella-og Hólakirkju",
+   "clear_location": true,
+   "source": "Verkalisti Vefnaður.docx line 11"
+  },
+  "12.jpeg": {
+   "worktitle": "/ 2000 Fjólublátt predikunarstóls klæði fyrir Fella-og Hólakirkju Reykjavík",
+   "clear_location": true,
+   "source": "Verkalisti Vefnaður.docx line 12"
+  },
+  "13.jpg": {
+   "worktitle": "Rauður Hökull fyrir Fella- og Hólakirkjau Reykjavík",
+   "clear_location": true,
+   "source": "Verkalisti Vefnaður.docx line 13"
+  },
+  "14.jpg": {
+   "worktitle": "Altarklæði Damask fyrir Hallgrímskirkju, Reykjavík",
+   "clear_location": true,
+   "source": "Verkalisti Vefnaður.docx line 14"
+  },
+  "15.jpg": {
+   "worktitle": "Altarklæði Damask Hluti verks fyrir Hallgrímskirkju Reykjavík",
+   "clear_location": true,
+   "source": "Verkalisti Vefnaður.docx line 15"
+  },
+  "16.jpg": {
+   "worktitle": "Rauður hökull framhlið Dómkirkjan í Reykjavík",
+   "clear_location": true,
+   "source": "Verkalisti Vefnaður.docx line 16"
+  },
+  "17.jpg": {
+   "worktitle": "Rauður hökull bakhlið Dómkirkjan í Reykjavík",
+   "clear_location": true,
+   "source": "Verkalisti Vefnaður.docx line 17"
+  },
+  "18.jpg": {
+   "worktitle": "Nýr hökull í stafkirkjunni í Vestmannaeyjum",
+   "clear_location": true,
+   "source": "Verkalisti Vefnaður.docx line 18"
+  },
+  "19.jpg": {
+   "worktitle": "Hvítur hökull í Akrakirkju",
+   "clear_location": true,
+   "source": "Verkalisti Vefnaður.docx line 19"
+  },
+  "2.jpg": {
+   "worktitle": "Mannamyndir. Listasafn Kópavogs. Gerðarsafn",
+   "clear_location": true,
+   "source": "Verkalisti Vefnaður.docx line 2"
+  },
+  "20.jpg": {
+   "worktitle": "Hóladómkirkja Rauður hökull og rauð stóla",
+   "clear_location": true,
+   "source": "Verkalisti Vefnaður.docx line 20"
+  },
+  "21.jpg": {
+   "worktitle": "Björn Ríki Myndvefnaður",
+   "clear_location": true,
+   "source": "Verkalisti Vefnaður.docx line 21"
+  },
+  "22.jpg": {
+   "worktitle": "Söguhetja Myndvefnaður",
+   "clear_location": true,
+   "source": "Verkalisti Vefnaður.docx line 22"
+  },
+  "23.jpg": {
+   "worktitle": "Víga-Styrr Myndvefnaður",
+   "clear_location": true,
+   "source": "Verkalisti Vefnaður.docx line 23"
+  },
+  "24.jpg": {
+   "worktitle": "Bróðir Eysteinn Myndvefnaður",
+   "clear_location": true,
+   "source": "Verkalisti Vefnaður.docx line 24"
+  },
+  "25.jpg": {
+   "worktitle": "Sigríður Stórráða Myndvefnaður 130 x 90 c",
+   "clear_location": true,
+   "source": "Verkalisti Vefnaður.docx line 25"
+  },
+  "26.jpg": {
+   "worktitle": "Sigríður að vefa Sigríði Stórráðu",
+   "clear_location": true,
+   "source": "Verkalisti Vefnaður.docx line 26"
+  },
+  "27.jpg": {
+   "worktitle": "Söguhetja Myndvefnaður",
+   "clear_location": true,
+   "source": "Verkalisti Vefnaður.docx line 27"
+  },
+  "29.jpg": {
+   "worktitle": "Vatnsberi Myndvefnaður",
+   "clear_location": true,
+   "source": "Verkalisti Vefnaður.docx line 29"
+  },
+  "3.jpg": {
+   "worktitle": "Mannamyndir. Listasafn Kópavogs. Gerðarsafn",
+   "clear_location": true,
+   "source": "Verkalisti Vefnaður.docx line 3"
+  },
+  "30.jpg": {
+   "worktitle": "Ljósberi Myndvefnaður",
+   "clear_location": true,
+   "source": "Verkalisti Vefnaður.docx line 30"
+  },
+  "31.jpg": {
+   "worktitle": "Hefðarmaður Myndvefnaður",
+   "clear_location": true,
+   "source": "Verkalisti Vefnaður.docx line 31"
+  },
+  "32.jpg": {
+   "worktitle": "Boðberi Myndvefnaður",
+   "clear_location": true,
+   "source": "Verkalisti Vefnaður.docx line 32"
+  },
+  "33.jpg": {
+   "worktitle": "Crucifixtion Myndvefnaður í eigu Hrafnista í Hafnarfirði",
+   "clear_location": true,
+   "source": "Verkalisti Vefnaður.docx line 33"
+  },
+  "34.jpg": {
+   "worktitle": "Sigríður á vinnustofunni",
+   "clear_location": true,
+   "source": "Verkalisti Vefnaður.docx line 34"
+  },
+  "35.jpg": {
+   "worktitle": "Sigríður á vinnustofunni",
+   "clear_location": true,
+   "source": "Verkalisti Vefnaður.docx line 35"
+  },
+  "36.jpeg": {
+   "worktitle": "Sigríður Jóhannsdóttir",
+   "clear_location": true,
+   "source": "Verkalisti Vefnaður.docx line 36"
+  },
+  "37.jpeg": {
+   "worktitle": "Sigríður Jóhannsdóttir",
+   "clear_location": true,
+   "source": "Verkalisti Vefnaður.docx line 37"
+  },
+  "4.jpg": {
+   "worktitle": "Skissernas Museum Lund Sweden Einkasýning ásamt Sigríði Jóhannsdóttur",
+   "clear_location": true,
+   "source": "Verkalisti Vefnaður.docx line 4"
+  },
+  "5.jpg": {
+   "worktitle": "Skissernas Museum Lund Sweden Einkasýning ásamt Sigríði Jóhannsdóttur",
+   "clear_location": true,
+   "source": "Verkalisti Vefnaður.docx line 5"
+  },
+  "6.jpg": {
+   "worktitle": "Skissernas Museum Lund Sweden Einkasýning ásamt Sigríði Jóhannsdóttur",
+   "clear_location": true,
+   "source": "Verkalisti Vefnaður.docx line 6"
+  },
+  "7.jpeg": {
+   "worktitle": "Samræmd heildarmynd Sýning í Fella- og Hólakirkju Reykjavík",
+   "clear_location": true,
+   "source": "Verkalisti Vefnaður.docx line 7"
+  },
+  "8.jpg": {
+   "worktitle": "/ 2000 Hvítur hátíðar hökull fyrir Fella- og Hólakirkju Reykjavík",
+   "clear_location": true,
+   "source": "Verkalisti Vefnaður.docx line 8"
+  },
+  "9.jpg": {
+   "worktitle": "/ 2000 Hvít stóla fyrir Fella- og Hólakirkju Reykjavík",
+   "clear_location": true,
+   "source": "Verkalisti Vefnaður.docx line 9"
+  }
+ },
+ "11_exhibitions": {
+  "1.jpg": {
+   "worktitle": "Vatnslitamyndir Menningarhúsið Berg Dalvík 2015 Einkasýning",
+   "clear_location": true,
+   "source": "Verkalisti Sýningar.docx line 1"
+  },
+  "10.jpg": {
+   "worktitle": "Rubikon and Leifur Breiðfjörð Mánes Exhibitioin Hall Prague",
+   "clear_location": true,
+   "source": "Verkalisti Sýningar.docx line 10"
+  },
+  "11-a.jpg": {
+   "worktitle": "Rubikon and Leifur Breiðfjörð Mánes Exhibitioin Hall Prague",
+   "clear_location": true,
+   "source": "Verkalisti Sýningar.docx line 11"
+  },
+  "11.jpg": {
+   "worktitle": "Rubikon and Leifur Breiðfjörð Mánes Exhibitioin Hall Prague",
+   "clear_location": true,
+   "source": "Verkalisti Sýningar.docx line 11"
+  },
+  "12.jpg": {
+   "worktitle": "Yfirsýn Gerðarsafn 1995 Einkasýning",
+   "clear_location": true,
+   "source": "Verkalisti Sýningar.docx line 12"
+  },
+  "13.jpg": {
+   "worktitle": "Yfirsýn Gerðarsafn 1995 Einkasýning",
+   "clear_location": true,
+   "source": "Verkalisti Sýningar.docx line 13"
+  },
+  "14.jpg": {
+   "worktitle": "Yfirsýn Gerðarsafn 1995 Einkasýning",
+   "clear_location": true,
+   "source": "Verkalisti Sýningar.docx line 14"
+  },
+  "15.jpg": {
+   "worktitle": "Yfirsýn Gerðarsafn 1995 Einkasýning",
+   "clear_location": true,
+   "source": "Verkalisti Sýningar.docx line 15"
+  },
+  "16.jpg": {
+   "worktitle": "Yfirsýn Gerðarsafn 1995 Einkasýning",
+   "clear_location": true,
+   "source": "Verkalisti Sýningar.docx line 16"
+  },
+  "17.jpg": {
+   "worktitle": "Yfirsýn Gerðarsafn 1995 Einkasýning",
+   "clear_location": true,
+   "source": "Verkalisti Sýningar.docx line 17"
+  },
+  "18.jpg": {
+   "worktitle": "Yfirsýn Gerðarsafn 1995 Einkasýning",
+   "clear_location": true,
+   "source": "Verkalisti Sýningar.docx line 18"
+  },
+  "19.jpg": {
+   "worktitle": "Yfirsýn Gerðarsafn 1995 Einkasýning",
+   "clear_location": true,
+   "source": "Verkalisti Sýningar.docx line 19"
+  },
+  "2.jpg": {
+   "worktitle": "Skissernas Museum Lund Sweden 2006 Einkasýning ásamt Sigríði Jóhannsdóttur",
+   "clear_location": true,
+   "source": "Verkalisti Sýningar.docx line 2"
+  },
+  "20.jpg": {
+   "worktitle": "Yfirsýn Gerðarsafn 1995 Einkasýning",
+   "clear_location": true,
+   "source": "Verkalisti Sýningar.docx line 20"
+  },
+  "21.jpg": {
+   "worktitle": "Yfirsýn Gerðarsafn 1995 Einkasýning",
+   "clear_location": true,
+   "source": "Verkalisti Sýningar.docx line 21"
+  },
+  "22.jpg": {
+   "worktitle": "Yfirsýn Gerðarsafn 1995 Einkasýning",
+   "clear_location": true,
+   "source": "Verkalisti Sýningar.docx line 22"
+  },
+  "23.jpg": {
+   "worktitle": "Yfirsýn Gerðarsafn 1995 Einkasýning",
+   "clear_location": true,
+   "source": "Verkalisti Sýningar.docx line 23"
+  },
+  "24.jpg": {
+   "worktitle": "Yfirsýn Gerðarsafn 1995 Einkasýning",
+   "clear_location": true,
+   "source": "Verkalisti Sýningar.docx line 24"
+  },
+  "25.jpg": {
+   "worktitle": "Yfirsýn Gerðarsafn 1995 Einkasýning",
+   "clear_location": true,
+   "source": "Verkalisti Sýningar.docx line 25"
+  },
+  "26.jpg": {
+   "worktitle": "Drekinn. Gerður fyrir Kjarvalsstaði 1985 GLERBROT 85 Samsýning",
+   "clear_location": true,
+   "source": "Verkalisti Sýningar.docx line 26"
+  },
+  "27.jpg": {
+   "worktitle": "Blái drekinn. Upsetningarmöguleikar á Kjarvalsstöðum",
+   "clear_location": true,
+   "source": "Verkalisti Sýningar.docx line 27"
+  },
+  "28.jpg": {
+   "worktitle": "Blái drekinn Uppsetningarmöguleiki",
+   "clear_location": true,
+   "source": "Verkalisti Sýningar.docx line 28"
+  },
+  "29.jpeg": {
+   "worktitle": "Drekabörnin. Afkvæmi BláA drekans.erð í tilefni sýningarinnar GLERBROT 85",
+   "clear_location": true,
+   "source": "Verkalisti Sýningar.docx line 29"
+  },
+  "3.jpg": {
+   "worktitle": "Skissernas Museum Lund Sweden 2006 Einkasýning ásamt Sigríði Jóhannsdóttur",
+   "clear_location": true,
+   "source": "Verkalisti Sýningar.docx line 3"
+  },
+  "30.jpg": {
+   "worktitle": "Blái drekinn. Settur upp í andyri Borgarleikhússins",
+   "clear_location": true,
+   "source": "Verkalisti Sýningar.docx line 30"
+  },
+  "31.jpg": {
+   "worktitle": "Listasafn Íslands Einkasýning",
+   "clear_location": true,
+   "source": "Verkalisti Sýningar.docx line 31"
+  },
+  "32.jpeg": {
+   "worktitle": "Amtbókasafnið Akureyri Einkasýning",
+   "clear_location": true,
+   "source": "Verkalisti Sýningar.docx line 32"
+  },
+  "33.jpg": {
+   "worktitle": "F.I.M. Kjarvalsstaðir 1981 Samsýning",
+   "clear_location": true,
+   "source": "Verkalisti Sýningar.docx line 33"
+  },
+  "34.jpg": {
+   "worktitle": "F.I.M. Kjarvalsstaðir 1981 Samsýnin",
+   "clear_location": true,
+   "source": "Verkalisti Sýningar.docx line 34"
+  },
+  "35.jpg": {
+   "worktitle": "F.I.M. Kjarvalsstaðir 1981 Samsýning",
+   "clear_location": true,
+   "source": "Verkalisti Sýningar.docx line 35"
+  },
+  "36.jpg": {
+   "worktitle": "Lass America Lever House NY 1978.Máttur Viljans verk á Reykjalundi Samsýning",
+   "clear_location": true,
+   "source": "Verkalisti Sýningar.docx line 36"
+  },
+  "37.jpg": {
+   "worktitle": "Glass America Lever House NY 1978. Máttur Viljans verk á Reykjalundi Samsýning",
+   "clear_location": true,
+   "source": "Verkalisti Sýningar.docx line 37"
+  },
+  "38.jpg": {
+   "worktitle": "Glass America Lever House NY 1978. Vorblót verk gert fyrir Esjuberg Samsýning",
+   "clear_location": true,
+   "source": "Verkalisti Sýningar.docx line 38"
+  },
+  "39.jpg": {
+   "worktitle": "Glass America Lever House NY 1978. Vorblót verk gert fyrir Esjuberg Samsýning",
+   "clear_location": true,
+   "source": "Verkalisti Sýningar.docx line 39"
+  },
+  "4.jpg": {
+   "worktitle": "Skissernas Museum Lund Sweden 2006 Einkasýning ásamt Sigríði Jóhannsdóttur",
+   "clear_location": true,
+   "source": "Verkalisti Sýningar.docx line 4"
+  },
+  "40.jpeg": {
+   "worktitle": "F.I.M. Kjarvalsstaðir 1979 Samsýning",
+   "clear_location": true,
+   "source": "Verkalisti Sýningar.docx line 40"
+  },
+  "41.jpeg": {
+   "worktitle": "F.I.M. Kjarvalsstaðir 1972 Samsýning",
+   "clear_location": true,
+   "source": "Verkalisti Sýningar.docx line 41"
+  },
+  "42.jpg": {
+   "worktitle": "Norræna Húsið Reykjavík 1975 Einkasýning",
+   "clear_location": true,
+   "source": "Verkalisti Sýningar.docx line 42"
+  },
+  "6.jpg": {
+   "worktitle": "Andi Manns Salurinn Kópavogur 2005 Einkasýning",
+   "clear_location": true,
+   "source": "Verkalisti Sýningar.docx line 6"
+  },
+  "7-a.jpg": {
+   "worktitle": "Andi Manns Salurinn Kópavogur 2005 Einkasýning",
+   "clear_location": true,
+   "source": "Verkalisti Sýningar.docx line 7"
+  },
+  "7-b.jpg": {
+   "worktitle": "Andi Manns Salurinn Kópavogur 2005 Einkasýning",
+   "clear_location": true,
+   "source": "Verkalisti Sýningar.docx line 7"
+  },
+  "7-c.jpg": {
+   "worktitle": "Andi Manns Salurinn Kópavogur 2005 Einkasýning",
+   "clear_location": true,
+   "source": "Verkalisti Sýningar.docx line 7"
+  },
+  "7.jpg": {
+   "worktitle": "Andi Manns Salurinn Kópavogur 2005 Einkasýning",
+   "clear_location": true,
+   "source": "Verkalisti Sýningar.docx line 7"
+  },
+  "8.jpg": {
+   "worktitle": "Rubikon and Leifur Breiðfjörð Mánes Exhibitioin Hall Prague",
+   "clear_location": true,
+   "source": "Verkalisti Sýningar.docx line 8"
+  },
+  "9.jpg": {
+   "worktitle": "Rubikon and Leifur Breiðfjörð Mánes Exhibitioin Hall Prague",
+   "clear_location": true,
+   "source": "Verkalisti Sýningar.docx line 9"
+  }
+ },
+ "12_life-drawings": {
+  "1.jpg": {
+   "worktitle": "Anatómia",
+   "clear_location": true,
+   "source": "Verkalisti Módelteikningar.docx line 1"
+  },
+  "10.jpeg": {
+   "worktitle": "Módelteikningar frá námsárunum í Myndlista og handíðaskólanum",
+   "clear_location": true,
+   "source": "Verkalisti Módelteikningar.docx line 10"
+  },
+  "11.jpg": {
+   "worktitle": "Módelteikningar frá námsárunum í Myndlista og handíðaskólanum",
+   "clear_location": true,
+   "source": "Verkalisti Módelteikningar.docx line 11"
+  },
+  "12.jpeg": {
+   "worktitle": "Módelteikningar frá námsárunum í Myndlista og handíðaskólanum",
+   "clear_location": true,
+   "source": "Verkalisti Módelteikningar.docx line 12"
+  },
+  "13.jpeg": {
+   "worktitle": "Módelteikningar frá námsárunum í Myndlista og handíðaskólanum",
+   "clear_location": true,
+   "source": "Verkalisti Módelteikningar.docx line 13"
+  },
+  "14.jpg": {
+   "worktitle": "Módelteikningar frá námsárunum í Myndlista og handíðaskólanum",
+   "clear_location": true,
+   "source": "Verkalisti Módelteikningar.docx line 14"
+  },
+  "15.jpg": {
+   "worktitle": "Módelteikningar frá námsárunum í Edinburgh College of Art",
+   "clear_location": true,
+   "source": "Verkalisti Módelteikningar.docx line 15"
+  },
+  "16.jpg": {
+   "worktitle": "Módelteikningar frá námsárunum í Edinburgh College of Art",
+   "clear_location": true,
+   "source": "Verkalisti Módelteikningar.docx line 16"
+  },
+  "17.jpg": {
+   "worktitle": "Módelteikningar frá námsárunum í Edinburgh College of Art",
+   "clear_location": true,
+   "source": "Verkalisti Módelteikningar.docx line 17"
+  },
+  "18.jpg": {
+   "worktitle": "Módelteikningar frá námsárunum í Edinburgh College of Art",
+   "clear_location": true,
+   "source": "Verkalisti Módelteikningar.docx line 18"
+  },
+  "19.jpg": {
+   "worktitle": "Módelteikningar frá námsárunum í Edinburgh College of Art",
+   "clear_location": true,
+   "source": "Verkalisti Módelteikningar.docx line 19"
+  },
+  "2.jpg": {
+   "worktitle": "Anatómia",
+   "clear_location": true,
+   "source": "Verkalisti Módelteikningar.docx line 2"
+  },
+  "20.jpg": {
+   "worktitle": "Módelteikningar frá námsárunum í Edinburgh College of Art",
+   "clear_location": true,
+   "source": "Verkalisti Módelteikningar.docx line 20"
+  },
+  "21.jpg": {
+   "worktitle": "Módelteikningar frá námsárunum í Edinburgh College of Art",
+   "clear_location": true,
+   "source": "Verkalisti Módelteikningar.docx line 21"
+  },
+  "22.jpg": {
+   "worktitle": "Módelteikningar frá námsárunum í Edinburgh College of Art",
+   "clear_location": true,
+   "source": "Verkalisti Módelteikningar.docx line 22"
+  },
+  "24.jpg": {
+   "worktitle": "Módelteikningar frá námsárunum í Edinburgh College of Art",
+   "clear_location": true,
+   "source": "Verkalisti Módelteikningar.docx line 24"
+  },
+  "25.jpg": {
+   "worktitle": "Módelteikningar frá námsárunum í Edinburgh College of Art",
+   "clear_location": true,
+   "source": "Verkalisti Módelteikningar.docx line 25"
+  },
+  "26.jpg": {
+   "worktitle": "Módelteikningar frá námsárunum í Edinburgh College of Art",
+   "clear_location": true,
+   "source": "Verkalisti Módelteikningar.docx line 26"
+  },
+  "27.jpg": {
+   "worktitle": "Módelteikningar frá námsárunum í Edinburgh College of Art",
+   "clear_location": true,
+   "source": "Verkalisti Módelteikningar.docx line 27"
+  },
+  "28.jpg": {
+   "worktitle": "Módelteikningar frá námsárunum í Edinburgh College of Art",
+   "clear_location": true,
+   "source": "Verkalisti Módelteikningar.docx line 28"
+  },
+  "29.jpg": {
+   "worktitle": "Módelteikningar frá námsárunum í Edinburgh College of Art",
+   "clear_location": true,
+   "source": "Verkalisti Módelteikningar.docx line 29"
+  },
+  "3.jpg": {
+   "worktitle": "Anatómia",
+   "clear_location": true,
+   "source": "Verkalisti Módelteikningar.docx line 3"
+  },
+  "30.jpg": {
+   "worktitle": "Módelteikningar frá námsárunum í Edinburgh College of Art",
+   "clear_location": true,
+   "source": "Verkalisti Módelteikningar.docx line 30"
+  },
+  "31.jpg": {
+   "worktitle": "Teiknað í The National Museum of Scotland",
+   "clear_location": true,
+   "source": "Verkalisti Módelteikningar.docx line 31"
+  },
+  "32.jpg": {
+   "worktitle": "Teiknað í The National Museum of Scotland",
+   "clear_location": true,
+   "source": "Verkalisti Módelteikningar.docx line 32"
+  },
+  "33.jpg": {
+   "worktitle": "Teiknað í The National Museum of Scotland",
+   "clear_location": true,
+   "source": "Verkalisti Módelteikningar.docx line 33"
+  },
+  "34.jpg": {
+   "worktitle": "Módelteikning Hraðteikning 5 mínútur",
+   "clear_location": true,
+   "source": "Verkalisti Módelteikningar.docx line 34"
+  },
+  "35.jpg": {
+   "worktitle": "Módelteikning Hraðteikning 5 mínútur",
+   "clear_location": true,
+   "source": "Verkalisti Módelteikningar.docx line 35"
+  },
+  "36.jpg": {
+   "worktitle": "Módelteikning Hraðteikning 3 mínútur",
+   "clear_location": true,
+   "source": "Verkalisti Módelteikningar.docx line 36"
+  },
+  "37.jpg": {
+   "worktitle": "Módelteikning Hraðteikning 5 mínútur",
+   "clear_location": true,
+   "source": "Verkalisti Módelteikningar.docx line 37"
+  },
+  "38.jpg": {
+   "worktitle": "Módelteikning Hraðteikning 3 mínútur",
+   "clear_location": true,
+   "source": "Verkalisti Módelteikningar.docx line 38"
+  },
+  "39.jpg": {
+   "worktitle": "Módelteikning Hraðteikning 5 mínútur",
+   "clear_location": true,
+   "source": "Verkalisti Módelteikningar.docx line 39"
+  },
+  "4.jpg": {
+   "worktitle": "Anatómia",
+   "clear_location": true,
+   "source": "Verkalisti Módelteikningar.docx line 4"
+  },
+  "40.jpg": {
+   "worktitle": "Módelteikning Hraðteikning 5 mínútur",
+   "clear_location": true,
+   "source": "Verkalisti Módelteikningar.docx line 40"
+  },
+  "41.jpg": {
+   "worktitle": "Módelteikning Gouache",
+   "clear_location": true,
+   "source": "Verkalisti Módelteikningar.docx line 41"
+  },
+  "42.jpg": {
+   "worktitle": "Módelteikning Gouache",
+   "clear_location": true,
+   "source": "Verkalisti Módelteikningar.docx line 42"
+  },
+  "43.jpg": {
+   "worktitle": "Módelteikning",
+   "clear_location": true,
+   "source": "Verkalisti Módelteikningar.docx line 43"
+  },
+  "44.jpg": {
+   "worktitle": "Módelteikning",
+   "clear_location": true,
+   "source": "Verkalisti Módelteikningar.docx line 44"
+  },
+  "45.jpg": {
+   "worktitle": "Módelteikning",
+   "clear_location": true,
+   "source": "Verkalisti Módelteikningar.docx line 45"
+  },
+  "46.jpg": {
+   "worktitle": "Módelteikning Hraðteikning 5 mínútur",
+   "clear_location": true,
+   "source": "Verkalisti Módelteikningar.docx line 46"
+  },
+  "47.jpg": {
+   "worktitle": "Módelteikning Gouache",
+   "clear_location": true,
+   "source": "Verkalisti Módelteikningar.docx line 47"
+  },
+  "48.jpg": {
+   "worktitle": "Módelteikning",
+   "clear_location": true,
+   "source": "Verkalisti Módelteikningar.docx line 48"
+  },
+  "49.jpg": {
+   "worktitle": "Módelteikning Hraðteikning 5 mínútur",
+   "clear_location": true,
+   "source": "Verkalisti Módelteikningar.docx line 49"
+  },
+  "5.jpg": {
+   "worktitle": "Módelteikningar frá námsárunum í Myndlista og handíðaskólanum",
+   "clear_location": true,
+   "source": "Verkalisti Módelteikningar.docx line 5"
+  },
+  "50.jpg": {
+   "worktitle": "Módelteikning Túss Hraðteikning 5 mínútur",
+   "clear_location": true,
+   "source": "Verkalisti Módelteikningar.docx line 50"
+  },
+  "51.jpg": {
+   "worktitle": "Módelteikning Gouache",
+   "clear_location": true,
+   "source": "Verkalisti Módelteikningar.docx line 51"
+  },
+  "6.jpg": {
+   "worktitle": "Módelteikningar frá námsárunum í Myndlista og handíðaskólanum",
+   "clear_location": true,
+   "source": "Verkalisti Módelteikningar.docx line 6"
+  },
+  "7.jpg": {
+   "worktitle": "Módelteikningar frá námsárunum í Myndlista og handíðaskólanum",
+   "clear_location": true,
+   "source": "Verkalisti Módelteikningar.docx line 7"
+  },
+  "8.jpg": {
+   "worktitle": "Módelteikningar frá námsárunum í Myndlista og handíðaskólanum",
+   "clear_location": true,
+   "source": "Verkalisti Módelteikningar.docx line 8"
+  },
+  "9.jpeg": {
+   "worktitle": "Módelteikningar frá námsárunum í Myndlista og handíðaskólanum",
+   "clear_location": true,
+   "source": "Verkalisti Módelteikningar.docx line 9"
+  }
+ },
+ "13_sketches": {
+  "flugstodji-spjald.jpg": {
+   "worktitle": "Flugstöði spjald",
+   "source": "file name: Flugstöði spjald.jpg"
+  },
+  "hastirettur-5.jpg": {
+   "worktitle": "Hæstiréttur",
+   "source": "file name: hæstiréttur 5.jpg"
+  },
+  "skissur-af-pontudjum-verkum.jpg": {
+   "worktitle": "Skissur af pöntuðum verkum",
+   "source": "file name: skissur af pöntuðum verkum.jpg"
+  },
+  "skissur-af-skulpturum.jpg": {
+   "worktitle": "Skissur af sk´´ulptúrum",
+   "source": "file name: skissur af sk´´ulptúrum.jpg"
+  },
+  "skissur10.jpg": {
+   "worktitle": "Skissur10",
+   "source": "file name: skissur10.jpg"
+  },
+  "skulptur-teikningar.jpg": {
+   "worktitle": "Skúlptúr-teikningar",
+   "source": "file name: skúlptúr-teikningar.jpg"
+  },
+  "the-blue-dragon-scetch.jpg": {
+   "worktitle": "The-blue-dragon-scetch",
+   "source": "file name: The-blue-dragon-scetch.jpg"
+  }
+ },
+ "14_curiosities": {
+  "x-fornmynjar.jpg": {
+   "worktitle": "Fornmynjar",
+   "source": "file name: x Fornmynjar.jpg"
+  },
+  "x-guli-tigullinn.jpg": {
+   "worktitle": "Guli tígullinn",
+   "source": "file name:  x guli tígullinn.jpg"
+  },
+  "x-himinhatt.jpg": {
+   "worktitle": "Himinhátt",
+   "source": "file name: x himinhátt.jpg"
+  },
+  "x-kross-02.jpg": {
+   "worktitle": "Kross",
+   "source": "file name: x kross 02.jpg"
+  },
+  "x-kross.jpg": {
+   "worktitle": "Kross",
+   "source": "file name: x kross.jpg"
+  },
+  "x-madjur-medj-kross.jpg": {
+   "worktitle": "Maður með kross",
+   "source": "file name: x maður með kross.jpg"
+  },
+  "x-risi-medj-kross.jpg": {
+   "worktitle": "Risi með kross",
+   "source": "file name: x Risi með kross.jpg"
+  },
+  "x-spjald-medj-ltlu-bokinni-01.jpeg": {
+   "worktitle": "Spjald með ltlu bókinni 01",
+   "source": "file name: x Spjald með ltlu bókinni 01 .jpeg"
+  },
+  "x-spjald-medj-ltlu-bokinni-02.jpg": {
+   "worktitle": "Spjald með ltlu bókinni",
+   "source": "file name:  x Spjald með ltlu bókinni 02.jpg"
+  },
+  "x-ur-hofudjljodjum-04.jpg": {
+   "worktitle": "Úr höfuðljóðum",
+   "source": "file name: x Úr höfuðljóðum 04.jpg"
+  }
+ },
+ "15_lost-found": {
+  "1970-jodjleikhuskjallarinn.jpg": {
+   "worktitle": "Þjóðleikhúskjallarinn",
+   "source": "file name: 1970 Þjóðleikhúskjallarinn.jpg"
+  },
+  "1973-landsbankinn-a-husavik.jpg": {
+   "worktitle": "Landsbankinn á Húsavík",
+   "source": "file name: 1973 Landsbankinn á Húsavík.jpg"
+  },
+  "1973-speciality-of-thr-day-hotel-saga.jpg": {
+   "worktitle": "Speciality of thr day Hótel Saga",
+   "source": "file name: 1973 Speciality of thr day Hótel Saga .jpg"
+  },
+  "1975-a-vorblot.jpg": {
+   "worktitle": "Vorblót",
+   "source": "file name: 1975 A Vorblót .jpg"
+  },
+  "1975-b-vorblot-esjubergi.jpg": {
+   "worktitle": "Vorblót Esjubergi",
+   "source": "file name: 1975 B Vorblót Esjubergi.jpg"
+  },
+  "1977-a-skalafell.jpg": {
+   "worktitle": "Skálafell",
+   "source": "file name: 1977 A Skálafell.jpg"
+  },
+  "1977-b-skalafell.jpg": {
+   "worktitle": "Skálafell",
+   "source": "file name: 1977 B Skálafell.jpg"
+  },
+  "1977-c-skalafell.jpg": {
+   "worktitle": "Skálafell",
+   "source": "file name: 1977 C Skálafell.jpg"
+  },
+  "1977-d-skalafell.jpg": {
+   "worktitle": "Skálafell",
+   "source": "file name: 1977 D Skálafell.jpg"
+  },
+  "1977-e-skalafell.jpg": {
+   "worktitle": "Skálafell",
+   "source": "file name: 1977 E Skálafell.jpg"
+  },
+  "1977-f-skalafell.jpg": {
+   "worktitle": "Skálafell",
+   "source": "file name: 1977 F Skálafell.jpg"
+  },
+  "1977-g-skalafell.jpg": {
+   "worktitle": "Skálafell",
+   "source": "file name: 1977 G Skálafell.jpg"
+  },
+  "1978-f-landsbankinn-neskaupsstdj.jpg": {
+   "worktitle": "Landsbankinn Neskaupsstð",
+   "source": "file name: 1978 F Landsbankinn Neskaupsstð.jpg"
+  },
+  "1978-g-landsbankinn-neskaupsstdj.jpg": {
+   "worktitle": "Landsbankinn Neskaupsstð",
+   "source": "file name: 1978 G Landsbankinn Neskaupsstð.jpg"
+  },
+  "1978-h-landsbankinn-neskaupsstdj.jpg": {
+   "worktitle": "Landsbankinn Neskaupsstð",
+   "source": "file name: 1978 H Landsbankinn Neskaupsstð.jpg"
+  },
+  "1978-i-landsbankinn-neskaupsstdj.jpg": {
+   "worktitle": "Landsbankinn Neskaupsstð",
+   "source": "file name: 1978 I  Landsbankinn Neskaupsstð.jpg"
+  },
+  "1978-j-landsbankinn-neskaupsstdj.jpg": {
+   "worktitle": "Landsbankinn Neskaupsstð",
+   "source": "file name: 1978 J Landsbankinn Neskaupsstð.jpg"
+  },
+  "1978-k-landsbankinn-neskaupsstdj.jpg": {
+   "worktitle": "Landsbankinn Neskaupsstð",
+   "source": "file name: 1978 K  Landsbankinn Neskaupsstð.jpg"
+  },
+  "1983-a-veitingahollin-husi-verslunarinnar.jpg": {
+   "worktitle": "Veitingahöllin Húsi Verslunarinnar",
+   "source": "file name: 1983 A Veitingahöllin Húsi Verslunarinnar.jpg"
+  },
+  "1983-b-veitingahollin-husi-verslunarinnar.jpg": {
+   "worktitle": "Veitingahöllin Húsi Verslunarinnar",
+   "source": "file name: 1983 B  Veitingahöllin Húsi Verslunarinnar.jpg"
+  },
+  "1983-vikingabarinn-hotel-loftleidjum.jpg": {
+   "worktitle": "Víkingabarinn Hótel Loftleiðum",
+   "source": "file name: 1983 Víkingabarinn Hótel Loftleiðum.jpg"
+  },
+  "1986the-enginering-saving-bank.jpg": {
+   "worktitle": "The-enginering-saving-bank",
+   "source": "file name: 1986The-enginering-saving-bank-.jpg"
+  },
+  "gluggi-fyrir-landsbankann-01.jpg": {
+   "worktitle": "Gluggi fyrir Landsbankann 01",
+   "source": "file name: Gluggi fyrir Landsbankann 01 .jpg"
+  },
+  "gluggib-fyrir-landsbankann-02.jpg": {
+   "worktitle": "Gluggib fyrir Landsbankann",
+   "source": "file name: Gluggib fyrir Landsbankann 02.jpg"
+  },
+  "hus-bvrerslunarinnar.jpg": {
+   "worktitle": "Hús bVrerslunarinnar",
+   "source": "file name: Hús bVrerslunarinnar .jpg"
+  },
+  "kapella-kvennadeildar-landsspitalans-1982-ajpeg.jpeg": {
+   "worktitle": "Kapella kvennadeildar Landsspítalans 1982 Ajpeg",
+   "source": "file name: Kapella kvennadeildar Landsspítalans 1982 Ajpeg.jpeg"
+  },
+  "kapella-kvennadeildar-landsspitalans-1982-b.jpg": {
+   "worktitle": "Kapella kvennadeildar Landsspítalans 1982 B",
+   "source": "file name: Kapella kvennadeildar Landsspítalans 1982 B .jpg"
+  },
+  "kapella-kvennadeildar-landsspitalans-1982-c.jpg": {
+   "worktitle": "Kapella kvennadeildar Landsspítalans 1982 C",
+   "source": "file name: Kapella kvennadeildar Landsspítalans 1982 C.jpg"
+  },
+  "kapella-kvennadeildar-landsspitalans-1982-d-jpg.jpg": {
+   "worktitle": "Kapella kvennadeildar Landsspítalans 1982 D jpg",
+   "source": "file name: Kapella kvennadeildar Landsspítalans 1982 D jpg.jpg"
+  },
+  "kapella-kvennadeildar-landsspitalans-1982.jpg": {
+   "worktitle": "Kapella kvennadeildar Landsspítalans",
+   "source": "file name: Kapella kvennadeildar Landsspítalans 1982.jpg"
+  },
+  "kirkjugripir-kvennadeildar-landsspitalans-a-kirkjulistasyningu-a-kjarvalsstodjum.jpg": {
+   "worktitle": "Kirkjugripir Kvennadeildar Landsspítalans á Kirkjulistasýningu á Kjarvalsstöðum",
+   "source": "file name: kirkjugripir Kvennadeildar Landsspítalans á Kirkjulistasýningu á Kjarvalsstöðum.jpg"
+  },
+  "sparisjodjr-njardjvikur-c.jpg": {
+   "worktitle": "Sparisjóðr Njarðvíkur C",
+   "source": "file name: Sparisjóðr Njarðvíkur C .jpg"
+  },
+  "sparisjodjur-njardjvikur-a.jpg": {
+   "worktitle": "Sparisjóður Njarðvíkur A",
+   "source": "file name: Sparisjóður Njarðvíkur A.jpg"
+  },
+  "sparisjodjur-njardjvikur-b.jpg": {
+   "worktitle": "Sparisjóður Njarðvikur B",
+   "source": "file name: Sparisjóður Njarðvikur B .jpg"
+  },
+  "sparisjodjur-velstjora-armula-a.jpg": {
+   "worktitle": "Sparisjóður Vélstjóra Ármúla A",
+   "source": "file name: Sparisjóður Vélstjóra Ármúla A.jpg"
+  },
+  "sparisjodjur-velstjora-armula-b.jpg": {
+   "worktitle": "Sparisjóður Vélstjóra Ármúla B",
+   "source": "file name: Sparisjóður Vélstjóra Ármúla  B .jpg"
+  },
+  "sparisjodjur-velstjora-armula-c.jpg": {
+   "worktitle": "Sparisjóður Vélstjóra Ármúla C",
+   "source": "file name: Sparisjóður Vélstjóra Ármúla C .jpg"
+  },
+  "the-enginerings-savings-bank-01.jpg": {
+   "worktitle": "The Enginerings Savings Bank 01",
+   "source": "file name: The Enginerings Savings Bank 01 .jpg"
+  },
+  "the-enginerings-savings-bank-2.jpg": {
+   "worktitle": "The Enginerings Savings Bank",
+   "source": "file name: The Enginerings Savings Bank 2.jpg"
+  },
+  "utflutningsverdl.2007-lysi.jpg": {
+   "worktitle": "Utflutningsverdl.2007-LYSI",
+   "source": "file name: Utflutningsverdl.2007-LYSI-.jpg"
+  }
+ }
+}
