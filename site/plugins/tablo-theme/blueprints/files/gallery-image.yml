@@ -1,5 +1,9 @@
 title: Gallery Image
 
+options:
+  changeTemplate:
+    - default
+
 fields:
   alt:
     label: Alt Text

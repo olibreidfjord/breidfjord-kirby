@@ -1,5 +1,11 @@
 title: Default File
 
+# Lets an image uploaded without a template be switched to Gallery Image
+# from its ••• menu in the panel ("Change template").
+options:
+  changeTemplate:
+    - gallery-image
+
 fields:
   alt:
     label: Alt Text

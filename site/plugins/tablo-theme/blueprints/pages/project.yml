@@ -10,7 +10,10 @@ tabs:
           media:
             label: Media
             type: files
-            template: gallery-image
+            # New uploads get the Gallery Image template (Title, Size,
+            # Location, Year). `template:` is not a files-field option in
+            # Kirby 5, so it was ignored and uploads had no template.
+            uploads: gallery-image
             layout: cards
             info: "{{ file.dimensions }}"
             size: medium
@@ -25,6 +28,7 @@ tabs:
             label: Cover Image
             type: files
             multiple: false
+            uploads: gallery-image
             layout: cards
             size: full
             info: "{{ file.dimensions }}"
