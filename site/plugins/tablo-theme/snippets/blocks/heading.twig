@@ -14,4 +14,7 @@
 {{ block.text.value | raw }}
 {%- endif -%}
 </{{ block.level.value }}>
+{%~ if block.subheading.isNotEmpty %}
+<div class="heading-sub">{{ block.subheading.value | raw }}</div>
+{%~ endif %}
 </div>

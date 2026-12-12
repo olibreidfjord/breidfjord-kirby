@@ -40,3 +40,8 @@ fields:
   uppercase:
     label: Uppercase
     type: toggle
+  subheading:
+    label: Subheading
+    type: writer
+    inline: true
+    help: 'Optional smaller grey line under the heading, e.g. "By Icelandic artist" / "Leifur Breidfjord". Shift+Enter for a line break.'

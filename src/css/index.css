@@ -759,6 +759,24 @@ html {
 
 /* Below 768 px, intro headlines run at 75% of their desktop size
    (72 px -> 54 px, 60 px -> 45 px). */
+/* Heading block subheading (December 2026, Figma Home intro 65:101):
+   Bellefair caps 36 px in #aeaeae, 1.4 px tracking, 20 px under the
+   heading; 75% on small screens like the headings. A div, so the .copy
+   paragraph styles (Lato) don't apply. */
+.copy > .heading-sub {
+  margin-top: 20px;
+  font-family: 'Bellefair', serif;
+  font-weight: 400;
+  font-size: 36px;
+  line-height: 1.2;
+  letter-spacing: 0.04em;
+  text-transform: uppercase;
+  color: #aeaeae;
+}
+@media (width < 48rem) {
+  .copy > .heading-sub { font-size: 27px; }
+}
+
 .section-intro-heading .text-7xl { line-height: 4.75rem; letter-spacing: 1.4px; }
 .section-intro-heading .text-6xl { font-size: 3.5rem; line-height: 3.75rem; letter-spacing: 1.1px; }
 @media (width < 48rem) {
