@@ -9,6 +9,13 @@ tabs:
           content:
             type: fields
             fields:
+              titleOneLine:
+                label: Title on one line
+                type: toggle
+                translate: false
+                default: false
+                help: Off splits the page title over two lines, as on the other pages. On keeps it on one line where it fits.
+
               standfirst:
                 label: Standfirst
                 type: text
