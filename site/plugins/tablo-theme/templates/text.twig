@@ -2,6 +2,10 @@
 
 {% block main %}
 
+  {%- if page.layout.value == 'scattered' %}
+  {% include '@snippets/about-scenes.twig' %}
+  {%- else %}
+
   {#
     Text pages (About, Contact): title left, standfirst and body text in
     the right-hand column from the top, same layout and lead style as the
@@ -45,10 +49,12 @@
       {%~ endif %}
     {% endset %}
 
-    <div class="page-intro page-intro--{{ page.slug }}">
+    <div class="page-intro page-intro--{{ page.slug('en') }}">
       {% include '@snippets/section-intro.twig' with { heading, body, aside } %}
     </div>
 
   </section>
+
+  {%- endif %}
 
 {% endblock main %}

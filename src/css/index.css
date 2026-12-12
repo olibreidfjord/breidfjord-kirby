@@ -1261,3 +1261,82 @@ body.lightbox-open {
     transform: none;
   }
 }
+/* About page, scattered layout (about-scenes.twig, December 2026).
+   Positions and sizes are Figma px at 1920 wide ("Live: About -
+   Edited"), scaled with the window: 1 Figma px = 100vw / 1920.
+   Below lg the images stack between the paragraphs: small ones 55 %
+   wide, medium 70 %, large 85 %, alternating left and right.
+   Fade-in: index.js adds .is-visible. Drift: about-parallax.js sets
+   `translate`, which adds to the fade's `transform`. */
+.about-scenes {
+  overflow-x: clip; /* the two large images bleed off the edges */
+}
+.scene-gap {
+  display: flex;
+  flex-direction: column;
+  gap: 32px;
+  margin: 48px 0;
+}
+.scene {
+  margin: 0;
+  aspect-ratio: var(--w) / var(--h);
+  width: 70%;
+  opacity: 0;
+  transform: translateY(1rem);
+  transition: opacity 0.8s cubic-bezier(0.4, 0, 0.2, 1), transform 0.8s cubic-bezier(0.4, 0, 0.2, 1);
+}
+.scene--back { width: 55%; }
+.scene--front { width: 85%; }
+.scene:nth-child(even) { align-self: flex-end; }
+.scene.is-visible {
+  opacity: 1;
+  transform: translateY(0);
+}
+.scene img {
+  display: block;
+  width: 100%;
+  height: 100%;
+  object-fit: cover;
+}
+.scene-placeholder {
+  width: 100%;
+  height: 100%;
+  border: 1px solid var(--color-line);
+}
+.scene-placeholder svg {
+  display: block;
+  width: 100%;
+  height: 100%;
+  stroke: var(--color-line);
+  stroke-width: 1;
+}
+@media (prefers-reduced-motion: reduce) {
+  .scene {
+    opacity: 1;
+    transform: none;
+    transition: none;
+  }
+}
+@variant lg {
+  /* Title indented to Figma x = 272 (page margin is 32). */
+  .about-scenes-heading {
+    padding-left: calc(272 * 100vw / 1920 - 32px);
+  }
+  /* The gap is in the text column, which starts at 50vw + 12px. The
+     paragraphs either side keep their 32 px margins, so the gap is 64 px
+     shorter than in Figma and the images start 32 px higher. */
+  .scene-gap {
+    display: block;
+    position: relative;
+    margin: 0;
+    height: max(0px, calc(var(--gap-h) * 100vw / 1920 - 64px));
+  }
+  .scene,
+  .scene--back,
+  .scene--front {
+    position: absolute;
+    left: calc(var(--x) * 100vw / 1920 - 50vw - 12px);
+    top: calc(var(--top) * 100vw / 1920 - 32px);
+    width: calc(var(--w) * 100vw / 1920);
+  }
+}

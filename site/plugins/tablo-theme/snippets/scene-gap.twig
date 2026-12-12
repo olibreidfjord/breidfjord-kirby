@@ -1,0 +1,35 @@
+{#
+  One image gap in the About "scattered" layout (about-scenes.twig).
+  Pass: gap ({ n, after, h }), slots (all seven), files (page images).
+  Slot positions are Figma px at 1920 wide; CSS scales them.
+#}
+<div class="scene-gap" style="--gap-h: {{ gap.h }}">
+  {%- for slot in slots %}
+  {%- if slot.gap == gap.n %}
+  {%- set file = files.nth(loop.index0) %}
+  <figure class="scene scene--{{ slot.depth }}" data-depth="{{ slot.depth }}" style="--x: {{ slot.x }}; --top: {{ slot.top }}; --w: {{ slot.w }}; --h: {{ slot.h }}">
+    {%- if file %}
+    <img
+      src="{{ file.thumb({ width: 1200, format: 'webp' }).url }}"
+      srcset="{{ file.srcset({
+        '600w':  { width: 600,  format: 'webp' },
+        '1200w': { width: 1200, format: 'webp' },
+        '1800w': { width: 1800, format: 'webp' },
+      }) }}"
+      sizes="(min-width: 1024px) 37vw, 85vw"
+      alt="{{ file.alt }}"
+      loading="lazy"
+      decoding="async"
+    >
+    {%- else %}
+    <div class="scene-placeholder" aria-hidden="true">
+      <svg viewBox="0 0 100 100" preserveAspectRatio="none">
+        <line x1="0" y1="0" x2="100" y2="100" vector-effect="non-scaling-stroke"/>
+        <line x1="100" y1="0" x2="0" y2="100" vector-effect="non-scaling-stroke"/>
+      </svg>
+    </div>
+    {%- endif %}
+  </figure>
+  {%- endif %}
+  {%- endfor %}
+</div>

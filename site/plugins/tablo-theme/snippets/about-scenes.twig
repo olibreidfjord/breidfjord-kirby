@@ -1,0 +1,62 @@
+{#
+  About page, "scattered" layout (Figma "Live: About - Edited", December
+  2026): title left, text in the right-hand column, and up to seven
+  images scattered around it at three depths. Small images sit furthest
+  back and drift slowest, large ones sit in front and move fastest
+  (about-parallax.js).
+
+  Positions come from the 1920 px wide Figma frame and scale with the
+  window width (CSS: .scene, .scene-gap). The text opens up three gaps
+  for the images, after paragraphs 2, 5 and 9 of the text split on
+  every line break (field method toParagraphs), so both languages get
+  the same gaps. Below lg the images stack between the paragraphs.
+
+  Images come from the page's "Scattered images" field, in order; empty
+  places show an outline placeholder.
+#}
+{%- set slots = [
+  { gap: 1, x: 417,  top: -50,  w: 438, h: 281, depth: 'middle' },
+  { gap: 1, x: 1438, top: 78,   w: 307, h: 197, depth: 'back' },
+  { gap: 2, x: -123, top: -283, w: 676, h: 445, depth: 'front' },
+  { gap: 2, x: 1438, top: 49,   w: 708, h: 453, depth: 'front' },
+  { gap: 2, x: 716,  top: 276,  w: 307, h: 197, depth: 'back' },
+  { gap: 3, x: 192,  top: -345, w: 407, h: 268, depth: 'middle' },
+  { gap: 3, x: 788,  top: 90,   w: 438, h: 281, depth: 'middle' },
+] -%}
+{%- set gaps = [
+  { n: 1, after: 2, h: 380 },
+  { n: 2, after: 5, h: 612 },
+  { n: 3, after: 9, h: 490 },
+] -%}
+{%- set files = page.images.toFiles -%}
+{%- set paras = page.text.toParagraphs -%}
+
+<section class="about-scenes px-4 pt-[max(9rem,20%)] pb-[10%] md:px-8">
+  <div class="page-intro page-intro--{{ page.slug('en') }}">
+    <div class="section-intro grid grid-cols-1 lg:grid-cols-12 gap-8 lg:gap-x-6 items-start">
+
+      <div class="section-intro-heading about-scenes-heading lg:col-span-6">
+        {% include '@snippets/title.twig' with { split: not page.titleOneLine.toBool } %}
+      </div>
+
+      <div class="section-intro-body lg:col-start-7 lg:col-span-6 lg:max-w-[624px]">
+        <div class="copy">
+          {%~ if page.standfirst.isNotEmpty %}
+          <p class="lead">{{ page.standfirst }}</p>
+          {%~ endif %}
+          {%~ for p in paras %}
+          {{ p|raw }}
+          {%- for g in gaps|filter(g => g.after == loop.index) %}
+          {% include '@snippets/scene-gap.twig' with { gap: g, slots: slots, files: files } only %}
+          {%- endfor %}
+          {%~ endfor %}
+          {#- Short text: any gaps that didn't fit go at the end. -#}
+          {%- for g in gaps|filter(g => g.after > paras|length) %}
+          {% include '@snippets/scene-gap.twig' with { gap: g, slots: slots, files: files } only %}
+          {%- endfor %}
+        </div>
+      </div>
+
+    </div>
+  </div>
+</section>

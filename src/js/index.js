@@ -8,6 +8,7 @@ import { initLightbox } from "./lightbox";
 import { initFeaturedScroll } from "./featured-scroll";
 import { initHomeParallax } from "./home-parallax";
 import { initMegaMenu } from "./mega-menu";
+import { initAboutParallax } from "./about-parallax";
 
 // Page
 
@@ -79,6 +80,13 @@ document.addEventListener('turbo:load', initHomeParallax)
 document.addEventListener('DOMContentLoaded', function () {
   if (typeof Turbo !== 'undefined') return
   initHomeParallax()
+})
+
+// About page depth parallax (scattered layout)
+document.addEventListener('turbo:load', initAboutParallax)
+document.addEventListener('DOMContentLoaded', function () {
+  if (typeof Turbo !== 'undefined') return
+  initAboutParallax()
 })
 
 // Links to other websites open in a new tab (December 2026): social
@@ -154,6 +162,7 @@ function initFades() {
   initFadeObserver('.section-intro', { threshold: 0, once: true })
   initFadeObserver('.section-intro-aside', { threshold: 0.15, once: true })
   initFadeObserver('.masonry-item')
+  initFadeObserver('.scene', { threshold: 0.1, once: true })
 }
 
 document.addEventListener('turbo:load', initFades)

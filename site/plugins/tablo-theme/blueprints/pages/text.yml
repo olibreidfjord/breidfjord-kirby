@@ -9,6 +9,29 @@ tabs:
           content:
             type: fields
             fields:
+              layout:
+                label: Layout
+                type: select
+                translate: false
+                default: standard
+                empty: false
+                options:
+                  standard: Standard (photo under the title)
+                  scattered: Scattered images with depth (About page)
+                help: Scattered places up to 7 images around the text, moving at different speeds as the page scrolls.
+
+              images:
+                label: Scattered images
+                type: files
+                translate: false
+                max: 7
+                layout: cards
+                size: tiny
+                query: page.images
+                when:
+                  layout: scattered
+                help: 'In order, top to bottom: 1 medium, 2 small (right), 3 large (bleeds off the left), 4 large (bleeds off the right), 5 small, 6 medium, 7 medium. Small ones sit furthest back and move slowest, large ones in front and move fastest. Empty places show an outline until filled. Upload to this page first.'
+
               titleOneLine:
                 label: Title on one line
                 type: toggle
@@ -27,7 +50,7 @@ tabs:
                 multiple: false
                 query: page.images
                 layout: cards
-                help: Left column, under the title; stays in view while the text scrolls on wide screens. Upload it to this page first. Leave empty for no photo.
+                help: Standard layout only. Left column, under the title; stays in view while the text scrolls on wide screens. Upload it to this page first. Leave empty for no photo.
 
               text:
                 label: Text

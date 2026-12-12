@@ -133,6 +133,21 @@ Kirby::plugin('tablo/theme', [
         },
     ],
     'fieldMethods' => [
+        // Every line of a textarea as its own paragraph (array of HTML).
+        // The About text has single line breaks in different places in
+        // each language; splitting on every line break gives both
+        // versions the same paragraphs, so the scattered-image gaps
+        // (about-scenes.twig) land in the same places.
+        'toParagraphs' => function ($field): array {
+            $out = [];
+            foreach (preg_split('/\R/', trim((string)$field->value)) as $line) {
+                if (trim($line) === '') {
+                    continue;
+                }
+                $out[] = kirbytext($line, ['parent' => $field->parent(), 'field' => $field]);
+            }
+            return $out;
+        },
         'unit' => function ($field, string $unit = '') {
             if ($field->isEmpty() or !$unit) {
                 return $field;
