@@ -59,9 +59,7 @@
         {%~ if site.hero_title.isNotEmpty ~%}
         <h1 class="hero-title">{{ site.hero_title }}{% if site.hero_title_line2.isNotEmpty %}<br>{{ site.hero_title_line2 }}{% endif %}</h1>
         {%~ endif ~%}
-        {%~ if site.hero_subtitle.isNotEmpty ~%}
-        <p class="hero-subtitle">{{ site.hero_subtitle }}</p>
-        {%~ endif ~%}
+        {#- Hero Subtitle stays in the panel but is not shown (December 2026). -#}
       </div>
     </div>
   </section>
