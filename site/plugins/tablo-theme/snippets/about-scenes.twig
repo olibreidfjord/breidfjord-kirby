@@ -28,7 +28,8 @@
   { n: 2, after: 5, h: 612 },
   { n: 3, after: 9, h: 490 },
 ] -%}
-{%- set files = page.images.toFiles -%}
+{#- content.get: page.images() is Kirby's own list of all images. -#}
+{%- set files = page.content.get('images').toFiles -%}
 {%- set paras = page.text.toParagraphs -%}
 
 <section class="about-scenes px-4 pt-[max(9rem,20%)] pb-[10%] md:px-8">

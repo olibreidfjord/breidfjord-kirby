@@ -2,7 +2,7 @@
 
 {% block main %}
 
-  {%- if page.layout.value == 'scattered' %}
+  {%- if page.content.get('layout').value == 'scattered' %}
   {% include '@snippets/about-scenes.twig' %}
   {%- else %}
 
