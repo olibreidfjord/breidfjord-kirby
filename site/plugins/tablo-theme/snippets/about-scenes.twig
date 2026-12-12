@@ -46,8 +46,11 @@
           <p class="lead">{{ page.standfirst }}</p>
           {%~ endif %}
           {%~ for p in paras %}
+          {#- Twig only sets up `loop` when the loop body uses it outside
+              an arrow function, so take the index first. -#}
+          {%- set pIndex = loop.index %}
           {{ p|raw }}
-          {%- for g in gaps|filter(g => g.after == loop.index) %}
+          {%- for g in gaps|filter(g => g.after == pIndex) %}
           {% include '@snippets/scene-gap.twig' with { gap: g, slots: slots, files: files } only %}
           {%- endfor %}
           {%~ endfor %}
