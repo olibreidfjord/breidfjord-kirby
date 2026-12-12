@@ -339,13 +339,14 @@
   transform: translateY(-50%);
 }
 
-/* About page photo (section-intro aside): starts one screen height below
-   the title, max 591 px (Figma About frame); sticky below the 80 px header
-   on wide screens. Fades in once when it scrolls into view (index.js adds
-   .is-visible). */
+/* About page photo (section-intro aside): max 591 px (Figma About frame).
+   Below lg (stacked layout) it sits 32 px under the title, before the
+   text. From lg up it starts one screen height below the title and is
+   sticky below the 80 px header. Fades in once when it scrolls into view
+   (index.js adds .is-visible). */
 .section-intro-aside {
   max-width: 591px;
-  margin-top: 100vh;
+  margin-top: 32px;
   opacity: 0;
   transform: translateY(1rem);
   transition: opacity 0.8s cubic-bezier(0.4, 0, 0.2, 1), transform 0.8s cubic-bezier(0.4, 0, 0.2, 1);
@@ -363,6 +364,7 @@
 }
 @variant lg {
   .section-intro-aside {
+    margin-top: 100vh;
     position: sticky;
     top: calc(var(--header-height) + 32px);
   }
