@@ -1,13 +1,15 @@
 {#
   About page, "scattered" layout (Figma "Live: About - Edited", December
-  2026): title left, text in the right-hand column, and up to seven
-  images scattered around it at three depths. Small images sit furthest
+  2026): title left, text in the right-hand column, and up to eight
+  images scattered around it at three depths, plus a closing image under
+  the text in the text column (place 8). Small images sit furthest
   back and drift slowest, large ones sit in front and move fastest
   (about-parallax.js).
 
   Positions come from the 1920 px wide Figma frame and scale with the
   window width (CSS: .scene, .scene-gap). The text opens up three gaps
-  for the images, after paragraphs 2, 5 and 9 of the text split on
+  for the images, after paragraphs 2, 5 and 9 of the text (and a
+  fourth after paragraph 12 for the closing image) split on
   every line break (field method toParagraphs), so both languages get
   the same gaps. Below lg the images stack between the paragraphs.
 
@@ -16,17 +18,19 @@
 #}
 {%- set slots = [
   { gap: 1, x: 417,  top: -50,  w: 438, h: 281, depth: 'middle' },
-  { gap: 1, x: 1438, top: 78,   w: 307, h: 197, depth: 'back' },
+  { gap: 1, x: 1438, top: 118,  w: 307, h: 197, depth: 'back' },
   { gap: 2, x: -123, top: -283, w: 676, h: 445, depth: 'front' },
   { gap: 2, x: 1438, top: 49,   w: 708, h: 453, depth: 'front' },
   { gap: 2, x: 716,  top: 276,  w: 307, h: 197, depth: 'back' },
   { gap: 3, x: 192,  top: -345, w: 407, h: 268, depth: 'middle' },
   { gap: 3, x: 788,  top: 90,   w: 438, h: 281, depth: 'middle' },
+  { gap: 4, x: 972,  top: 96,   w: 640, h: 410, depth: 'middle' },
 ] -%}
 {%- set gaps = [
   { n: 1, after: 2, h: 380 },
   { n: 2, after: 5, h: 612 },
   { n: 3, after: 9, h: 490 },
+  { n: 4, after: 12, h: 506 },
 ] -%}
 {#- content.get: page.images() is Kirby's own list of all images. -#}
 {%- set files = page.content.get('images').toFiles -%}
