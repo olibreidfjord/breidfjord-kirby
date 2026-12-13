@@ -30,7 +30,7 @@ tabs:
                 query: page.images
                 when:
                   layout: scattered
-                help: 'In order, top to bottom: 1 medium, 2 small (right), 3 large (bleeds off the left), 4 large (bleeds off the right), 5 small, 6 medium, 7 medium, 8 closing image under the text (text-column width). Small ones sit furthest back and move slowest, large ones in front and move fastest. Empty places show an outline until filled. Upload to this page first.'
+                help: 'In order, top to bottom: 1 medium, 2 small (right), 3 large (bleeds off the left), 4 large (bleeds off the right), 5 small, 6 medium, 7 medium, 8 closing image (left, beside the end of the text). Small ones sit furthest back and move slowest, large ones in front and move fastest. Empty places show an outline until filled. Upload to this page first.'
 
               titleOneLine:
                 label: Title on one line

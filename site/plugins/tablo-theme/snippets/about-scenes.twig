@@ -1,8 +1,8 @@
 {#
   About page, "scattered" layout (Figma "Live: About - Edited", December
   2026): title left, text in the right-hand column, and up to eight
-  images scattered around it at three depths, plus a closing image under
-  the text in the text column (place 8). Small images sit furthest
+  images scattered around it at three depths, plus a closing image beside
+  and just below the last paragraph, on the left (place 8). Small images sit furthest
   back and drift slowest, large ones sit in front and move fastest
   (about-parallax.js).
 
@@ -24,13 +24,13 @@
   { gap: 2, x: 716,  top: 276,  w: 307, h: 197, depth: 'back' },
   { gap: 3, x: 192,  top: -345, w: 407, h: 268, depth: 'middle' },
   { gap: 3, x: 788,  top: 90,   w: 438, h: 281, depth: 'middle' },
-  { gap: 4, x: 972,  top: 96,   w: 640, h: 410, depth: 'middle' },
+  { gap: 4, x: 341,  top: -60,  w: 529, h: 340, depth: 'middle' },
 ] -%}
 {%- set gaps = [
   { n: 1, after: 2, h: 380 },
   { n: 2, after: 5, h: 612 },
   { n: 3, after: 9, h: 490 },
-  { n: 4, after: 12, h: 506 },
+  { n: 4, after: 12, h: 316 },
 ] -%}
 {#- content.get: page.images() is Kirby's own list of all images. -#}
 {%- set files = page.content.get('images').toFiles -%}
