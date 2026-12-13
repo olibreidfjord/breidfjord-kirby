@@ -1268,9 +1268,9 @@ body.lightbox-open {
    wide, medium 70 %, large 85 %, alternating left and right.
    Fade-in: index.js adds .is-visible. Drift: about-parallax.js sets
    `translate`, which adds to the fade's `transform`. */
-.about-scenes {
-  overflow-x: clip; /* the two large images bleed off the edges */
-}
+/* No overflow clip here: the page is capped at 1600 px and centred, so
+   clipping this section would cut the bleeding images short of the
+   screen edges on wide screens. html already clips at the screen edge. */
 .scene-gap {
   display: flex;
   flex-direction: column;
@@ -1297,6 +1297,7 @@ body.lightbox-open {
   width: 100%;
   height: 100%;
   object-fit: cover;
+  object-position: var(--focus, 50% 50%);
 }
 .scene-placeholder {
   width: 100%;
