@@ -10,13 +10,13 @@
 
 @theme {
   --color-text: #ffffff;
-  --color-background: #151515;
+  --color-background: #181818;
   --font-display: 'Bellefair', serif;
   --font-copy: 'Lato', sans-serif;
   --color-shade: #ffffff1a;
-  /* Monotone accent: -accent for icons and arrows (4.30:1 on the
-     background), -line for lines and borders (2.09:1), -accent-text for
-     link text (5.21:1). */
+  /* Monotone accent: -accent for icons and arrows (4.18:1 on the
+     background), -line for lines and borders (2.03:1), -accent-text for
+     link text (5.06:1). */
   --color-accent: #757d75;
   /* Lines and borders (December 2026): darker than the accent, which
      stays for icons, arrows and link text. */
@@ -37,7 +37,7 @@
 
 @layer base {
   body {
-    background-color: #151515;
+    background-color: #181818;
     color: #ffffff;
     line-height: 1;
     text-underline-offset: 2px;
@@ -192,8 +192,8 @@
     to bottom,
     transparent 0%,
     transparent 40%,
-    color-mix(in srgb, #151515 60%, transparent) 75%,
-    #151515 100%
+    color-mix(in srgb, #181818 60%, transparent) 75%,
+    #181818 100%
   );
 }
 
@@ -241,7 +241,7 @@
   right: 0;
   z-index: 9999;
   height: var(--header-height);
-  background: #151515;
+  background: #181818;
 }
 
 /* Hides on scroll down, returns on scroll up (sticky-header.js). */
@@ -483,7 +483,7 @@
   right: 0;
   display: grid;
   grid-template-rows: 0fr;
-  background: #151515;
+  background: #181818;
   border-bottom: 1px solid transparent;
   visibility: hidden;
   transition:
@@ -590,7 +590,7 @@
 .mm-overlay {
   position: absolute;
   inset: 0;
-  background: #151515;
+  background: #181818;
 }
 .mm-content {
   position: absolute;
@@ -785,7 +785,7 @@
 }
 .lang-switch a.is-active {
   background: #ffffff;
-  color: #151515;
+  color: #181818;
 }
 /* Mobile menu: a touch-friendly size. */
 .lang-switch--large {
@@ -973,7 +973,7 @@ html {
   background-image: linear-gradient(
     to bottom,
     transparent 50%,
-    color-mix(in srgb, #151515 80%, transparent) 100%
+    color-mix(in srgb, #181818 80%, transparent) 100%
   );
 }
 .big-picture-text {
@@ -1299,7 +1299,7 @@ body {
 .lightbox-backdrop {
   position: absolute;
   inset: 0;
-  background-color: color-mix(in srgb, #151515 90%, transparent);
+  background-color: color-mix(in srgb, #181818 90%, transparent);
 }
 
 .lightbox-figure {
@@ -1351,7 +1351,7 @@ body {
 .lightbox-prev:hover,
 .lightbox-next:hover {
   background-color: white;
-  color: #151515;
+  color: #181818;
 }
 
 .lightbox-close {
@@ -1400,7 +1400,7 @@ body.lightbox-open {
   display: flex;
   align-items: center;
   justify-content: center;
-  background-color: color-mix(in srgb, #151515 40%, transparent);
+  background-color: color-mix(in srgb, #181818 40%, transparent);
   opacity: 0;
   pointer-events: none;
 }
@@ -1411,7 +1411,7 @@ body.lightbox-open {
   border-radius: 9999px;
   /* Own backing, so the pill stays legible over bright glass now the
      scrim behind it is lighter. */
-  background-color: color-mix(in srgb, #151515 75%, transparent);
+  background-color: color-mix(in srgb, #181818 75%, transparent);
   color: white;
   font-family: 'Lato', sans-serif;
   font-weight: 300;
