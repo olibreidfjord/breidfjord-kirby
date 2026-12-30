@@ -1031,10 +1031,14 @@ html {
 }
 
 .featured-viewport {
-  /* Bleeds to the right edge of the window, even when the page is capped
-     at the container width (100rem) on very wide screens. Works because
-     the row's column is centred: 50% - 50vw is the gap to the window edge. */
-  margin-right: calc(50% - 50vw);
+  /* Bleeds to both edges of the window, even when the page is capped at
+     the container width (100rem) on very wide screens. Works because the
+     row's column is centred: 50% - 50vw is the gap to the window edge.
+     The left padding puts the first tile back on the text margin; tiles
+     moving left stay whole until they reach the window edge. */
+  margin-inline: calc(50% - 50vw);
+  padding-left: calc(50vw - 50%);
+  scroll-padding-left: 1rem; /* snapping is phone only, where the margin is 1rem */
   padding-bottom: 1rem;
   overflow-x: auto;
   overscroll-behavior-x: contain;

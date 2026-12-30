@@ -26,10 +26,13 @@
 {%~ else %}
 {#- Rows holding an About block get the same vertical spacing as the intro. -#}
 {%~ set hasAbout = false %}
+{%~ set hasPicture = false %}
 {%~ for column in layout.columns %}
 {%~ if column.blocks.filterBy('type', 'about').count %}{% set hasAbout = true %}{% endif %}
+{%~ if column.blocks.filterBy('type', 'bigpicture').count %}{% set hasPicture = true %}{% endif %}
 {%~ endfor %}
-<section class="px-4 {{ hasAbout ? 'py-36' : 'py-16' }} md:px-8">
+{#- A full-screen picture needs no space of its own: its neighbours have it. -#}
+<section class="px-4 {{ hasPicture ? 'py-0' : (hasAbout ? 'py-36' : 'py-16') }} md:px-8">
 
   <div class="grid grid-cols-1 xl:grid-cols-3 gap-8">
     {%~ for column in layout.columns %}

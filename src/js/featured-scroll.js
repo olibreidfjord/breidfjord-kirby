@@ -149,11 +149,13 @@ export function initFeaturedScroll() {
     }
     section.classList.add("is-pinned");
     pinned = true;
-    if (nav) nav.hidden = last < 1 || track.scrollWidth - viewport.clientWidth < 8;
     const height = sticky.offsetHeight;
     pinTop = Math.max(HEADER, Math.round((window.innerHeight - height) / 2));
     sticky.style.top = `${pinTop}px`;
-    distance = Math.max(0, track.scrollWidth - viewport.clientWidth);
+    // The row starts on the text margin, inside the viewport's left padding.
+    const inset = parseFloat(getComputedStyle(viewport).paddingLeft) || 0;
+    distance = Math.max(0, inset + track.scrollWidth - viewport.clientWidth);
+    if (nav) nav.hidden = last < 1 || distance < 8;
     run = Math.ceil(distance / SPEED);
     hold = Math.round(window.innerHeight * HOLD);
     section.style.height = `${height + hold * 2 + run}px`;
