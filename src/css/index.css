@@ -1299,7 +1299,7 @@ body {
 .lightbox-backdrop {
   position: absolute;
   inset: 0;
-  background-color: color-mix(in srgb, #181818 90%, transparent);
+  background-color: #181818;
 }
 
 .lightbox-figure {
