@@ -73,11 +73,17 @@
   <footer class="site-footer mt-8 pt-5">
     <hr class="footer-rule mx-4 md:mx-8">
 
-    <div class="pt-5 pb-[51px] md:px-4 flex flex-col items-start gap-4 lg:flex-row lg:items-center lg:justify-between">
-      <div class="p-4 flex flex-col gap-4 md:flex-row md:items-center">
-        <a class="footer-wordmark" href="{{ site.url }}">{{ site.title }}</a>
-        <p class="footer-meta">{{ t('bf.rights') }} &copy; {{ 'now' | date('Y') }}</p>
-      </div>
+    {%~ set footerLinks = site.footerMenu.isNotEmpty ? site.footerMenu : site.mainMenu %}
+    <div class="footer-row">
+      {%~ if footerLinks.isNotEmpty %}
+      <nav class="footer-pages" aria-label="{{ t('bf.footerMenu') }}">
+        <ul>
+          {%~ for item in footerLinks.toStructure %}
+          <li>{% include '@snippets/link.twig' with { class: '', link: item.link, title: item.title, blank: item.blank, rel: item.rel, underline: false, center: false } only %}</li>
+          {%~ endfor %}
+        </ul>
+      </nav>
+      {%~ endif %}
 
       {%~ if site.socialLinks.isNotEmpty ~%}
       <nav class="footer-social" aria-label="{{ t('bf.socialMedia') }}">
@@ -85,6 +91,12 @@
       </nav>
       {%~ endif ~%}
     </div>
+
+    {#- His name, edge to edge (size in .footer-name, index.css). -#}
+    <div class="footer-name-wrap">
+      <a class="footer-name" href="{{ site.url }}">{{ t('bf.artistName') }}</a>
+    </div>
+    <p class="footer-meta footer-rights">{{ t('bf.rights') }} &copy; {{ 'now' | date('Y') }}</p>
   </footer>
 
 {% endblock %}

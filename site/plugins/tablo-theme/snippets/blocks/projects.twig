@@ -14,10 +14,23 @@
 <section class="featured" data-featured aria-label="{{ heading }}">
   <div class="featured-sticky">
     <div class="featured-head">
-      <h2 class="text-4xl uppercase tracking-[0.7px]">{{ heading }}</h2>
-      {%~ if works %}
-      {%~ include '@snippets/pill-link.twig' with { url: works.url, text: t('bf.allWorks') } only ~%}
-      {%~ endif %}
+      <h2 class="section-title">{{ heading }}</h2>
+      <div class="featured-tools">
+        {#- Counter and arrows: shown by featured-scroll.js when the row is
+            wider than the window. -#}
+        <div class="featured-nav" data-featured-nav hidden>
+          <span class="featured-count"><span data-featured-now>1</span> / {{ projects.count }}</span>
+          <button type="button" class="featured-arrow" data-featured-prev aria-label="{{ t('bf.previous') }}">
+            <svg aria-hidden="true" width="24" height="24" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.5"><path d="M19 12H5M11 6l-6 6 6 6"/></svg>
+          </button>
+          <button type="button" class="featured-arrow" data-featured-next aria-label="{{ t('bf.next') }}">
+            <svg aria-hidden="true" width="24" height="24" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.5"><path d="M5 12h14M13 6l6 6-6 6"/></svg>
+          </button>
+        </div>
+        {%~ if works %}
+        {%~ include '@snippets/pill-link.twig' with { url: works.url, text: t('bf.allWorks') } only ~%}
+        {%~ endif %}
+      </div>
     </div>
     <div class="featured-viewport" data-featured-viewport>
       <ul class="featured-track" data-featured-track>

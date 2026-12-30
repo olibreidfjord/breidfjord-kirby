@@ -28,7 +28,7 @@
   </div>
   <div class="flex flex-col gap-4 lg:col-start-7 lg:col-span-6 lg:max-w-[33rem]">
     {%~ if block.heading.isNotEmpty %}
-    <h2 class="text-4xl uppercase tracking-[0.7px]">{{ block.heading }}</h2>
+    <h2 class="section-title">{{ block.heading }}</h2>
     {%~ endif %}
     {%~ if block.text.isNotEmpty %}
     <div class="about-text">{{ block.text.value | raw }}</div>

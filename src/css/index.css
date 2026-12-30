@@ -302,17 +302,64 @@
 .footer-social a:focus-visible {
   color: #ffffff;
 }
-/* Footer wordmark: Lato caps, white (Figma: Lato Medium; the site loads
-   Lato 300/400, so it renders as Regular). */
-.footer-wordmark {
+/* Page links left, social links right, then his name edge to edge
+   (December 2026). */
+.footer-row {
+  display: flex;
+  flex-wrap: wrap;
+  justify-content: space-between;
+  align-items: flex-start;
+  gap: 24px 32px;
+  padding: 32px 16px 0;
+}
+.footer-pages li + li {
+  margin-top: 4px;
+}
+.footer-pages a {
+  display: inline-flex;
+  padding: 4px 0;
   font-family: 'Lato', sans-serif;
   font-weight: 400;
   font-size: 15px;
-  line-height: 36px;
+  line-height: 24px;
   letter-spacing: 0.1em;
+  text-transform: uppercase;
+  color: #ffffff;
+}
+/* Cancel the social list's and links' 8 px paddings, so the first link
+   sits level with the page links and the last one on the margin. */
+.footer-row .social-icons {
+  padding: 0;
+  margin: -4px -8px 0;
+}
+.footer-name-wrap {
+  container-type: inline-size;
+  margin: 64px 16px 0;
+}
+/* Fills the width between the page margins: "LEIFUR BREIÐFJÖRÐ" (and
+   "BREIDFJORD", the same width) is 9.56 em wide in Bellefair with this
+   tracking: 144 px at 1440 px, the same as the hero title. The negative
+   margin takes out the gap before the L. If the name changes,
+   this number has to change too. */
+.footer-name {
+  display: block;
+  font-family: 'Bellefair', serif;
+  font-size: 9vw;
+  font-size: calc(100cqw / 9.56);
+  line-height: 1;
+  letter-spacing: 0.03em;
+  margin-left: -0.08em;
   text-transform: uppercase;
   white-space: nowrap;
   color: #ffffff;
+}
+.footer-rights {
+  padding: 24px 16px 40px;
+}
+@media (width >= 48rem) {
+  .footer-row { padding-inline: 32px; }
+  .footer-name-wrap { margin-inline: 32px; }
+  .footer-rights { padding-inline: 32px; }
 }
 
 .footer-social .social-icons svg,
@@ -700,8 +747,8 @@
 
 /* Header dividers and the IS / EN switcher (December 2026, Figma Top
    Navigation). Dividers 1 x 25 px in the line colour; the switcher is a
-   20 px pill with a 0.8 px white outline, radius 5.6 px, Lato Bold 10 px
-   with 0.2em tracking; the current language is filled white. */
+   20 px pill with a 0.8 px white outline, radius 5.6 px, Lato Bold 12 px
+   with 0.1em tracking; the current language is filled white. */
 .nav-divider {
   width: 1px;
   height: 25px;
@@ -722,12 +769,12 @@
   align-items: center;
   justify-content: center;
   min-width: 33px;
-  padding: 0 6px 0 calc(6px + 0.2em);
+  padding: 0 6px 0 calc(6px + 0.1em);
   font-family: 'Lato', sans-serif;
   font-weight: 700;
-  font-size: 10px;
+  font-size: 12px;
   line-height: 19.2px;
-  letter-spacing: 0.2em;
+  letter-spacing: 0.1em;
   text-transform: uppercase;
   color: #ffffff;
   transition: background-color 0.2s ease, color 0.2s ease;
@@ -850,6 +897,139 @@ html {
   gap: 1rem 2rem;
   margin-bottom: 2.5rem;
 }
+/* Section headings on Home (Featured works, About): 48 px, 36 px on
+   small screens (was 36 px everywhere, December 2026). */
+.section-title {
+  font-size: 48px;
+  line-height: 1.1;
+  letter-spacing: 0.7px;
+  text-transform: uppercase;
+}
+@media (width < 48rem) {
+  .section-title { font-size: 36px; }
+}
+
+/* Counter and arrows beside "All works". */
+.featured-tools {
+  display: flex;
+  flex-wrap: wrap;
+  align-items: center;
+  gap: 12px 32px;
+}
+.featured-nav {
+  display: flex;
+  align-items: center;
+}
+.featured-nav[hidden] {
+  display: none;
+}
+.featured-count {
+  min-width: 3.5em;
+  margin-right: 8px;
+  font-family: 'Lato', sans-serif;
+  font-size: 14px;
+  line-height: 20px;
+  letter-spacing: 0.1em;
+  font-variant-numeric: tabular-nums;
+  white-space: nowrap;
+  color: #aeaeae;
+}
+.featured-arrow {
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  width: 44px;
+  height: 44px;
+  cursor: pointer;
+  color: #ffffff;
+  transition: color 0.2s ease;
+}
+.featured-arrow:hover {
+  color: var(--color-accent-text);
+}
+.featured-arrow[aria-disabled="true"] {
+  cursor: default;
+  color: var(--color-line);
+}
+
+/* Full-screen picture (home, blocks/bigpicture.twig): bleeds to both
+   edges of the window like the hero. */
+.big-picture {
+  position: relative;
+  display: block;
+  width: 100vw;
+  margin-left: calc(50% - 50vw);
+  height: 100svh;
+  overflow: hidden;
+}
+.big-picture > img {
+  width: 100%;
+  height: 100%;
+  object-fit: cover;
+}
+.big-picture-shade {
+  position: absolute;
+  inset: 0;
+  background-image: linear-gradient(
+    to bottom,
+    transparent 50%,
+    color-mix(in srgb, #121d12 80%, transparent) 100%
+  );
+}
+.big-picture-text {
+  position: absolute;
+  inset: auto 0 0;
+  padding: 32px;
+  color: #ffffff;
+}
+/* Same size as the main heading on Home: 72 px, 54 px on small screens. */
+.big-picture-line {
+  max-width: 14em;
+  font-family: 'Bellefair', serif;
+  font-size: 72px;
+  line-height: 76px;
+  letter-spacing: 1.4px;
+  text-transform: uppercase;
+  text-wrap: balance;
+}
+.big-picture-foot {
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  gap: 24px;
+  margin-top: 12px;
+  font-family: 'Lato', sans-serif;
+  font-size: 14px;
+  line-height: 24px;
+  letter-spacing: 0.1em;
+  text-transform: uppercase;
+}
+.big-picture-more {
+  flex: none;
+  display: inline-flex;
+  align-items: center;
+  gap: 8px;
+}
+.big-picture-more svg {
+  transition: transform 0.2s ease;
+}
+.big-picture:hover .big-picture-more svg,
+.big-picture:focus-visible .big-picture-more svg {
+  transform: translateX(3px);
+}
+.big-picture:focus-visible {
+  outline: 2px solid #ffffff;
+  outline-offset: -8px;
+}
+@media (width < 48rem) {
+  .big-picture { height: 75svh; }
+  .big-picture-text { padding: 24px 16px; }
+  .big-picture-line { font-size: 54px; line-height: 57px; }
+}
+@media (prefers-reduced-motion: reduce) {
+  .big-picture-more svg { transition: none; }
+}
+
 .featured-viewport {
   /* Bleeds to the right edge of the window, even when the page is capped
      at the container width (100rem) on very wide screens. Works because
@@ -876,6 +1056,8 @@ html {
   scroll-snap-align: start;
 }
 @variant md {
+  /* No snapping where several tiles show at once (see featured-scroll.js). */
+  .featured-viewport { scroll-snap-type: none; }
   .featured-track { gap: 3rem; padding-right: 2rem; }
 }
 @variant lg {
@@ -900,7 +1082,7 @@ html {
 }
 .featured.is-pinned .featured-tile {
   /* Never taller than the screen allows, so the whole tile and caption fit. */
-  width: min(clamp(18rem, 33.6vw, 484px), calc(100svh - 19rem));
+  width: min(clamp(18rem, 33.6vw, 484px), calc(100svh - 19.5rem));
 }
 
 /* Tile captions (Figma, December 2026). .tile-title / .tile-label are

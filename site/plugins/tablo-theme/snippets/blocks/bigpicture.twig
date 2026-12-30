@@ -1,0 +1,44 @@
+{#
+  Full-screen picture (home, December 2026): one artwork across the whole
+  window with one line of text, linking to the category it belongs to.
+  The line is the block's own text, or the name of the work when empty;
+  place and year come from the picture's caption fields. Put it in a
+  full-width layout row.
+#}
+{%- set picture = block.image.toFile -%}
+{%- if picture %}
+{%- set workTitle = picture.content.get('worktitle').value|trim -%}
+{%- set line = block.text.isNotEmpty ? block.text.value : workTitle -%}
+{%- set details = [] -%}
+{%- if block.text.isNotEmpty and workTitle != '' %}{% set details = details|merge([workTitle]) %}{% endif -%}
+{%- for field in ['location', 'year'] -%}
+{%- set value = picture.content.get(field).value|trim -%}
+{%- if value != '' %}{% set details = details|merge([value]) %}{% endif -%}
+{%- endfor -%}
+<a class="big-picture group" href="{{ picture.parent.url }}">
+  <img
+    src="{{ picture.thumb({ width: 1800, format: 'webp' }).url }}"
+    srcset="{{ picture.srcset({
+      '1200w': { width: 1200, format: 'webp' },
+      '1800w': { width: 1800, format: 'webp' },
+      '2400w': { width: 2400, format: 'webp' },
+      '3200w': { width: 3200, format: 'webp' },
+    }) }}"
+    sizes="(max-aspect-ratio: 3/2) 150vh, 100vw"
+    alt="{{ picture.alt.isNotEmpty ? picture.alt : workTitle }}"
+    style="object-position: {{ picture.focus.or('50% 50%') }}"
+    loading="lazy"
+    decoding="async"
+  >
+  <div class="big-picture-shade" aria-hidden="true"></div>
+  <div class="big-picture-text">
+    {%~ if line != '' %}
+    <h2 class="big-picture-line">{{ line }}</h2>
+    {%~ endif %}
+    <div class="big-picture-foot">
+      <span>{{ details|join(', ') }}</span>
+      <span class="big-picture-more">{{ t('bf.view') }}<svg aria-hidden="true" width="24" height="24" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.5"><path d="M5 12h14M13 6l6 6-6 6"/></svg></span>
+    </div>
+  </div>
+</a>
+{%- endif %}
